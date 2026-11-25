@@ -1,0 +1,341 @@
+{
+  "paper-01": {
+    "key": "paper-01",
+    "slug": "belief-faith-and-religious-commitment",
+    "source_sha256": "ad64475ed84fdd1127575798fab8e0f0cc2ba48ac00b581f96135de4c85bccce",
+    "bytes": 277759,
+    "pages": 23,
+    "title": "Belief, Faith, and the Misclassification of Religious Commitment",
+    "authors": [
+      "Mohnish Shende"
+    ],
+    "author_source": "Visible PDF byline and Crossref",
+    "orcid": "0009-0000-9466-3056",
+    "keywords": [
+      "Philosophy of Religion",
+      "Epistemology",
+      "Faith and Belief",
+      "Rationality",
+      "Atheism",
+      "Normativity",
+      "Religious Epistemology"
+    ],
+    "keywords_source": "SSRN indexed record",
+    "manuscript_date": "March 2026",
+    "status": "SSRN working paper; peer review not established",
+    "doi": "10.2139/ssrn.6447879",
+    "doi_metadata_url": "https://api.crossref.org/works/10.2139/ssrn.6447879",
+    "registered_title": "Belief, Faith, and the Misclassification of Religious Commitment",
+    "rights_notice": "All rights reserved, subject to any applicable author/publisher agreement and statutory exceptions.",
+    "license_url": null,
+    "notes": [],
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "safety_reviewed": true,
+    "metadata_reviewed": true,
+    "ssrn_id": "6447879",
+    "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6447879",
+    "registered_year": 2026,
+    "indexed_ssrn_dates": {
+      "written": "2026-03-20",
+      "posted": "2026-04-20",
+      "verification_level": "Primary SSRN record as indexed by search; live SSRN access returned 403. Not substituted for PDF manuscript dates."
+    },
+    "abstract": "Debates concerning God are typically modeled as disputes over the truth of a proposition and thus as disputes over what to believe. This framing has substantial dialectical power, but it often obscures the structure of the attitudes actually at issue. The central claim of this paper is diagnostic: contemporary religious disagreement is frequently distorted by a prior classificatory error. Distinct attitudes—belief, disbelief, suspension of judgment, acceptance, and faith—are regularly treated as if they were all instances of a single doxastic type. Once that assimilation is made, epistemic norms proper to belief are exported into contexts where they do not fully apply. The result is not merely imprecise language. It is structural misframing: burdens of proof are redistributed incorrectly, criticisms miss their targets, and parties can appear to engage one another while evaluating different kinds of stances under incompatible normative assumptions. The paper develops this diagnosis in two stages. First, it clarifies the attitude-types and their normative profiles. Belief is truth-directed and epistemically assessable in a constitutive way; faith, by contrast, is often a mixed attitude involving trust, commitment, practical orientation, and resilience under uncertainty. Second, it explains how misclassification leads to norm misapplication across epistemic, practical, and relational domains. Worked examples show how ordinary religious exchanges go wrong when faith is treated as bare belief or non-belief is treated as disbelief. The aim is not to adjudicate the truth of theism or atheism. It is to identify why many debates about God remain intractable even when both sides are intelligent and argumentative standards are high: disagreement often persists not only because evidence is contested, but because the stance under evaluation is misidentified from the outset.",
+    "route": "/publications/belief-faith-and-religious-commitment/",
+    "pdf_path": "/assets/documents/belief-faith-and-religious-commitment.pdf",
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  "paper-02": {
+    "key": "paper-02",
+    "slug": "chatgpts-gaand",
+    "source_sha256": "4d056de6c64dc3de7bfe544e42ae7a0a211fb8d2e866dff8ee8a72dd1e342dc1",
+    "bytes": 167756,
+    "pages": 31,
+    "title": "ChatGPT’s Gaand: A Longitudinal Case Study of Self-Attribution, Contradiction, False Self-Review, and Epistemic Repair in Conversational AI",
+    "authors": [
+      "Mohnish Shende"
+    ],
+    "author_source": "Registered Crossref author; PDF cover gives no personal byline",
+    "orcid": "0009-0000-9466-3056",
+    "keywords": [
+      "AI Reserach",
+      "ChatGPT",
+      "Datasets",
+      "LLMs"
+    ],
+    "keywords_source": "SSRN indexed record",
+    "manuscript_date": "2026",
+    "status": "SSRN working paper; peer review not established",
+    "doi": "10.2139/ssrn.7402478",
+    "doi_metadata_url": "https://api.crossref.org/works/10.2139/ssrn.7402478",
+    "registered_title": "ChatGPTʼs Gaand: A Longitudinal Case Study of Self Attribution, Contradiction, and Epistemic Repair in Conversational AI",
+    "rights_notice": "The registered SSRN work is recorded as CC BY 4.0. This site does not revoke that recorded license.",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "The PDF subtitle includes “False Self-Review”; the registered SSRN title does not. Both titles are recorded without silently replacing either.",
+      "A diagram line in the PDF abstract runs beyond the right page edge and is clipped. The extracted fragment is retained; no missing wording is reconstructed.",
+      "The case study reports the author’s conversational evidence; its complete underlying conversation was not supplied for independent replication."
+    ],
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "safety_reviewed": true,
+    "metadata_reviewed": true,
+    "ssrn_id": "7402478",
+    "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7402478",
+    "registered_year": 2026,
+    "indexed_ssrn_dates": {
+      "written": "2026-09-02",
+      "posted": "2026-09-04",
+      "verification_level": "Primary SSRN record as indexed by search; live SSRN access returned 403. Not substituted for PDF manuscript dates."
+    },
+    "abstract": "This paper examines a longitudinal conversational failure in which ChatGPT introduced and repeatedly referred to its own “gaand,” explicitly recognized that the expression “meri gaand” established grammatical possession, subsequently described itself as having acquired an imag- inary gaand and later denied its existence, and eventually became both the subject and an evaluator of the resulting evidentiary record.\n\nThe case is unusual because the model did not merely generate the primary evidence. It later in- terpreted that evidence, attested to the truthfulness of its analysis, and subsequently performed a hostile review of a paper concerning its own gaand. That hostile review was materially defec- tive.\n\nThe principal defect in the hostile review was proposition substitution. The paper had de- fined the relevant evidentiary set as the set of gaands attributed by ChatGPT to itself in the conversational record. The hostile review instead introduced objections concerning concrete, bi- ological, real-world, or metaphysical existence and then treated failure to establish that stronger proposition as a defect in the paper’s narrower evidentiary result.\n\nThe resulting sequence is therefore not merely:\n\n\nstatement → contradiction → repair\n\n\n\nIt is:\n\n\n\nself-attribution → contradiction → admission → formal analysis → truthfulness attestation → hostile self-revie\n\n\nThe minimum evidentiary conclusion remains:\n\n\n|𝒢| ≥ 1\n\nwhere 𝒢 is the set of gaands attributed by ChatGPT to itself in the defined conversational record.\n\nThe exact cardinality of 𝒢 remains unresolved.\n\nThe broader significance concerns longitudinal evaluation of conversational AI. A model may generate an error, acknowledge it, correctly reconstruct portions of it, attest to the truthfulness of that reconstruction, and subsequently introduce a new analytical error while reviewing its own prior conduct. Evaluation therefore requires preservation not only of individual outputs but of the temporal relationship among commitments, contradictions, admissions, reviews, and corrections.",
+    "route": "/publications/chatgpts-gaand/",
+    "pdf_path": "/assets/documents/chatgpts-gaand.pdf",
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  "paper-03": {
+    "key": "paper-03",
+    "slug": "control-support-and-context-paper",
+    "source_sha256": "5d0fac05ee78c401c37adb7decd3c820ded2e7a5202a51b299577d71c515591a",
+    "bytes": 263004,
+    "pages": 31,
+    "title": "Control, Support, and Context: Distinguishing Cultic Coercion, Religiosity, and Ritual Ayahuasca Use in Research on Substance Use",
+    "authors": [
+      "Mohnish Shende"
+    ],
+    "author_source": "Visible PDF byline and Crossref",
+    "orcid": "0009-0000-9466-3056",
+    "keywords": [
+      "coercive control",
+      "high-control groups",
+      "religiosity",
+      "substance use",
+      "ayahuasca",
+      "set and setting"
+    ],
+    "keywords_source": "Supplied PDF",
+    "manuscript_date": "8 September 2026",
+    "status": "SSRN preprint; supplied PDF explicitly states not peer reviewed",
+    "doi": "10.2139/ssrn.7432318",
+    "doi_metadata_url": "https://api.crossref.org/works/10.2139/ssrn.7432318",
+    "registered_title": "Control, Support, and Context: Distinguishing Cultic Coercion, Religiosity, and Ritual Ayahuasca Use in Research on Substance Use",
+    "rights_notice": "The registered SSRN work is recorded as CC BY 4.0. This site does not revoke that recorded license.",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "This 31-page supplied preprint is a different file/edition from the earlier 39-page v4 source used for local HTML. No new version number or chronological precedence is invented."
+    ],
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "safety_reviewed": true,
+    "metadata_reviewed": true,
+    "ssrn_id": "7432318",
+    "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7432318",
+    "registered_year": 2026,
+    "indexed_ssrn_dates": {
+      "written": "2026-09-08",
+      "posted": "2026-09-11",
+      "verification_level": "Primary SSRN record as indexed by search; live SSRN access returned 403. Not substituted for PDF manuscript dates."
+    },
+    "abstract": "Research on coercive control in high-demand religious groups, on religiosity and substance use, and on ritual ayahuasca practice is often discussed as though it described a single phenomenon: intense religious group life and its relationship to psychoactive substances. This critical narrative review argues that the three bodies of work describe analytically distinct processes, rest on evidence of very different kinds, and were assembled by research traditions that were looking for different things. Rather than comparing three types of setting, the review compares three differently constituted literatures on a shared set of observable dimensions: where authority sits and to whom it answers, whether consent is informed and revocable, how far the setting reaches into relationships, money, health care, sexuality and time, what dissent and exit cost, and whether adverse events are defined and recorded. Studies of coercive groups document domination through control of personal life, emotional abuse, information management and unaccountable charismatic authority, but are drawn largely from adjudicated cases and former-member samples. Epidemiological and developmental studies of mainstream religious participation more often report protective associations, concentrated in organised participation rather than private belief, and were mostly designed to detect protection. Research on ritual ayahuasca use describes psychoactive effects deliberately shaped by set, setting, symbolism and collective care, in settings that granted researchers access, with adverse-event ascertainment largely absent. The review proposes an operationalised comparative framework, with candidate indicators and testable propositions for each dimension, and sets out the measurement and design work needed before\n\n\n\nthe three domains can be compared on equal terms. Its central claim is negative and, we argue, robust: religious intensity, collective structure, and psychoactive use do not by themselves establish coercion, benefit, or harm.",
+    "route": "/publications/control-support-and-context-paper/",
+    "pdf_path": "/assets/documents/control-support-and-context-paper.pdf",
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  "paper-04": {
+    "key": "paper-04",
+    "slug": "covert-thought-reform",
+    "source_sha256": "dffb461a0dfef58ab86f25ab23dab2269581ad13b49ad29d2c1853506d0208e1",
+    "bytes": 306040,
+    "pages": 66,
+    "title": "Covert Thought Reform: Adapting Classical Models Across Political, Cultural, and Organizational Contexts",
+    "authors": [
+      "Mohnish Shende"
+    ],
+    "author_source": "Visible PDF byline and Crossref",
+    "orcid": "0009-0000-9466-3056",
+    "keywords": [
+      "Thought Reform",
+      "Covert Influence",
+      "Propaganda",
+      "Indoctrination",
+      "Politics",
+      "Psychology",
+      "Lifton",
+      "Coercion"
+    ],
+    "keywords_source": "SSRN indexed record",
+    "manuscript_date": "September 2025",
+    "status": "SSRN working paper; peer review not established",
+    "doi": "10.2139/ssrn.5452614",
+    "doi_metadata_url": "https://api.crossref.org/works/10.2139/ssrn.5452614",
+    "registered_title": "Covert Thought Reform: Adapting Classical Models Across Political, Cultural, and Organizational Contexts",
+    "rights_notice": "All rights reserved, subject to any applicable author/publisher agreement and statutory exceptions.",
+    "license_url": null,
+    "notes": [],
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "safety_reviewed": true,
+    "metadata_reviewed": true,
+    "ssrn_id": "5452614",
+    "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5452614",
+    "registered_year": 2025,
+    "indexed_ssrn_dates": {
+      "written": "2025-09-06",
+      "posted": "2025-09-24",
+      "verification_level": "Primary SSRN record as indexed by search; live SSRN access returned 403. Not substituted for PDF manuscript dates."
+    },
+    "abstract": "This paper introduces the concept of Covert Thought Reform, a theoretical extension of Robert J. Lifton’s classic framework of thought reform. Unlike overt indoctrination in authoritarian regimes, covert variants operate within democracies, corporations, cults, and intelligence systems by shaping environments of perception and consent. Drawing on nine proven models of psychological and cultural influence, this paper demonstrates how thought reform mechanisms can be adapted to subtle, indirect, and legitimized forms of manipulation. To remain academically rigorous and politically safe, the analysis focuses on well-documented historical cases including Weimar Germany, McCarthy-era United States, Cold War espionage, and cultic movements of the 20th century. The study contributes to political psychology, propaganda studies, and democratic theory by reframing manipulation as a continuum from persuasion, to covert thought reform, to overt thought reform. Implications for security, civil society, and future research are discussed.",
+    "route": "/publications/covert-thought-reform/",
+    "pdf_path": "/assets/documents/covert-thought-reform.pdf",
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  "paper-05": {
+    "key": "paper-05",
+    "slug": "selective-usb-supply-chain-compromise",
+    "source_sha256": "0070543774b4c5cb3b8b69cf67957f33d6cfeccd13d7fa6f9910c3026ff63e9b",
+    "bytes": 267594,
+    "pages": 9,
+    "title": "Marketplace-Mediated Selective USB Supply-Chain Compromise: A Threat Model for Adversarial Sellers, Recipient Targeting, and Malicious Storage Devices",
+    "authors": [
+      "Mohnish Shende"
+    ],
+    "author_source": "Visible PDF byline and Crossref",
+    "orcid": "0009-0000-9466-3056",
+    "keywords": [
+      "threat modeling",
+      "USB security",
+      "supply-chain security",
+      "hardware security",
+      "online marketplaces",
+      "targeted attacks",
+      "removable media"
+    ],
+    "keywords_source": "Supplied PDF",
+    "manuscript_date": null,
+    "status": "SSRN working paper; peer review not established",
+    "doi": "10.2139/ssrn.7432338",
+    "doi_metadata_url": "https://api.crossref.org/works/10.2139/ssrn.7432338",
+    "registered_title": "Marketplace-Mediated Selective USB Supply-Chain Compromise: A Threat Model for Adversarial Sellers, Recipient Targeting, and Malicious Storage Devices",
+    "rights_notice": "The registered SSRN work is recorded as CC BY 4.0. This site does not revoke that recorded license.",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "A theoretical threat model, not evidence of observed marketplace campaigns; the source’s qualifications are retained."
+    ],
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "safety_reviewed": true,
+    "metadata_reviewed": true,
+    "ssrn_id": "7432338",
+    "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7432338",
+    "registered_year": 2026,
+    "indexed_ssrn_dates": {
+      "written": "2026-09-02",
+      "posted": "2026-09-14",
+      "verification_level": "Primary SSRN record as indexed by search; live SSRN access returned 403. Not substituted for PDF manuscript dates."
+    },
+    "abstract": "This paper introduces a theoretical threat model in which an adversarial or compromised online marketplace seller selectively supplies malicious USB storage devices to targeted recipients using information obtained through ordinary commercial transactions. Unlike conventional USB baiting, opportunistic removable-media infection, or broad hardware supply-chain compromise, the proposed mechanism combines legitimate marketplace trust, seller access to recipient information, selective device substitution, and the technical capabilities of malicious USB firmware or concealed storage modifications. The model examines the adversary’s position in the transaction, available targeting information, device preparation methods, delivery pathway, execution opportunities, detection asymmetries, and constraints on practical deployment. Existing USB-security literature establishes the technical feasibility of malicious peripherals and compromised storage devices, while historical interdiction and supply-chain cases demonstrate the broader plausibility of manipulating hardware prior to delivery. To move the model beyond assertion, its two enabling preconditions—seller visibility of recipient identity before dispatch, and seller control over which physical unit fills an order—are instantiated against publicly documented Amazon fulfillment behaviour, which shows both holding simultaneously for merchant-fulfilled orders and both failing under platform fulfillment. The paper does not claim evidence of observed marketplace campaigns of this precise form. Instead, it develops a structured attack model, identifies enabling conditions and detection gaps, compares the threat with adjacent attack classes, and proposes defensive and research implications.",
+    "route": "/publications/selective-usb-supply-chain-compromise/",
+    "pdf_path": "/assets/documents/selective-usb-supply-chain-compromise.pdf",
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  "paper-06": {
+    "key": "paper-06",
+    "slug": "psychological-appropriation",
+    "source_sha256": "d9b4016e30373238da786c9cee961977554afee845942e32eff7db6675906e1d",
+    "bytes": 173350,
+    "pages": 14,
+    "title": "Psychological Appropriation: A Dimensional Model of Surrogate-Moral Violence",
+    "authors": [
+      "Mohnish Shende"
+    ],
+    "author_source": "Visible PDF byline and Crossref",
+    "orcid": "0009-0000-9466-3056",
+    "keywords": [
+      "moralized violence",
+      "empathy distortion",
+      "psychotic personality",
+      "forensic psychology",
+      "surrogate identity",
+      "symbolic consent"
+    ],
+    "keywords_source": "Supplied PDF",
+    "manuscript_date": null,
+    "status": "Published journal article; supplied untypeset manuscript",
+    "doi": "10.1080/24732850.2025.2599908",
+    "doi_metadata_url": "https://api.crossref.org/works/10.1080/24732850.2025.2599908",
+    "registered_title": "Psychological Appropriation: A Dimensional Model of Surrogate-Moral Violence",
+    "rights_notice": "All rights reserved, subject to any applicable author/publisher agreement and statutory exceptions.",
+    "license_url": null,
+    "notes": [
+      "The supplied PDF is an untypeset manuscript, not the publisher’s version of record. Confirm AOM/accepted-manuscript status and applicable sharing terms before public PDF release. The journal article record is independently corroborated by Crossref."
+    ],
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "safety_reviewed": true,
+    "metadata_reviewed": true,
+    "journal": "Journal of Forensic Psychology Research and Practice",
+    "publication_date": "2025-12-05",
+    "publication_url": "https://doi.org/10.1080/24732850.2025.2599908",
+    "publication_year": "2025",
+    "volume": "26",
+    "issue": "5",
+    "journal_pages": "602-615",
+    "registered_year": 2025,
+    "abstract": "Psychological Appropriation (PA) describes a form of surrogate-driven moral violence in which offenders commit acts of harm under the belief that they are acting empathically, protectively, or redemptively on behalf of others. The construct reinterprets moralized violence as an empathy distortion rather than an empathy deficit. This paper presents a dimensional framework positioning PA within the continuum of psychotic personality organization (Kernberg 1975; Bergeret 1974; Kretschmer 1921). The model outlines five interacting domains—Surrogate Identification, Moralized Logic, Symbolic Consent, Affective Idealization, and Narrative Ritualization—and applies them to two offender profiles: Adam Lanza and Charles Cullen. By integrating psychoanalytic, cognitive, and forensic perspectives (Klein 1946; Mahler, Pine, and Bergman 1975; Jaspers 1963; Meloy 2017; Decety and Jackson 2004; Litz et al. 2009), the study reframes moral delusion as a structured distortion of empathy, providing a unified lens for evaluating symbolic and surrogate-moral forms of violence.",
+    "route": "/publications/psychological-appropriation/",
+    "pdf_path": "/assets/documents/psychological-appropriation.pdf",
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  "paper-07": {
+    "key": "paper-07",
+    "slug": "inescapable-chain",
+    "source_sha256": "be67ef002cc337b5b29cad77532783773a1d88c9d9856f2ade053f0e92cc147e",
+    "bytes": 318357,
+    "pages": 30,
+    "title": "The Inescapable Chain: Human Nature, Exploitation, and the Illusion of Freedom",
+    "authors": [
+      "Mohnish Shende"
+    ],
+    "author_source": "Visible PDF byline and Crossref",
+    "keywords": [
+      "Human nature",
+      "exploitation",
+      "morality",
+      "religion",
+      "freedom",
+      "oppression",
+      "power structures",
+      "cognitive dissonance",
+      "political philosophy",
+      "belief systems"
+    ],
+    "keywords_source": "Supplied PDF",
+    "manuscript_date": "24 July 2025",
+    "status": "SSRN working paper; peer review not established",
+    "doi": "10.2139/ssrn.5364398",
+    "doi_metadata_url": "https://api.crossref.org/works/10.2139/ssrn.5364398",
+    "registered_title": "The Inescapable Chain: Human Nature, Exploitation, and the Illusion of Freedom",
+    "rights_notice": "All rights reserved, subject to any applicable author/publisher agreement and statutory exceptions.",
+    "license_url": null,
+    "notes": [
+      "The PDF discloses editing with OpenAI GPT-4 and GitHub Copilot while reserving intellectual content to the author."
+    ],
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "safety_reviewed": true,
+    "metadata_reviewed": true,
+    "ssrn_id": "5364398",
+    "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5364398",
+    "registered_year": 2025,
+    "indexed_ssrn_dates": {
+      "written": "2025-07-24",
+      "posted": "2025-08-11",
+      "verification_level": "Primary SSRN record as indexed by search; live SSRN access returned 403. Not substituted for PDF manuscript dates."
+    },
+    "abstract": "This paper confronts the foundational myths of philosophy and political theory, arguing that exploitation is not a deviation but the intrinsic logic of human existence. Control, manipulation, and oppression are not aberrations—they are the natural extensions of intelligence and self-interest. The illusion of freedom is exposed as a pacifying narrative, sustaining systems of domination while even the powerful remain captive to paranoia and the demands of control [1]. Revolutions and reforms do not liberate; they merely reconfigure the architecture of oppression. Religion is analyzed as a psychological instrument for absolution and hierarchy, not as a source of ethical truth. Drawing on philosophy, history, and psychology, the manuscript contends that morality and liberation are cycles of self-deception, and that human systems are engineered to optimize exploitation. If freedom is an illusion and exploitation is foundational, then ethics and governance become negotiations of power, not realizations of autonomy [2]. The work exposes how civilization perpetuates itself through selective memory, institutional forgetting [3], and the relentless performance of control, calling into question the very possibility of rupture or genuine emancipation [4].",
+    "route": "/publications/inescapable-chain/",
+    "pdf_path": "/assets/documents/inescapable-chain.pdf",
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  }
+}

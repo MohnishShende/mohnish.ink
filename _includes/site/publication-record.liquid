@@ -1,0 +1,23 @@
+{% assign paper = site.data.publication_catalog[page.publication_key] %}
+<div class="article-meta"><span>{{ paper.status | escape }}</span><a href="{{ '/publications/' | relative_url }}">Back to Publications</a></div>
+<p class="card-byline">{{ paper.authors | join: ', ' | escape }}</p>
+<div class="card-actions">{% include site/approved-document.liquid article_url=page.permalink title=page.title %}
+{% if paper.ssrn_url %}<a href="{{ paper.ssrn_url | escape }}" rel="noopener noreferrer">SSRN {{ paper.ssrn_id | escape }}</a>{% endif %}
+<a href="https://doi.org/{{ paper.doi | escape }}" rel="noopener noreferrer">DOI: {{ paper.doi | escape }}</a></div>
+<section aria-labelledby="bibliographic-information"><h2 id="bibliographic-information">Bibliographic information</h2>
+<dl>
+<dt>Title in the supplied manuscript</dt><dd>{{ paper.title | escape }}</dd>
+<dt>Author</dt><dd>{{ paper.authors | join: ', ' | escape }}</dd>
+{% if paper.orcid %}<dt>ORCID</dt><dd><a href="https://orcid.org/{{ paper.orcid | escape }}">{{ paper.orcid | escape }}</a></dd>{% endif %}
+{% if paper.manuscript_date %}<dt>Manuscript date as printed</dt><dd>{{ paper.manuscript_date | escape }}</dd>{% endif %}
+{% if paper.publication_date %}<dt>Journal publication online</dt><dd>{{ paper.publication_date | escape }}</dd>{% endif %}
+{% if paper.journal %}<dt>Journal</dt><dd>{{ paper.journal | escape }}{% if paper.volume %}, {{ paper.volume | escape }}{% endif %}{% if paper.issue %}({{ paper.issue | escape }}){% endif %}{% if paper.journal_pages %}, {{ paper.journal_pages | escape }}{% endif %}</dd>{% endif %}
+<dt>Supplied document</dt><dd>{{ paper.pages }} pages. Original supplied PDF, unchanged. {% unless paper.journal %}No manuscript version number is asserted.{% endunless %}</dd>
+{% if paper.registered_title != paper.title %}<dt>Registered publication title</dt><dd>{{ paper.registered_title | escape }}</dd>{% endif %}
+{% if paper.keywords %}<dt>Keywords</dt><dd>{{ paper.keywords | join: '; ' | escape }} <small>({{ paper.keywords_source | escape }})</small></dd>{% endif %}
+</dl></section>
+<section class="article-content" aria-labelledby="original-abstract"><h2 id="original-abstract">Original abstract</h2><div>{{ paper.abstract | escape | newline_to_br }}</div></section>
+{% if paper.notes.size > 0 %}<section aria-labelledby="edition-notes"><h2 id="edition-notes">Edition notes</h2><ul>{% for note in paper.notes %}<li>{{ note | escape }}</li>{% endfor %}</ul></section>{% endif %}
+{% if site.publication_mode != 'production' and paper.existing_local_route %}<p><a href="{{ paper.existing_local_route | relative_url }}">Earlier local HTML edition for version comparison</a></p>{% endif %}
+<p class="index-footnote">{{ paper.rights_notice | escape }} {% if paper.license_url %}<a href="{{ paper.license_url | escape }}">CC BY 4.0</a>{% endif %}</p>
+{% if paper.journal %}<p>This supplied untypeset manuscript relates to the article published in {{ paper.journal | escape }} on {{ paper.publication_date | escape }}. The publisher’s version is available through the DOI above. Its exact pre-submission/accepted-manuscript status remains for owner confirmation.</p>{% endif %}

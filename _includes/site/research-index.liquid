@@ -1,0 +1,12 @@
+<link rel="stylesheet" href="{{ '/assets/research/presentation.css' | relative_url }}">
+{% assign entries = site.research | where: 'section_label', page.title | where_exp: 'entry', 'entry.catalog_hidden != true' | sort: 'title' %}
+<div class="index-intro">{% unless site.publication_mode == 'production' and entries.size == 0 %}<p>{{ page.index_intro | escape }}</p>{% endunless %}<span class="index-count">{{ entries.size }} texts</span></div>
+{% if page.title == 'Publications' %}<p><a href="{{ '/publications.xml' | relative_url }}">Publication feed (RSS)</a></p>{% endif %}
+<nav class="section-directory" aria-label="Research sections">
+{% for item in site.data.research_sections %}<a href="{{ item.url | relative_url }}"{% if item.title == page.title %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>{% endfor %}
+</nav>
+{% if entries.size == 0 %}<p class="section-description">No articles are available for publication in this section.</p>{% endif %}
+<div class="publication-grid">
+{% for entry in entries %}{% include site/article-card.liquid entry=entry %}{% endfor %}
+</div>
+<p class="index-footnote">{% if site.publication_mode == 'production' %}Only explicitly approved editions appear in this build.{% else %}Research-status labels describe the source editions. All texts remain local and subject to final publication approval.{% endif %}</p>

@@ -1,0 +1,180 @@
+[
+  {
+    "article_url": "/essays/bro-the-sheep-is-doing-descartes/",
+    "source_sha256": "1a9ce1589e517fdb99067950fec63a91fb6b48097fa081b6f146100178a8ddbc",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8A decision, 25 November 2026: local release preparation only",
+    "assets": [
+      {
+        "path": "assets/research/bro-descartes-01.webp",
+        "sha256": "ad28c2ce1af88f0863e9a161e51deac9572eae251a5adec1956db037dff693e6"
+      },
+      {
+        "path": "assets/research/bro-descartes-02.webp",
+        "sha256": "704062d40c4cecc6adee560cf0fd28484382a700349ec0579134b4bae53007a2"
+      },
+      {
+        "path": "assets/research/bro-descartes-03.webp",
+        "sha256": "15d2bd4db0d245210c89564f697dd55f039e022188a6d34305e49106aa1ae954"
+      },
+      {
+        "path": "assets/research/bro-descartes-04.webp",
+        "sha256": "9f19a130ba1c12a27d8dba4b26db273a3524d212b5128d391504dcc7d6a3b869"
+      },
+      {
+        "path": "assets/research/bro-descartes-05.webp",
+        "sha256": "cc1b6832fce0cbb26482c95b0eb7a922cbdf043f9510f84ebb4eccca156735f5"
+      },
+      {
+        "path": "assets/research/bro-descartes-06.webp",
+        "sha256": "619ec517dafb30b1904c58ff1c8a696e66bb3d19dadc9e55f5eda769d1db103a"
+      }
+    ],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/essays/no-exemption/",
+    "source_sha256": "aaade5cf4289d844be1dee9c6268b5066f64c71d7369d77b43cc94f7c67a580e",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: maximum responsible local publication preparation; final public approval given by the owner on 25 November 2026",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/essays/on-war-and-mettle/",
+    "source_sha256": "9c2095291dc3a8786734664da76c8e72059ceebee2eac89ae3c262450449d90f",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8A decision, 25 November 2026: local release preparation only",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/intelligence-osint/analysis-of-competing-hypotheses/",
+    "source_sha256": "4c4e9ed254805fc981dc9cf451a2309c46d6626ba48fc4c87e30a5e5da5ba75b",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: maximum responsible local publication preparation; final public approval given by the owner on 25 November 2026",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/intelligence-osint/osint-tradecraft/",
+    "source_sha256": "43d8cd81ed47636b7e22d8c2660c2fccc3c2a0beda09894c01130378f69771b2",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: maximum responsible local publication preparation; final public approval given by the owner on 25 November 2026",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/intelligence-osint/source-and-information-evaluation/",
+    "source_sha256": "ba1d12554ef0a51125c743ff144bc45f92b64e9f784614551e7372d231fef17c",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: maximum responsible local publication preparation; final public approval given by the owner on 25 November 2026",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/intelligence-osint/structured-analytic-techniques/",
+    "source_sha256": "dc09195f95c0896eea78b5baa7e00f0a963f383b26a62ca1a4d53ee68fdbc0de",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: maximum responsible local publication preparation; final public approval given by the owner on 25 November 2026",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/investigative-research/technology-absorption-hypothesis/",
+    "source_sha256": "4cf7a938f332d4ecf9ff592c729eb5e077495b72a6648fc2a21ac9b132bb5ca7",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: maximum responsible local publication preparation; final public approval given by the owner on 25 November 2026",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/publications/belief-faith-and-religious-commitment/",
+    "source_sha256": "1bbe1086005c5e61688f7f56ed02d2333e8213013ac5fbb7527ab1b1f1dcbf6b",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: local release preparation; not public deployment",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/publications/chatgpts-gaand/",
+    "source_sha256": "93ddae1046019fde2f6f262af3898e36c382f13ddfa5e5792c745b8861d9b625",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: local release preparation; not public deployment",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/publications/control-support-and-context-paper/",
+    "source_sha256": "92f61772f9f2a47d7857abd7c74ad4f2fa59b81359f83ced3d8d4b5a64b1d118",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: local release preparation; not public deployment",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/publications/covert-thought-reform/",
+    "source_sha256": "d4a80fe6123f3b5883de290d6a72fe359d4a9edd8edee66a600115a6fe68bcdd",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: local release preparation; not public deployment",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/publications/inescapable-chain/",
+    "source_sha256": "948f40542770cf0ede005b0a583069c5958d9b8079f9331aaebe90f07a81aedb",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: local release preparation; not public deployment",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/publications/psychological-appropriation/",
+    "source_sha256": "40e8c910377bcb56b05076aa25ec2db3018d316b51d7a919e7fe837d3b9e65bc",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: local release preparation; not public deployment",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/publications/selective-usb-supply-chain-compromise/",
+    "source_sha256": "11e2018147b0ba7c517c00c797d6f3f3eccb3a6f3fd47d00b1e7d2ebacac276b",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: local release preparation; not public deployment",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/publications/therapeutic-paradox/",
+    "source_sha256": "f8ca0fc856410a99394cef528007c56decdcf30e7c6476dd59dac087c6525199",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner Phase 8B: maximum responsible local publication preparation; final public approval given by the owner on 25 November 2026",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/essays/doing-the-right-thing-today-is-powerful/",
+    "source_sha256": "8bc6d8b17b1777a211ed1d7494ebfa8fe69c81c06b6279b145644d1d7536923d",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner decision 25 November 2026: this essay added to the local release candidate; public approval given by the owner on 25 November 2026",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  }
+]

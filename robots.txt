@@ -1,0 +1,9 @@
+---
+permalink: /robots.txt
+---
+User-agent: *
+{% if site.publication_mode == 'production' %}Disallow:
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}
+{% else %}Disallow: /
+{% endif %}

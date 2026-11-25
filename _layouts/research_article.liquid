@@ -1,0 +1,16 @@
+---
+layout: research
+---
+<link rel="stylesheet" href="{{ '/assets/research/migration.css' | relative_url }}">
+<div class="article-meta">
+  <span>{{ page.source_status | escape }}</span>
+  {% case page.section_label %}
+    {% when 'Essays' %}{% assign section_url = '/essays/' %}
+    {% when 'Publications' %}{% assign section_url = '/publications/' %}
+    {% when 'Investigative Research' %}{% assign section_url = '/investigative-research/' %}
+    {% else %}{% assign section_url = '/intelligence-osint/' %}
+  {% endcase %}
+  <a href="{{ section_url | relative_url }}">Back to {{ page.section_label | escape }}</a>
+</div>
+<div class="article-documents">{% include site/approved-document.liquid article_url=page.permalink title=page.title %}</div>
+{{ content }}

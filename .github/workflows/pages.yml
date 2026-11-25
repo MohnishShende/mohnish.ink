@@ -27,6 +27,7 @@ jobs:
       - name: Assemble and validate an approved production tree
         env:
           BUNDLE_FROZEN: 'true'
+          BUNDLE_GEMFILE: ${{ github.workspace }}/Gemfile
           SITE_ORIGIN: ${{ vars.SITE_ORIGIN }}
           SITE_BASEURL: ${{ vars.SITE_BASEURL }}
         run: |

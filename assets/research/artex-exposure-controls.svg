@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 270" role="img">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#64748b"/></marker></defs>
+<rect width="970" height="270" fill="#f8fafc"/>
+<path d="M230 65 L260 65" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M470 65 L500 65" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M710 65 L740 65" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M125 170 L125 100" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<path d="M365 170 L365 100" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<path d="M605 170 L605 100" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<path d="M845 170 L845 100" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<rect x="20" y="30" width="210" height="70" rx="8" fill="#ffffff" stroke="#475569"/>
+<text x="125.0" y="61.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">External</text>
+<text x="125.0" y="79.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">exposure</text>
+<rect x="260" y="30" width="210" height="70" rx="8" fill="#ffffff" stroke="#475569"/>
+<text x="365.0" y="61.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Potential unauthorized</text>
+<text x="365.0" y="79.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">access</text>
+<rect x="500" y="30" width="210" height="70" rx="8" fill="#ffffff" stroke="#475569"/>
+<text x="605.0" y="61.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Excessive delegated</text>
+<text x="605.0" y="79.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">trust</text>
+<rect x="740" y="30" width="210" height="70" rx="8" fill="#ffffff" stroke="#475569"/>
+<text x="845.0" y="61.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Potential business</text>
+<text x="845.0" y="79.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">impact</text>
+<rect x="20" y="170" width="210" height="70" rx="8" fill="#ffffff" stroke="#475569"/>
+<text x="125.0" y="210.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Exposure reduction</text>
+<rect x="260" y="170" width="210" height="70" rx="8" fill="#ffffff" stroke="#475569"/>
+<text x="365.0" y="210.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Identity controls</text>
+<rect x="500" y="170" width="210" height="70" rx="8" fill="#ffffff" stroke="#475569"/>
+<text x="605.0" y="210.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Least privilege</text>
+<rect x="740" y="170" width="210" height="70" rx="8" fill="#ffffff" stroke="#475569"/>
+<text x="845.0" y="210.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Rapid containment</text>
+</svg>

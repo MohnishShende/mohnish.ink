@@ -176,5 +176,35 @@
     "owner_approval_record": "Owner decision 25 November 2026: this essay added to the local release candidate; public approval given by the owner on 25 November 2026",
     "assets": [],
     "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "article_url": "/intelligence-osint/artex/",
+    "source_sha256": "1e7f44f0823434d81ce2e61ae99038dcc3b7fcb897ee9b57d845d73821188889",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Explicit owner authorization, 28 November 2026",
+    "owner_publication_approval_record": "Explicit owner instruction to publish ARTEX article with five figures",
+    "assets": [
+      {
+        "path": "assets/research/artex-chronology.svg",
+        "sha256": "b3b91df6cb0d453fe63b5326274c9d64d44025b78544d1587a44e0b87c07ee0b"
+      },
+      {
+        "path": "assets/research/artex-containment-timeline.svg",
+        "sha256": "baaf2915c2e21c9f7bd208a45b86bec2679c9c385b28fcc3b1f976f1a50bc2d1"
+      },
+      {
+        "path": "assets/research/artex-corroboration.svg",
+        "sha256": "69450bad5581c15ae29cdb8a945091320e340a0b4d02a484e5baedc0c029c8bd"
+      },
+      {
+        "path": "assets/research/artex-evidence.svg",
+        "sha256": "0bf1fff69235a3053bbd02059f8944e1c44d0916caad0599708e150624320dfd"
+      },
+      {
+        "path": "assets/research/artex-exposure-controls.svg",
+        "sha256": "3d6ef8359877a60f4b99b088e9f2ef5bcb1d2f1232f8a4ac68eb76a34ae68c89"
+      }
+    ]
   }
 ]

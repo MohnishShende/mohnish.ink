@@ -173,5 +173,13 @@
     ],
     "authorship_basis": "Owner declaration, 25 November 2026: all supplied writing is the owner's own",
     "date_label": "Date not stated in the source record"
+  },
+  "/intelligence-osint/artex/": {
+    "category": "Cyber threat intelligence",
+    "summary": "Cyber threat intelligence analysis of agentic offensive frameworks and their implications for defenders.",
+    "authors": [
+      "Mohnish Shende"
+    ],
+    "date_label": "28 November 2026"
   }
 }

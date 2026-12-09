@@ -1,6 +1,12 @@
 {% assign paper = site.data.publication_catalog[page.publication_key] %}
 {% assign meta = site.data.article_cards[page.permalink] %}
-<div class="article-meta"><span>{{ paper.status | escape }}</span><a href="{{ '/publications/' | relative_url }}">Back to Publications</a></div>
+{% case page.section_label %}
+  {% when 'Essays' %}{% assign rec_section_url = '/essays/' %}{% assign rec_section_name = 'Essays' %}
+  {% when 'Investigative Research' %}{% assign rec_section_url = '/investigative-research/' %}{% assign rec_section_name = 'Investigative Research' %}
+  {% when 'Intelligence & OSINT' %}{% assign rec_section_url = '/intelligence-osint/' %}{% assign rec_section_name = 'Intelligence & OSINT' %}
+  {% else %}{% assign rec_section_url = '/publications/' %}{% assign rec_section_name = 'Publications' %}
+{% endcase %}
+<div class="article-meta"><span>{{ paper.status | escape }}</span><a href="{{ rec_section_url | relative_url }}">Back to {{ rec_section_name | escape }}</a></div>
 <p class="card-byline">{{ paper.authors | join: ', ' | escape }}{% if paper.publication_date %} · Published online {{ paper.publication_date | escape }}{% elsif paper.manuscript_date %} · {{ paper.manuscript_date | escape }}{% endif %}</p>
 {% if meta.topics and meta.topics.size > 0 %}<ul class="article-topics" aria-label="Research topics">{% for t in meta.topics %}<li>{{ t | escape }}</li>{% endfor %}</ul>{% endif %}
 <div class="card-actions">{% include site/approved-document.liquid article_url=page.permalink title=page.title %}

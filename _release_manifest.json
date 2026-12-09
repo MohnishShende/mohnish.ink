@@ -22,7 +22,7 @@
   "_data/socials.yml": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
   "_includes/site/approved-document.liquid": "27b6467b33ff3343d90a5c5791cbafbcc9ace64c206f9c2df1a7ff2c1350dccd",
   "_includes/site/article-card.liquid": "4d069846ea4c6b7c11eaacd5835eb35a7aaeea43bed167e3a1052683a74b3834",
-  "_includes/site/publication-record.liquid": "dbb497c91a770207b555ff23a3deba854349d2008c6d72f0326d96fc97f900eb",
+  "_includes/site/publication-record.liquid": "6d85d8e7fa1fe1f7bdbc2e74b34c2009c8faec6465b01f6366dfaef2390c7a76",
   "_includes/site/research-index.liquid": "3c67f32433605480c0864e38d10496b2cf7b35e33c423de87f1bdd320cdcbceb",
   "_layouts/publication_record.liquid": "5ca74d49edd7abf0cfeb0b5f541862d521ccff55c4ef1164bd231b1c83e3e3f3",
   "_layouts/research.liquid": "514c131fb79e434ddd3891e1c78aad010b1d791ca91735a15adecd0bdd8742b2",

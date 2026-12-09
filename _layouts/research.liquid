@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<link rel="stylesheet" href="{{ '/assets/identity/research.css' | relative_url }}">
+<script src="{{ '/assets/identity/preferences.js' | relative_url }}"></script>
+<div class="research-site{% if page.home %} research-home{% endif %}">
+{% unless page.home %}
+<header class="section-heading">
+  <p class="eyebrow">Mohnish Shende · {{ page.section_label | default: 'Research & writing' }}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="section-description">{{ page.description }}</p>
+</header>
+{% endunless %}
+{{ content }}
+</div>

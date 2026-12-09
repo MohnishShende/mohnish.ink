@@ -1,0 +1,9 @@
+---
+layout: null
+permalink: /publications.xml
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>{{ site.title | escape }} — Publications</title><link>{{ '/publications/' | absolute_url | escape }}</link><description>Publication records and original abstracts. Dates and publication status are stated only where known.</description><atom:link href="{{ '/publications.xml' | absolute_url | escape }}" rel="self" type="application/rss+xml"/>
+{% assign records = site.research | where_exp: 'item', 'item.publication_key != nil' | sort: 'title' %}{% for item in records %}{% assign paper = site.data.publication_catalog[item.publication_key] %}<item><title>{{ paper.title | escape }}</title><link>{{ item.url | absolute_url | escape }}</link><guid isPermaLink="true">{{ item.url | absolute_url | escape }}</guid><description>{{ paper.abstract | escape }}</description>{% for author in paper.authors %}<dc:creator>{{ author | escape }}</dc:creator>{% endfor %}{% if paper.publication_date %}<pubDate>{{ paper.publication_date | date_to_rfc822 }}</pubDate>{% endif %}</item>{% endfor %}
+</channel></rss>

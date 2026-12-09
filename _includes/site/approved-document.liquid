@@ -1,0 +1,6 @@
+{% for document in site.data.documents %}
+  {% if document.article_url == include.article_url and document.local_candidate_approved == true and document.safety_reviewed == true and document.metadata_reviewed == true and document.approval_record and document.sha256 %}
+    {% assign file = site.static_files | where: 'path', document.path | first %}
+    {% if file %}<a class="document-download" href="{{ document.path | relative_url }}">Read PDF<span class="visually-hidden">: {{ include.title | escape }}</span></a> <a class="document-download" href="{{ document.path | relative_url }}" download>Download PDF<span class="visually-hidden">: {{ include.title | escape }}</span>{% if document.pages %}<span> · {{ document.pages }} pages</span>{% endif %}</a>{% endif %}
+  {% endif %}
+{% endfor %}

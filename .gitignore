@@ -1,0 +1,30 @@
+_site
+.bundle
+.DS_store
+.DS_Store
+.idea
+.jekyll-cache
+.jekyll-metadata
+.ruby-version
+.sass-cache
+.tweet-cache
+.venv
+assets/libs/
+assets/rendercv/rendercv_output/*.typ
+al-folio-upgrade-report.md
+node_modules/
+output/playwright/
+test-results/
+vendor
+
+# Python bytecode from bin/ helper scripts
+__pycache__/
+*.pyc
+
+_site-*/
+.build-profiles/
+
+# Private source corpus and local working/review state (never tracked in Git)
+Material/
+.work/
+_review/

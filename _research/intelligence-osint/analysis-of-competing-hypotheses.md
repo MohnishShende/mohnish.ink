@@ -27,7 +27,7 @@ source: Richards J. Heuer Jr., Psychology of Intelligence Analysis, Center for t
 
 <span id="section-achmd-analysis-of-competing-hypotheses-skill"></span>
 
-# [ACH.md](http://ach.md/) — Analysis of Competing Hypotheses Skill
+# `ACH.md` — Analysis of Competing Hypotheses Skill
 
 <span id="section-operating-principle"></span>
 

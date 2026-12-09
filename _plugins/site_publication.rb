@@ -31,8 +31,7 @@ module SitePublication
                            else
                              '1-' + title_key
                            end
-      search_parts = [meta['category'], meta['summary'], (meta['topics'] || []).join(', '), meta['doi']].compact.map(&:to_s).reject(&:empty?)
-      d.data['description'] = search_parts.join(' — ') unless search_parts.empty?
+      d.data['description'] = meta['summary'] if meta['summary'] && !meta['summary'].to_s.strip.empty?
     end
     return unless mode == 'production'
     stop('release stage must remain local_candidate') unless site.config['release_stage'] == 'local_candidate'

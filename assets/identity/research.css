@@ -37,6 +37,7 @@ body > .container[role="main"] { margin-top: 0 !important; }
 #navbar .navbar-brand { display: none; }
 .skip-link { position: absolute; left: -9999px; top: 10px; z-index: 2000; padding: 10px 16px; background: var(--identity-accent); color: var(--identity-button-text); font-size: 13px; font-weight: 600; border-radius: 4px; text-decoration: none; }
 .skip-link:focus { left: 16px; }
+.visually-hidden { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; white-space: nowrap !important; border: 0 !important; }
 #navbar .navbar-collapse { justify-content: flex-end; }
 #navbar .navbar-menu-list { gap: 10px; align-items: center; }
 #navbar .nav-link { font-size: 13px; font-weight: 500; letter-spacing: .01em; padding: 9px 7px; color: var(--identity-muted); white-space: nowrap; }

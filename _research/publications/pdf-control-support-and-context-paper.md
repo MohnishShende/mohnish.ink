@@ -8,6 +8,7 @@ description: "Research on coercive control in high-demand religious groups, on r
 source_status: "SSRN preprint; supplied PDF explicitly states not peer reviewed"
 review_status: "Owner-approved for public publication, 25 November 2026"
 publication_key: "paper-03"
+related: ["/publications/cultic-coercion-religiosity-entheogenic-ritual/"]
 ---
 
 {% include site/publication-record.liquid %}

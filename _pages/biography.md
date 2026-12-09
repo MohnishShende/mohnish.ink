@@ -19,5 +19,5 @@ section_label: About
     <p>Source verification, evidence evaluation, chronology reconstruction and uncertainty-aware reporting are central to my analytical work.</p>
     <div class="contact-line"><span>Get in touch</span><a href="mailto:mohnish@mohnish.ink">mohnish@mohnish.ink <span aria-hidden="true">↗</span></a></div>
   </div>
-  <aside class="about-note"><span class="area-number">FOCUS</span><h2>Practical tools.<br>Thoughtful systems.</h2><p>Cybersecurity &amp; infrastructure</p><p>OSINT &amp; intelligence analysis</p><p>Research &amp; writing</p></aside>
+  <aside class="about-note"><figure class="author-portrait"><img src="{{ '/assets/identity/mohnish-brand-portrait.webp' | relative_url }}" width="960" height="960" loading="lazy" alt="Portrait of Mohnish Shende, smiling, wearing glasses, a dark suit and tie, against a grey backdrop"><figcaption>Portrait AI-generated from personal reference photographs</figcaption></figure><span class="area-number">FOCUS</span><h2>Practical tools.<br>Thoughtful systems.</h2><p>Cybersecurity &amp; infrastructure</p><p>OSINT &amp; intelligence analysis</p><p>Research &amp; writing</p></aside>
 </div>

@@ -1,0 +1,14 @@
+{
+  "assets/identity/mohnish-brand-portrait.webp": {
+    "role": "primary homepage hero and About page author portrait",
+    "sha256": "5586562d8cccec6a19560c3e338e7648457395f8352272a32d603bc808278f08",
+    "bytes": 87812,
+    "width": 960,
+    "height": 960,
+    "ai_generated": true,
+    "provenance": "AI-generated portrait created from personal reference photographs supplied by the owner (registered 9 Dec 2026). Not a photograph.",
+    "master": "PNG master (1254 x 1254) retained outside the repository's published site tree.",
+    "alt": "Portrait of Mohnish Shende, smiling, wearing glasses, a dark suit and tie, against a grey backdrop. AI-generated from personal reference photographs.",
+    "fallback": "assets/identity/mohnish-illustration.webp (retained; used only where WebP is not supported)"
+  }
+}

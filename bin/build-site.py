@@ -145,7 +145,7 @@ try:
  if a.prepare_only:sys.exit(0)
  destination=a.destination.resolve()
  if mode=='production' and destination.exists():die('Production output destination must be fresh; previous output is preserved.')
- if destination==source or destination==SOURCE or (source!=SOURCE and destination.is_relative_to(SOURCE)):die('Unsafe build destination.')
+ if destination==source or destination==SOURCE or (mode=='production' and destination.is_relative_to(SOURCE)):die('Unsafe build destination.')
  env=os.environ.copy();env['JEKYLL_ENV']='production' if mode=='production' else 'development'
  env.setdefault('BUNDLE_GEMFILE', str(SOURCE/'Gemfile'))
  if (SOURCE/'vendor/bundle').is_dir():env.setdefault('BUNDLE_PATH', str(SOURCE/'vendor/bundle'))

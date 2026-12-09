@@ -182,7 +182,7 @@
   "assets/third-party/notices/lit-html-3.1.3-LICENSE": "2b66f9390afde29edfe4314daff93f01fb182e1178053e228120178987e5db75",
   "assets/third-party/notices/speech-rule-engine-4.0.6-LICENSE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
   "assets/third-party/notices/tailwindcss-4.1.18-LICENSE": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985",
-  "bin/build-site.py": "849c8270adc5c92b79de796a94ceef15a7cfc17647576cbc25f5d1f35e7031ed",
+  "bin/build-site.py": "efbfe462e08c7c7731c4b5068b298440f33b347f0f707294749ae47ba4fcc237",
   "bin/check-publication-documents.rb": "0dad118581527df13597b417e8405d2261cca5d76ae6f3d34d08d4a8145ca1f5",
   "robots.txt": "d7f0755e1568f0c98beea7302652e9a7ab59d3ec12b1daf5fb48b54a84b65376"
 }

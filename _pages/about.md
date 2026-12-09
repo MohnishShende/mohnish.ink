@@ -18,8 +18,8 @@ home: true
     <div class="hero-actions"><a class="button-primary" href="{{ '/about/' | relative_url }}">About my work <span aria-hidden="true">↗</span></a><a class="button-text" href="#areas">Explore research areas <span aria-hidden="true">↓</span></a></div>
   </div>
   <figure class="hero-visual">
-    <div class="portrait-frame"><picture><source type="image/webp" srcset="{{ '/assets/identity/professional_portrait_cutout.webp' | relative_url }}"><img src="{{ '/assets/identity/mohnish-illustration.webp' | relative_url }}" width="960" height="960" fetchpriority="high" alt="Portrait of Mohnish Shende, smiling, wearing glasses and a navy suit"></picture></div>
-    <figcaption>Practical systems. Careful inquiry.<span class="portrait-credit">Portrait AI-generated from personal reference photographs</span></figcaption>
+    <div class="portrait-frame"><picture><source type="image/webp" srcset="{{ '/assets/identity/mohnish-editorial-portrait.webp' | relative_url }}"><img src="{{ '/assets/identity/mohnish-illustration.webp' | relative_url }}" width="960" height="960" fetchpriority="high" alt="Portrait of Mohnish Shende in a navy suit and white shirt, wearing glasses, looking to one side with both hands raised in an explanatory gesture"></picture></div>
+    <figcaption>Practical systems. Careful inquiry.</figcaption>
   </figure>
 </section>
 <section class="research-areas" id="areas" aria-labelledby="areas-title">

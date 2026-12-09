@@ -1,14 +1,21 @@
 {
-  "assets/identity/mohnish-brand-portrait.webp": {
-    "role": "primary homepage hero and About page author portrait",
-    "sha256": "5586562d8cccec6a19560c3e338e7648457395f8352272a32d603bc808278f08",
-    "bytes": 87812,
-    "width": 960,
-    "height": 960,
+  "assets/identity/professional_portrait_cutout.webp": {
+    "role": "primary homepage hero portrait and About page author portrait",
+    "sha256": "950cee3b22b1b85052c70248058afcb39194167ea304591f7060116bf50481bb",
+    "bytes": 101508,
+    "width": 1254,
+    "height": 1254,
+    "alpha": true,
+    "format": "WebP (RGBA, transparent background)",
     "ai_generated": true,
-    "provenance": "AI-generated portrait created from personal reference photographs supplied by the owner (registered 9 Dec 2026). Not a photograph.",
-    "master": "PNG master (1254 x 1254) retained outside the repository's published site tree.",
-    "alt": "Portrait of Mohnish Shende, smiling, wearing glasses, a dark suit and tie, against a grey backdrop. AI-generated from personal reference photographs.",
+    "provenance": "Transparent cutout of the portrait family AI-generated from personal reference photographs supplied by the owner (registered 9 Dec 2026). Not a photograph.",
+    "master": "PNG cutout supplied by the owner (1254 x 1254, RGBA) retained outside the published site tree in .work/masters/identity/.",
+    "alt": "Portrait of Mohnish Shende, smiling, wearing glasses and a navy suit.",
     "fallback": "assets/identity/mohnish-illustration.webp (retained; used only where WebP is not supported)"
+  },
+  "previous_portrait_superseded": {
+    "path": "assets/identity/mohnish-brand-portrait.webp (removed from the site tree; retained at .work/masters/identity/previous/mohnish-brand-portrait.webp and in git history at af5fa08)",
+    "sha256": "see git history at af5fa08",
+    "role": "superseded grey-backdrop portrait with CSS edge feathering"
   }
 }

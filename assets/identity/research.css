@@ -70,10 +70,10 @@ body > .container[role="main"] { margin-top: 0 !important; }
 .portrait-frame { position: relative; z-index: 1; max-width: 385px; margin: auto; }
 .portrait-frame img { width: 100%; height: auto; display: block; filter: saturate(.8); }
 .portrait-frame picture { display: block; }
-.portrait-frame img { aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 15%; -webkit-mask-image: radial-gradient(ellipse 60% 62% at 50% 45%, #000 70%, transparent 100%); mask-image: radial-gradient(ellipse 60% 62% at 50% 45%, #000 70%, transparent 100%); }
+.portrait-frame img { aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 15%; }
 .portrait-credit { display: block; margin-top: 6px; font-size: 9px; letter-spacing: .1em; }
 .author-portrait { margin: 0 0 32px; }
-.author-portrait img { display: block; width: 100%; max-width: 260px; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 15%; -webkit-mask-image: radial-gradient(ellipse 60% 62% at 50% 45%, #000 70%, transparent 100%); mask-image: radial-gradient(ellipse 60% 62% at 50% 45%, #000 70%, transparent 100%); filter: saturate(.8); }
+.author-portrait img { display: block; width: 100%; max-width: 260px; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 15%; filter: saturate(.8); }
 .author-portrait figcaption { margin-top: 10px; font-size: 10px; text-transform: uppercase; letter-spacing: .13em; color: var(--identity-muted); }
 .hero-visual figcaption { text-align: center; margin-top: 35px; font-size: 10px; text-transform: uppercase; letter-spacing: .13em; color: var(--identity-muted); }
 .research-areas { border-top: 1px solid var(--identity-line); padding-top: 30px; }

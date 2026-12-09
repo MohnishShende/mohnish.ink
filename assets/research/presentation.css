@@ -18,6 +18,18 @@
 .card-abstract summary { cursor:pointer; color:var(--identity-accent); padding:5px 0; }
 .card-abstract div { color:var(--identity-muted); padding-top:15px; }
 .card-actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:auto; padding-top:20px; border-top:1px solid var(--identity-line); font-size:12px; }
+.card-topics { display:flex; flex-wrap:wrap; gap:7px; margin:0 0 18px; padding:0; list-style:none; }
+.card-topics li { font-size:11px; line-height:1.4; padding:4px 9px; border-radius:4px; background:var(--identity-surface); color:var(--identity-muted); border:1px solid var(--identity-line); }
+.card-proposed { color:var(--identity-accent); font-weight:600; }
+.filter-toolbar { display:none; flex-direction:column; gap:14px; margin:0 0 28px; padding:18px 20px; border:1px solid var(--identity-line); border-radius:6px; background:var(--identity-surface); }
+.filter-toolbar.is-ready { display:flex; }
+.filter-row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.filter-label { font-size:10px; letter-spacing:.12em; text-transform:uppercase; font-weight:600; color:var(--identity-muted); margin-right:6px; min-width:54px; }
+.filter-pill { appearance:none; background:var(--identity-bg); color:var(--identity-muted); border:1px solid var(--identity-line); border-radius:4px; padding:5px 11px; font-size:12px; line-height:1.4; cursor:pointer; }
+.filter-pill:hover { color:var(--identity-text); border-color:var(--identity-accent); }
+.filter-pill[aria-pressed="true"] { background:var(--identity-accent); color:var(--identity-button-text); border-color:var(--identity-accent); font-weight:500; }
+.filter-empty { display:none; color:var(--identity-muted); font-size:14px; padding:18px 0; }
+.filter-empty.is-visible { display:block; }
 .research-site :is(a,summary,button):focus-visible { outline:2px solid var(--identity-accent); outline-offset:5px; border-radius:2px; }
 .visually-hidden { position:absolute!important; width:1px!important; height:1px!important; padding:0!important; margin:-1px!important; overflow:hidden!important; clip:rect(0,0,0,0)!important; white-space:nowrap!important; border:0!important; }
 .cv-pending { padding:28px; border:1px solid var(--identity-line); border-radius:6px; margin:28px 0; }

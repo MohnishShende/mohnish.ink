@@ -1,11 +1,44 @@
 <link rel="stylesheet" href="{{ '/assets/research/presentation.css' | relative_url }}">
-{% assign entries = site.research | where: 'section_label', page.title | where_exp: 'entry', 'entry.catalog_hidden != true' | sort: 'title' %}
-<div class="index-intro">{% unless site.publication_mode == 'production' and entries.size == 0 %}<p>{{ page.index_intro | escape }}</p>{% endunless %}<span class="index-count">{{ entries.size }} texts</span></div>
+{% assign entries = site.research | where: 'section_label', page.title | where_exp: 'entry', 'entry.catalog_hidden != true' | sort: 'sort_key' %}
+<div class="index-intro">{% if page.index_intro and page.index_intro != '' %}{% unless site.publication_mode == 'production' and entries.size == 0 %}<p>{{ page.index_intro | escape }}</p>{% endunless %}{% else %}<span></span>{% endif %}<span class="index-count" data-index-count>{% if entries.size == 1 %}1 text{% else %}{{ entries.size }} texts{% endif %}</span></div>
 {% if page.title == 'Publications' %}<p><a href="{{ '/publications.xml' | relative_url }}">Publication feed (RSS)</a></p>{% endif %}
 <nav class="section-directory" aria-label="Research sections">
 {% for item in site.data.research_sections %}<a href="{{ item.url | relative_url }}"{% if item.title == page.title %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>{% endfor %}
 </nav>
+{% if entries.size > 1 %}
+{% assign statuses = '' | split: '' %}
+{% assign topics = '' | split: '' %}
+{% for entry in entries %}
+  {% assign m = site.data.article_cards[entry.permalink] %}
+  {% assign sg = m.status_group | default: m.category %}
+  {% if sg and sg != '' %}{% unless statuses contains sg %}{% assign statuses = statuses | push: sg %}{% endunless %}{% endif %}
+  {% if m.topics %}{% for t in m.topics %}{% unless topics contains t %}{% assign topics = topics | push: t %}{% endunless %}{% endfor %}{% endif %}
+{% endfor %}
+{% assign topics = topics | sort %}
+<div class="filter-toolbar" data-research-toolbar role="region" aria-label="Filter and sort works">
+  {% if statuses.size > 1 %}
+  <div class="filter-row">
+    <span class="filter-label">Status</span>
+    <button type="button" class="filter-pill" data-filter-status="all" aria-pressed="true">All</button>
+    {% for s in statuses %}<button type="button" class="filter-pill" data-filter-status="{{ s | escape }}" aria-pressed="false">{{ s | escape }}</button>{% endfor %}
+  </div>
+  {% endif %}
+  {% if topics.size > 1 %}
+  <div class="filter-row">
+    <span class="filter-label">Topic</span>
+    <button type="button" class="filter-pill" data-filter-topic="all" aria-pressed="true">All topics</button>
+    {% for t in topics %}<button type="button" class="filter-pill" data-filter-topic="{{ t | escape }}" aria-pressed="false">{{ t | escape }}</button>{% endfor %}
+  </div>
+  {% endif %}
+  <div class="filter-row">
+    <span class="filter-label">Order</span>
+    <button type="button" class="filter-pill" data-sort-mode="chronological" aria-pressed="true">Chronological</button>
+    <button type="button" class="filter-pill" data-sort-mode="title" aria-pressed="false">Title A–Z</button>
+  </div>
+</div>
+{% endif %}
 {% if entries.size == 0 %}<p class="section-description">No articles are available for publication in this section.</p>{% endif %}
+<p class="filter-empty" data-filter-empty role="status">No works match the selected filters.</p>
 <div class="publication-grid">
 {% for entry in entries %}{% include site/article-card.liquid entry=entry %}{% endfor %}
 </div>

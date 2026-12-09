@@ -19,18 +19,23 @@
     "alt": "An ornate wooden table stands alone among dense tropical foliage, tree roots and ferns in a sunlit forest."
   },
   "artex-chronology.svg": {
-    "alt": "Chronology"
+    "alt": "Timeline of public ARTEX reporting milestones from July to November 2026.",
+    "description": "Selected documented milestones in 2026: July–August (public release and earliest reported malicious use); October (repository withdrawal and Microsoft and GTIG reporting); 4–6 November (CERT-In, CERT-EU and Microsoft advisories); 12–13 November (Salesforce, FBI and Amazon reports); and 20–26 November (cross-sector warnings and broader defensive analysis)."
   },
   "artex-containment-timeline.svg": {
-    "alt": "Containment timeline"
+    "alt": "Four-stage operational containment sequence from T0 observable event through T3 verified containment.",
+    "description": "Sequential defensive intervals: T0 (Observable event), T1 (Detection), T2 (Decision), and T3 (Verified containment)."
   },
   "artex-corroboration.svg": {
-    "alt": "Corroboration"
+    "alt": "Decision flowchart for evaluating claims inside a captured agent record against independent corroborating telemetry.",
+    "description": "Analytical workflow distinguishing verified receipt of a captured agent record from the truth of claims inside that record: when independent corroboration is available, assess supporting telemetry; when unavailable, retain as an unverified claim and document confidence and limitations."
   },
   "artex-evidence.svg": {
-    "alt": "Evidence"
+    "alt": "Five-rung analytical evidence ladder progressing from targeting to business impact.",
+    "description": "Analytical model (not a measured incident sequence) distinguishing five evidentiary thresholds: Targeting (hostile interest or requests), Authentication (accepted identity credentials), Authorization (effective permissions), Material access (actual resource or data access), and Business impact (loss, disclosure or disruption)."
   },
   "artex-exposure-controls.svg": {
-    "alt": "Exposure controls"
+    "alt": "Mapping of attack-progression exposures to defensive controls across four stages.",
+    "description": "Pairs exposure stages—external exposure, potential unauthorized access, excessive delegated trust, and potential business impact—with corresponding defensive controls: exposure reduction, identity controls, least privilege, and rapid containment."
   }
 }

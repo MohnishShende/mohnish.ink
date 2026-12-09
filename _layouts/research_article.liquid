@@ -2,8 +2,9 @@
 layout: research
 ---
 <link rel="stylesheet" href="{{ '/assets/research/migration.css' | relative_url }}">
+{% assign meta = site.data.article_cards[page.permalink] %}
 <div class="article-meta">
-  <span>{{ page.source_status | escape }}</span>
+  <span>{{ meta.presentation_status | default: page.source_status | escape }}</span>
   {% case page.section_label %}
     {% when 'Essays' %}{% assign section_url = '/essays/' %}
     {% when 'Publications' %}{% assign section_url = '/publications/' %}
@@ -12,5 +13,72 @@ layout: research
   {% endcase %}
   <a href="{{ section_url | relative_url }}">Back to {{ page.section_label | escape }}</a>
 </div>
-<div class="article-documents">{% include site/approved-document.liquid article_url=page.permalink title=page.title %}</div>
+{% if meta.authors or meta.date_label %}
+<div class="article-byline-bar">
+  {% if meta.authors %}<span>{{ meta.authors | join: ', ' | escape }}</span>{% endif %}
+  {% if meta.authors and meta.date_label %}<span aria-hidden="true">·</span>{% endif %}
+  {% if meta.date_label %}<span>{{ meta.date_label | escape }}</span>{% endif %}
+</div>
+{% endif %}
+{% if meta.topics and meta.topics.size > 0 %}<ul class="article-topics" aria-label="Research topics">{% for t in meta.topics %}<li>{{ t | escape }}</li>{% endfor %}</ul>{% endif %}
+{% capture doc_links %}{% include site/approved-document.liquid article_url=page.permalink title=page.title %}{% endcapture %}
+{% assign doc_links_trimmed = doc_links | strip %}
+{% if doc_links_trimmed != '' %}<div class="article-documents">{{ doc_links_trimmed }}</div>{% endif %}
 {{ content }}
+
+{% assign cite_year = meta.citation_year | default: 'n.d.' %}
+{% assign bib_key = 'shende_' | append: page.slug | replace: '-', '_' %}
+{% assign status_note = meta.presentation_status | default: page.source_status %}
+<section class="citation-section" aria-labelledby="cite-this-work">
+  <h2 id="cite-this-work">Suggested citation</h2>
+  <div class="citation-box" id="citation-text-{{ page.slug }}">Shende, M. ({{ cite_year | escape }}). <em>{{ page.title | escape }}</em> [{{ status_note | escape }}]. {{ page.url | absolute_url | escape }}</div>
+  <div class="citation-controls">
+    <button type="button" class="copy-citation-btn" data-copy-target="citation-text-{{ page.slug }}">Copy citation</button>
+    <button type="button" class="copy-citation-btn" data-copy-target="bibtex-{{ page.slug }}">Copy BibTeX</button>
+    <button type="button" class="copy-citation-btn" data-copy-target="ris-{{ page.slug }}">Copy RIS</button>
+  </div>
+  <details class="citation-export">
+    <summary>BibTeX</summary>
+<pre id="bibtex-{{ page.slug }}">@misc{ {{- bib_key | escape -}},
+  author = {Shende, Mohnish},
+  title = { {{- page.title | escape -}} },{% if cite_year != 'n.d.' %}
+  year = { {{- cite_year | escape -}} },{% endif %}
+  note = { {{- status_note | escape -}} },
+  url = { {{- page.url | absolute_url | escape -}} }
+}</pre>
+  </details>
+  <details class="citation-export">
+    <summary>RIS</summary>
+<pre id="ris-{{ page.slug }}">TY  - GEN
+TI  - {{ page.title | escape }}
+AU  - Shende, Mohnish{% if cite_year != 'n.d.' %}
+PY  - {{ cite_year | escape }}{% endif %}
+M3  - {{ status_note | escape }}
+UR  - {{ page.url | absolute_url | escape }}{% if meta.topics %}{% for kw in meta.topics %}
+KW  - {{ kw | escape }}{% endfor %}{% endif %}
+ER  -</pre>
+  </details>
+</section>
+
+{% if meta.related and meta.related.size > 0 %}
+{% assign related_docs = '' | split: '' %}
+{% for rel_url in meta.related %}
+  {% assign rel_doc = site.research | where: 'permalink', rel_url | first %}
+  {% if rel_doc and rel_doc.catalog_hidden != true %}{% assign related_docs = related_docs | push: rel_doc %}{% endif %}
+{% endfor %}
+{% if related_docs.size > 0 %}
+<section class="related-research" aria-labelledby="related-research">
+  <h2 id="related-research">Related research</h2>
+  <ul class="related-list">
+    {% for rdoc in related_docs %}
+      {% assign rmeta = site.data.article_cards[rdoc.permalink] %}
+      <li>
+        <span class="related-kicker">{{ rdoc.section_label | escape }}{% if rmeta.category %} · {{ rmeta.category | escape }}{% endif %}</span>
+        <a href="{{ rdoc.url | relative_url }}">{{ rdoc.title | escape }}</a>
+        {% if rmeta.summary %}<p>{{ rmeta.summary | escape }}</p>{% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endif %}

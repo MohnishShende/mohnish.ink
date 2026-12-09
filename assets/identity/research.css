@@ -32,8 +32,11 @@ body { background: var(--identity-bg); color: var(--identity-text); -webkit-font
 body > .container[role="main"] { margin-top: 0 !important; }
 #navbar { background: var(--identity-bg) !important; border-bottom: 1px solid var(--identity-line); box-shadow: none; min-height: 78px; }
 #navbar > .container { min-height: 78px; gap: 28px; }
-#navbar > .container::before { content: "MS"; font-size: 16px; font-weight: 700; letter-spacing: -.06em; display: grid; place-items: center; width: 40px; height: 40px; flex-shrink: 0; border: 1px solid var(--identity-line); border-radius: 50%; color: var(--identity-accent); }
+#navbar .navbar-monogram { font-size: 16px; font-weight: 700; letter-spacing: -.06em; display: grid; place-items: center; width: 40px; height: 40px; flex-shrink: 0; border: 1px solid var(--identity-line); border-radius: 50%; color: var(--identity-accent); text-decoration: none; }
+#navbar .navbar-monogram:hover { border-color: var(--identity-accent); color: var(--identity-text); text-decoration: none; }
 #navbar .navbar-brand { display: none; }
+.skip-link { position: absolute; left: -9999px; top: 10px; z-index: 2000; padding: 10px 16px; background: var(--identity-accent); color: var(--identity-button-text); font-size: 13px; font-weight: 600; border-radius: 4px; text-decoration: none; }
+.skip-link:focus { left: 16px; }
 #navbar .navbar-collapse { justify-content: flex-end; }
 #navbar .navbar-menu-list { gap: 10px; align-items: center; }
 #navbar .nav-link { font-size: 13px; font-weight: 500; letter-spacing: .01em; padding: 9px 7px; color: var(--identity-muted); white-space: nowrap; }

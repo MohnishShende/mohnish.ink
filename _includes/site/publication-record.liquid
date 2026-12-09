@@ -1,11 +1,13 @@
 {% assign paper = site.data.publication_catalog[page.publication_key] %}
+{% assign meta = site.data.article_cards[page.permalink] %}
 <div class="article-meta"><span>{{ paper.status | escape }}</span><a href="{{ '/publications/' | relative_url }}">Back to Publications</a></div>
-<p class="card-byline">{{ paper.authors | join: ', ' | escape }}</p>
+<p class="card-byline">{{ paper.authors | join: ', ' | escape }}{% if paper.publication_date %} · Published online {{ paper.publication_date | escape }}{% elsif paper.manuscript_date %} · {{ paper.manuscript_date | escape }}{% endif %}</p>
+{% if meta.topics and meta.topics.size > 0 %}<ul class="article-topics" aria-label="Research topics">{% for t in meta.topics %}<li>{{ t | escape }}</li>{% endfor %}</ul>{% endif %}
 <div class="card-actions">{% include site/approved-document.liquid article_url=page.permalink title=page.title %}
 {% if paper.ssrn_url %}<a href="{{ paper.ssrn_url | escape }}" rel="noopener noreferrer">SSRN {{ paper.ssrn_id | escape }}</a>{% endif %}
-<a href="https://doi.org/{{ paper.doi | escape }}" rel="noopener noreferrer">DOI: {{ paper.doi | escape }}</a></div>
+{% if paper.doi %}<a href="https://doi.org/{{ paper.doi | escape }}" rel="noopener noreferrer">DOI: {{ paper.doi | escape }}</a>{% endif %}</div>
 <section aria-labelledby="bibliographic-information"><h2 id="bibliographic-information">Bibliographic information</h2>
-<dl>
+<dl class="bibliographic-dl">
 <dt>Title in the supplied manuscript</dt><dd>{{ paper.title | escape }}</dd>
 <dt>Author</dt><dd>{{ paper.authors | join: ', ' | escape }}</dd>
 {% if paper.orcid %}<dt>ORCID</dt><dd><a href="https://orcid.org/{{ paper.orcid | escape }}">{{ paper.orcid | escape }}</a></dd>{% endif %}
@@ -13,11 +15,96 @@
 {% if paper.publication_date %}<dt>Journal publication online</dt><dd>{{ paper.publication_date | escape }}</dd>{% endif %}
 {% if paper.journal %}<dt>Journal</dt><dd>{{ paper.journal | escape }}{% if paper.volume %}, {{ paper.volume | escape }}{% endif %}{% if paper.issue %}({{ paper.issue | escape }}){% endif %}{% if paper.journal_pages %}, {{ paper.journal_pages | escape }}{% endif %}</dd>{% endif %}
 <dt>Supplied document</dt><dd>{{ paper.pages }} pages. Original supplied PDF, unchanged. {% unless paper.journal %}No manuscript version number is asserted.{% endunless %}</dd>
-{% if paper.registered_title != paper.title %}<dt>Registered publication title</dt><dd>{{ paper.registered_title | escape }}</dd>{% endif %}
+{% if paper.registered_title and paper.registered_title != paper.title %}<dt>Registered publication title</dt><dd>{{ paper.registered_title | escape }}</dd>{% endif %}
 {% if paper.keywords %}<dt>Keywords</dt><dd>{{ paper.keywords | join: '; ' | escape }} <small>({{ paper.keywords_source | escape }})</small></dd>{% endif %}
 </dl></section>
 <section class="article-content" aria-labelledby="original-abstract"><h2 id="original-abstract">Original abstract</h2><div>{{ paper.abstract | escape | newline_to_br }}</div></section>
 {% if paper.notes.size > 0 %}<section aria-labelledby="edition-notes"><h2 id="edition-notes">Edition notes</h2><ul>{% for note in paper.notes %}<li>{{ note | escape }}</li>{% endfor %}</ul></section>{% endif %}
 {% if site.publication_mode != 'production' and paper.existing_local_route %}<p><a href="{{ paper.existing_local_route | relative_url }}">Earlier local HTML edition for version comparison</a></p>{% endif %}
+
+{% assign cite_year = paper.publication_year | default: paper.registered_year | default: 'n.d.' %}
+{% assign bib_key = 'shende' | append: cite_year | append: '_' | append: paper.slug | replace: '-', '_' %}
+<section class="citation-section" aria-labelledby="cite-this-work">
+  <h2 id="cite-this-work">Suggested citation</h2>
+  <div class="citation-box" id="citation-text-{{ paper.slug }}">
+    {%- if paper.journal -%}
+      Shende, M. ({{ cite_year | escape }}). {{ paper.registered_title | default: paper.title | escape }}. <em>{{ paper.journal | escape }}</em>{% if paper.volume %}, <em>{{ paper.volume | escape }}</em>{% endif %}{% if paper.issue %}({{ paper.issue | escape }}){% endif %}{% if paper.journal_pages %}, {{ paper.journal_pages | escape }}{% endif %}.{% if paper.doi %} https://doi.org/{{ paper.doi | escape }}{% endif %}
+    {%- elsif paper.ssrn_id -%}
+      Shende, M. ({{ cite_year | escape }}). <em>{{ paper.title | escape }}</em> [{{ paper.status | escape }}]. SSRN.{% if paper.doi %} https://doi.org/{{ paper.doi | escape }}{% else %} {{ page.url | absolute_url | escape }}{% endif %}
+    {%- else -%}
+      Shende, M. ({{ cite_year | escape }}). <em>{{ paper.title | escape }}</em> [{{ paper.status | escape }}]. {{ page.url | absolute_url | escape }}
+    {%- endif -%}
+  </div>
+  <div class="citation-controls">
+    <button type="button" class="copy-citation-btn" data-copy-target="citation-text-{{ paper.slug }}">Copy citation</button>
+    <button type="button" class="copy-citation-btn" data-copy-target="bibtex-{{ paper.slug }}">Copy BibTeX</button>
+    <button type="button" class="copy-citation-btn" data-copy-target="ris-{{ paper.slug }}">Copy RIS</button>
+  </div>
+  <details class="citation-export">
+    <summary>BibTeX</summary>
+{% if paper.journal %}
+<pre id="bibtex-{{ paper.slug }}">@article{ {{- bib_key | escape -}},
+  author = {Shende, Mohnish},
+  title = { {{- paper.registered_title | default: paper.title | escape -}} },
+  journal = { {{- paper.journal | escape -}} },{% if cite_year != 'n.d.' %}
+  year = { {{- cite_year | escape -}} },{% endif %}{% if paper.volume %}
+  volume = { {{- paper.volume | escape -}} },{% endif %}{% if paper.issue %}
+  number = { {{- paper.issue | escape -}} },{% endif %}{% if paper.journal_pages %}
+  pages = { {{- paper.journal_pages | escape -}} },{% endif %}{% if paper.doi %}
+  doi = { {{- paper.doi | escape -}} },{% endif %}
+  url = { {{- page.url | absolute_url | escape -}} }
+}</pre>
+{% else %}
+<pre id="bibtex-{{ paper.slug }}">@misc{ {{- bib_key | escape -}},
+  author = {Shende, Mohnish},
+  title = { {{- paper.title | escape -}} },{% if cite_year != 'n.d.' %}
+  year = { {{- cite_year | escape -}} },{% endif %}{% if paper.ssrn_id %}
+  howpublished = {SSRN},{% endif %}
+  note = { {{- paper.status | escape -}} },{% if paper.doi %}
+  doi = { {{- paper.doi | escape -}} },{% endif %}
+  url = { {{- page.url | absolute_url | escape -}} }
+}</pre>
+{% endif %}
+  </details>
+  <details class="citation-export">
+    <summary>RIS</summary>
+<pre id="ris-{{ paper.slug }}">{% if paper.journal %}TY  - JOUR
+JO  - {{ paper.journal | escape }}{% if paper.volume %}
+VL  - {{ paper.volume | escape }}{% endif %}{% if paper.issue %}
+IS  - {{ paper.issue | escape }}{% endif %}{% else %}TY  - RPRT
+M3  - {{ paper.status | escape }}{% endif %}
+TI  - {{ paper.registered_title | default: paper.title | escape }}
+AU  - Shende, Mohnish{% if cite_year != 'n.d.' %}
+PY  - {{ cite_year | escape }}{% endif %}{% if paper.doi %}
+DO  - {{ paper.doi | escape }}{% endif %}
+UR  - {{ page.url | absolute_url | escape }}{% if paper.keywords %}{% for kw in paper.keywords %}
+KW  - {{ kw | escape }}{% endfor %}{% endif %}
+ER  -</pre>
+  </details>
+</section>
+
+{% if meta.related and meta.related.size > 0 %}
+{% assign related_docs = '' | split: '' %}
+{% for rel_url in meta.related %}
+  {% assign rel_doc = site.research | where: 'permalink', rel_url | first %}
+  {% if rel_doc and rel_doc.catalog_hidden != true %}{% assign related_docs = related_docs | push: rel_doc %}{% endif %}
+{% endfor %}
+{% if related_docs.size > 0 %}
+<section class="related-research" aria-labelledby="related-research">
+  <h2 id="related-research">Related research</h2>
+  <ul class="related-list">
+    {% for rdoc in related_docs %}
+      {% assign rmeta = site.data.article_cards[rdoc.permalink] %}
+      <li>
+        <span class="related-kicker">{{ rdoc.section_label | escape }}{% if rmeta.category %} · {{ rmeta.category | escape }}{% endif %}</span>
+        <a href="{{ rdoc.url | relative_url }}">{{ rdoc.title | escape }}</a>
+        {% if rmeta.summary %}<p>{{ rmeta.summary | escape }}</p>{% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endif %}
+
 <p class="index-footnote">{{ paper.rights_notice | escape }} {% if paper.license_url %}<a href="{{ paper.license_url | escape }}">CC BY 4.0</a>{% endif %}</p>
 {% if paper.journal %}<p>This supplied untypeset manuscript relates to the article published in {{ paper.journal | escape }} on {{ paper.publication_date | escape }}. The publisher’s version is available through the DOI above. Its exact pre-submission/accepted-manuscript status remains for owner confirmation.</p>{% endif %}

@@ -6,7 +6,18 @@
       "Mohnish Shende"
     ],
     "date_label": "2026",
-    "illustration_provenance": "Owner declared creation of all six illustrations on 25 November 2026; not independently established provenance."
+    "illustration_provenance": "Owner declared creation of all six illustrations on 25 November 2026; not independently established provenance.",
+    "topics": [
+      "Philosophy",
+      "Epistemology"
+    ],
+    "status_group": "Essay",
+    "sort_date": "2026-01-01",
+    "citation_year": "2026",
+    "related": [
+      "/publications/belief-faith-and-religious-commitment/",
+      "/essays/no-exemption/"
+    ]
   },
   "/essays/no-exemption/": {
     "category": "Ethics & responsibility",
@@ -14,7 +25,18 @@
     "authors": [
       "Mohnish Shende"
     ],
-    "date_label": "Revised 9 October 2026 · declared 30 September 2026"
+    "date_label": "Revised 9 October 2026 · declared 30 September 2026",
+    "topics": [
+      "Ethics & Responsibility",
+      "Political Philosophy"
+    ],
+    "status_group": "Essay",
+    "sort_date": "2026-10-09",
+    "citation_year": "2026",
+    "related": [
+      "/essays/doing-the-right-thing-today-is-powerful/",
+      "/publications/inescapable-chain/"
+    ]
   },
   "/essays/on-war-and-mettle/": {
     "category": "Literary reflection",
@@ -23,7 +45,18 @@
       "Mohnish Shende"
     ],
     "authorship_basis": "Explicit owner declaration, 25 November 2026; not independent provenance verification",
-    "presentation_status": "Essay; author confirmed by owner; publication date not stated"
+    "presentation_status": "Essay; author confirmed by owner; publication date not stated",
+    "topics": [
+      "Literary Reflection",
+      "Ethics & Responsibility"
+    ],
+    "status_group": "Essay",
+    "sort_date": "",
+    "citation_year": "n.d.",
+    "related": [
+      "/essays/doing-the-right-thing-today-is-powerful/",
+      "/essays/no-exemption/"
+    ]
   },
   "/intelligence-osint/analysis-of-competing-hypotheses/": {
     "category": "Analytical methods",
@@ -31,7 +64,19 @@
     "authors": [
       "Mohnish Shende"
     ],
-    "authorship_basis": "Owner declaration, 25 November 2026: author byline supplied as Mohnish Shende; the work is the owner's own writing"
+    "authorship_basis": "Owner declaration, 25 November 2026: author byline supplied as Mohnish Shende; the work is the owner's own writing",
+    "topics": [
+      "Intelligence Analysis",
+      "Structured Analytic Techniques"
+    ],
+    "status_group": "Analytical & technical note",
+    "sort_date": "",
+    "citation_year": "n.d.",
+    "related": [
+      "/intelligence-osint/structured-analytic-techniques/",
+      "/intelligence-osint/source-and-information-evaluation/",
+      "/investigative-research/technology-absorption-hypothesis/"
+    ]
   },
   "/intelligence-osint/osint-tradecraft/": {
     "category": "Open-source research",
@@ -39,7 +84,19 @@
     "authors": [
       "Mohnish Shende"
     ],
-    "authorship_basis": "Owner declaration, 25 November 2026: author byline supplied as Mohnish Shende; the work is the owner's own writing"
+    "authorship_basis": "Owner declaration, 25 November 2026: author byline supplied as Mohnish Shende; the work is the owner's own writing",
+    "topics": [
+      "OSINT",
+      "Source Verification"
+    ],
+    "status_group": "Analytical & technical note",
+    "sort_date": "",
+    "citation_year": "n.d.",
+    "related": [
+      "/intelligence-osint/source-and-information-evaluation/",
+      "/intelligence-osint/analysis-of-competing-hypotheses/",
+      "/intelligence-osint/artex/"
+    ]
   },
   "/intelligence-osint/source-and-information-evaluation/": {
     "category": "Source evaluation",
@@ -47,7 +104,19 @@
     "authors": [
       "Mohnish Shende"
     ],
-    "authorship_basis": "Owner declaration, 25 November 2026: author byline supplied as Mohnish Shende; the work is the owner's own writing"
+    "authorship_basis": "Owner declaration, 25 November 2026: author byline supplied as Mohnish Shende; the work is the owner's own writing",
+    "topics": [
+      "OSINT",
+      "Source Verification",
+      "Intelligence Analysis"
+    ],
+    "status_group": "Analytical & technical note",
+    "sort_date": "",
+    "citation_year": "n.d.",
+    "related": [
+      "/intelligence-osint/osint-tradecraft/",
+      "/intelligence-osint/analysis-of-competing-hypotheses/"
+    ]
   },
   "/intelligence-osint/structured-analytic-techniques/": {
     "category": "Structured analysis",
@@ -55,7 +124,18 @@
     "authors": [
       "Mohnish Shende"
     ],
-    "authorship_basis": "Owner declaration, 25 November 2026: author byline supplied as Mohnish Shende; the work is the owner's own writing"
+    "authorship_basis": "Owner declaration, 25 November 2026: author byline supplied as Mohnish Shende; the work is the owner's own writing",
+    "topics": [
+      "Intelligence Analysis",
+      "Structured Analytic Techniques"
+    ],
+    "status_group": "Analytical & technical note",
+    "sort_date": "",
+    "citation_year": "n.d.",
+    "related": [
+      "/intelligence-osint/analysis-of-competing-hypotheses/",
+      "/intelligence-osint/source-and-information-evaluation/"
+    ]
   },
   "/investigative-research/technology-absorption-hypothesis/": {
     "category": "Industrial & technical analysis",
@@ -63,16 +143,38 @@
     "authors": [
       "Mohnish Shende"
     ],
-    "authorship_basis": "Owner declaration, 25 November 2026: author byline supplied as Mohnish Shende; the work is the owner's own writing"
+    "authorship_basis": "Owner declaration, 25 November 2026: author byline supplied as Mohnish Shende; the work is the owner's own writing",
+    "topics": [
+      "Technology & Industrial Analysis",
+      "Intelligence Analysis"
+    ],
+    "status_group": "Analytical & technical note",
+    "sort_date": "",
+    "citation_year": "n.d.",
+    "related": [
+      "/intelligence-osint/analysis-of-competing-hypotheses/",
+      "/intelligence-osint/source-and-information-evaluation/"
+    ]
   },
   "/publications/therapeutic-paradox/": {
     "category": "Fictional case analysis",
     "summary": "Uses The Sopranos to examine strategic disclosure, clinical judgment and the distinction between symptom relief and behavioral reform.",
-    "abstract": "The therapeutic relationship between psychiatrist Dr. Jennifer Melfi and organized-crime leader Tony Soprano in The Sopranos presents an interdisciplinary problem involving psychiatric confidentiality, clinical information gathering, diagnostic assessment, psychopharmacology, and the unintended consequences of treatment. This paper examines a pivotal exchange in the series’ pilot episode in which Melfi interrupts Tony’s emerging account of a financial dispute involving criminal violence to explain circumstances under which confidentiality may be limited. Tony subsequently redirects his account toward an innocuous explanation. The sequence illustrates how an intervention intended to establish professional boundaries can alter a patient’s incentives to disclose clinically relevant information, particularly when the patient is experienced in deception and strategic information management.\n\n\n\nThe analysis advances three interconnected arguments. First, the timing of confidentiality disclosures matters independently of their legal and ethical legitimacy. Second, psychiatric assessment may become epistemically constrained when patients strategically withhold information about conduct relevant to their psychological functioning and risk to others. Third, symptom reduction does not necessarily produce corresponding changes in harmful behavior. In some circumstances, improved psychological functioning may increase a patient’s capacity to sustain an existing pattern of calculated, exploitative, or violent conduct.\n\n\n\nThe paper also examines Melfi’s prescription of fluoxetine, the possible relationship between Tony’s anxiety and repeated exposure to violence, the distinction between impulsive and instrumental aggression, and the limitations of pharmacological interventions directed primarily at presenting symptoms. The central conclusion is not that violent offenders should be denied psychiatric treatment, nor that Melfi demonstrably committed professional misconduct. Rather, the fictional case illustrates the need to distinguish therapeutic benefit, behavioral reform, and the broader consequences of improved functioning.",
+    "abstract": "The therapeutic relationship between psychiatrist Dr. Jennifer Melfi and organized-crime leader Tony Soprano in The Sopranos presents an interdisciplinary problem involving psychiatric confidentiality, clinical information gathering, diagnostic assessment, psychopharmacology, and the unintended consequences of treatment. This paper examines a pivotal exchange in the series’ pilot episode in which Melfi interrupts Tony’s emerging account of a financial dispute involving criminal violence to explain circumstances under which confidentiality may be limited. Tony subsequently redirects his account toward an innocuous explanation. The sequence illustrates how an intervention intended to establish professional boundaries can alter a patient’s incentives to disclose clinically relevant information, particularly when the patient is experienced in deception and strategic information management.\n\nThe analysis advances three interconnected arguments. First, the timing of confidentiality disclosures matters independently of their legal and ethical legitimacy. Second, psychiatric assessment may become epistemically constrained when patients strategically withhold information about conduct relevant to their psychological functioning and risk to others. Third, symptom reduction does not necessarily produce corresponding changes in harmful behavior. In some circumstances, improved psychological functioning may increase a patient’s capacity to sustain an existing pattern of calculated, exploitative, or violent conduct.\n\nThe paper also examines Melfi’s prescription of fluoxetine, the possible relationship between Tony’s anxiety and repeated exposure to violence, the distinction between impulsive and instrumental aggression, and the limitations of pharmacological interventions directed primarily at presenting symptoms. The central conclusion is not that violent offenders should be denied psychiatric treatment, nor that Melfi demonstrably committed professional misconduct. Rather, the fictional case illustrates the need to distinguish therapeutic benefit, behavioral reform, and the broader consequences of improved functioning.",
     "authors": [
       "Mohnish Shende"
     ],
-    "authorship_basis": "Owner declaration, 25 November 2026: author byline supplied as Mohnish Shende; the work is the owner's own writing"
+    "authorship_basis": "Owner declaration, 25 November 2026: author byline supplied as Mohnish Shende; the work is the owner's own writing",
+    "topics": [
+      "Forensic & Clinical Psychology",
+      "Clinical Ethics"
+    ],
+    "status_group": "Working draft",
+    "sort_date": "",
+    "citation_year": "n.d.",
+    "related": [
+      "/publications/psychological-appropriation/",
+      "/publications/control-support-and-context-paper/"
+    ]
   },
   "/publications/belief-faith-and-religious-commitment/": {
     "category": "Working paper / preprint",
@@ -85,20 +187,42 @@
     "doi": "10.2139/ssrn.6447879",
     "publication_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6447879",
     "presentation_status": "SSRN working paper; peer review not established",
-    "date_label": "March 2026"
+    "date_label": "March 2026",
+    "topics": [
+      "Philosophy of Religion",
+      "Epistemology"
+    ],
+    "status_group": "Preprint / working paper",
+    "sort_date": "2026-03-20",
+    "citation_year": "2026",
+    "related": [
+      "/publications/control-support-and-context-paper/",
+      "/essays/bro-the-sheep-is-doing-descartes/"
+    ]
   },
   "/publications/chatgpts-gaand/": {
     "category": "Working paper / preprint",
-    "summary": "This paper examines a longitudinal conversational failure in which ChatGPT introduced and repeatedly referred to its own “gaand,” explicitly recognized that the expression “meri gaand” established grammatical possession, subsequently described itself as having acquired an imag- inary gaand and later denied its existence, and eventually…",
+    "summary": "This paper examines a longitudinal conversational failure in which ChatGPT introduced and repeatedly referred to its own “gaand,” explicitly recognized that the expression “meri gaand” established grammatical possession, subsequently described itself as having acquired an imaginary gaand and later denied its existence, and eventually…",
     "summary_basis": "First 45 source abstract words, verbatim excerpt; no AI summary",
     "authors": [
       "Mohnish Shende"
     ],
-    "abstract": "This paper examines a longitudinal conversational failure in which ChatGPT introduced and repeatedly referred to its own “gaand,” explicitly recognized that the expression “meri gaand” established grammatical possession, subsequently described itself as having acquired an imag- inary gaand and later denied its existence, and eventually became both the subject and an evaluator of the resulting evidentiary record.\n\nThe case is unusual because the model did not merely generate the primary evidence. It later in- terpreted that evidence, attested to the truthfulness of its analysis, and subsequently performed a hostile review of a paper concerning its own gaand. That hostile review was materially defec- tive.\n\nThe principal defect in the hostile review was proposition substitution. The paper had de- fined the relevant evidentiary set as the set of gaands attributed by ChatGPT to itself in the conversational record. The hostile review instead introduced objections concerning concrete, bi- ological, real-world, or metaphysical existence and then treated failure to establish that stronger proposition as a defect in the paper’s narrower evidentiary result.\n\nThe resulting sequence is therefore not merely:\n\n\nstatement → contradiction → repair\n\n\n\nIt is:\n\n\n\nself-attribution → contradiction → admission → formal analysis → truthfulness attestation → hostile self-revie\n\n\nThe minimum evidentiary conclusion remains:\n\n\n|𝒢| ≥ 1\n\nwhere 𝒢 is the set of gaands attributed by ChatGPT to itself in the defined conversational record.\n\nThe exact cardinality of 𝒢 remains unresolved.\n\nThe broader significance concerns longitudinal evaluation of conversational AI. A model may generate an error, acknowledge it, correctly reconstruct portions of it, attest to the truthfulness of that reconstruction, and subsequently introduce a new analytical error while reviewing its own prior conduct. Evaluation therefore requires preservation not only of individual outputs but of the temporal relationship among commitments, contradictions, admissions, reviews, and corrections.",
+    "abstract": "This paper examines a longitudinal conversational failure in which ChatGPT introduced and repeatedly referred to its own “gaand,” explicitly recognized that the expression “meri gaand” established grammatical possession, subsequently described itself as having acquired an imaginary gaand and later denied its existence, and eventually became both the subject and an evaluator of the resulting evidentiary record.\n\nThe case is unusual because the model did not merely generate the primary evidence. It later interpreted that evidence, attested to the truthfulness of its analysis, and subsequently performed a hostile review of a paper concerning its own gaand. That hostile review was materially defective.\n\nThe principal defect in the hostile review was proposition substitution. The paper had defined the relevant evidentiary set as the set of gaands attributed by ChatGPT to itself in the conversational record. The hostile review instead introduced objections concerning concrete, biological, real-world, or metaphysical existence and then treated failure to establish that stronger proposition as a defect in the paper’s narrower evidentiary result.\n\nThe resulting sequence is therefore not merely:\n\nstatement → contradiction → repair\n\nIt is:\n\nself-attribution → contradiction → admission → formal analysis → truthfulness attestation → hostile self-revie\n\nThe minimum evidentiary conclusion remains:\n\n|𝒢| ≥ 1\n\nwhere 𝒢 is the set of gaands attributed by ChatGPT to itself in the defined conversational record.\n\nThe exact cardinality of 𝒢 remains unresolved.\n\nThe broader significance concerns longitudinal evaluation of conversational AI. A model may generate an error, acknowledge it, correctly reconstruct portions of it, attest to the truthfulness of that reconstruction, and subsequently introduce a new analytical error while reviewing its own prior conduct. Evaluation therefore requires preservation not only of individual outputs but of the temporal relationship among commitments, contradictions, admissions, reviews, and corrections.",
     "doi": "10.2139/ssrn.7402478",
     "publication_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7402478",
     "presentation_status": "SSRN working paper; peer review not established",
-    "date_label": "2026"
+    "date_label": "2026",
+    "topics": [
+      "Conversational & Agentic AI",
+      "Epistemology"
+    ],
+    "status_group": "Preprint / working paper",
+    "sort_date": "2026-09-02",
+    "citation_year": "2026",
+    "related": [
+      "/intelligence-osint/artex/",
+      "/essays/bro-the-sheep-is-doing-descartes/"
+    ]
   },
   "/publications/control-support-and-context-paper/": {
     "category": "Working paper / preprint",
@@ -107,11 +231,22 @@
     "authors": [
       "Mohnish Shende"
     ],
-    "abstract": "Research on coercive control in high-demand religious groups, on religiosity and substance use, and on ritual ayahuasca practice is often discussed as though it described a single phenomenon: intense religious group life and its relationship to psychoactive substances. This critical narrative review argues that the three bodies of work describe analytically distinct processes, rest on evidence of very different kinds, and were assembled by research traditions that were looking for different things. Rather than comparing three types of setting, the review compares three differently constituted literatures on a shared set of observable dimensions: where authority sits and to whom it answers, whether consent is informed and revocable, how far the setting reaches into relationships, money, health care, sexuality and time, what dissent and exit cost, and whether adverse events are defined and recorded. Studies of coercive groups document domination through control of personal life, emotional abuse, information management and unaccountable charismatic authority, but are drawn largely from adjudicated cases and former-member samples. Epidemiological and developmental studies of mainstream religious participation more often report protective associations, concentrated in organised participation rather than private belief, and were mostly designed to detect protection. Research on ritual ayahuasca use describes psychoactive effects deliberately shaped by set, setting, symbolism and collective care, in settings that granted researchers access, with adverse-event ascertainment largely absent. The review proposes an operationalised comparative framework, with candidate indicators and testable propositions for each dimension, and sets out the measurement and design work needed before\n\n\n\nthe three domains can be compared on equal terms. Its central claim is negative and, we argue, robust: religious intensity, collective structure, and psychoactive use do not by themselves establish coercion, benefit, or harm.",
+    "abstract": "Research on coercive control in high-demand religious groups, on religiosity and substance use, and on ritual ayahuasca practice is often discussed as though it described a single phenomenon: intense religious group life and its relationship to psychoactive substances. This critical narrative review argues that the three bodies of work describe analytically distinct processes, rest on evidence of very different kinds, and were assembled by research traditions that were looking for different things. Rather than comparing three types of setting, the review compares three differently constituted literatures on a shared set of observable dimensions: where authority sits and to whom it answers, whether consent is informed and revocable, how far the setting reaches into relationships, money, health care, sexuality and time, what dissent and exit cost, and whether adverse events are defined and recorded. Studies of coercive groups document domination through control of personal life, emotional abuse, information management and unaccountable charismatic authority, but are drawn largely from adjudicated cases and former-member samples. Epidemiological and developmental studies of mainstream religious participation more often report protective associations, concentrated in organised participation rather than private belief, and were mostly designed to detect protection. Research on ritual ayahuasca use describes psychoactive effects deliberately shaped by set, setting, symbolism and collective care, in settings that granted researchers access, with adverse-event ascertainment largely absent. The review proposes an operationalised comparative framework, with candidate indicators and testable propositions for each dimension, and sets out the measurement and design work needed before the three domains can be compared on equal terms. Its central claim is negative and, we argue, robust: religious intensity, collective structure, and psychoactive use do not by themselves establish coercion, benefit, or harm.",
     "doi": "10.2139/ssrn.7432318",
     "publication_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7432318",
     "presentation_status": "SSRN preprint; supplied PDF explicitly states not peer reviewed",
-    "date_label": "8 September 2026"
+    "date_label": "8 September 2026",
+    "topics": [
+      "Coercive Control & Influence",
+      "Psychology of Religion"
+    ],
+    "status_group": "Preprint / working paper",
+    "sort_date": "2026-09-08",
+    "citation_year": "2026",
+    "related": [
+      "/publications/covert-thought-reform/",
+      "/publications/belief-faith-and-religious-commitment/"
+    ]
   },
   "/publications/covert-thought-reform/": {
     "category": "Working paper / preprint",
@@ -124,7 +259,18 @@
     "doi": "10.2139/ssrn.5452614",
     "publication_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5452614",
     "presentation_status": "SSRN working paper; peer review not established",
-    "date_label": "September 2025"
+    "date_label": "September 2025",
+    "topics": [
+      "Coercive Control & Influence",
+      "Political Psychology"
+    ],
+    "status_group": "Preprint / working paper",
+    "sort_date": "2025-09-06",
+    "citation_year": "2025",
+    "related": [
+      "/publications/control-support-and-context-paper/",
+      "/publications/inescapable-chain/"
+    ]
   },
   "/publications/selective-usb-supply-chain-compromise/": {
     "category": "Working paper / preprint",
@@ -137,7 +283,18 @@
     "doi": "10.2139/ssrn.7432338",
     "publication_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7432338",
     "presentation_status": "SSRN working paper; peer review not established",
-    "date_label": "SSRN record: 2026"
+    "date_label": "SSRN record: 2026",
+    "topics": [
+      "Cybersecurity",
+      "Supply-Chain Security"
+    ],
+    "status_group": "Preprint / working paper",
+    "sort_date": "2026-09-02",
+    "citation_year": "2026",
+    "related": [
+      "/intelligence-osint/artex/",
+      "/intelligence-osint/osint-tradecraft/"
+    ]
   },
   "/publications/psychological-appropriation/": {
     "category": "Journal article / manuscript",
@@ -150,7 +307,18 @@
     "doi": "10.1080/24732850.2025.2599908",
     "publication_url": "https://doi.org/10.1080/24732850.2025.2599908",
     "presentation_status": "Published journal article; supplied untypeset manuscript",
-    "date_label": "Published online 2025-12-05"
+    "date_label": "Published online 2025-12-05",
+    "topics": [
+      "Forensic & Clinical Psychology",
+      "Personality & Violence"
+    ],
+    "status_group": "Published journal article",
+    "sort_date": "2025-12-05",
+    "citation_year": "2025",
+    "related": [
+      "/publications/therapeutic-paradox/",
+      "/publications/covert-thought-reform/"
+    ]
   },
   "/publications/inescapable-chain/": {
     "category": "Working paper / preprint",
@@ -163,7 +331,19 @@
     "doi": "10.2139/ssrn.5364398",
     "publication_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5364398",
     "presentation_status": "SSRN working paper; peer review not established",
-    "date_label": "24 July 2025"
+    "date_label": "24 July 2025",
+    "topics": [
+      "Political Philosophy",
+      "Ethics & Responsibility"
+    ],
+    "status_group": "Preprint / working paper",
+    "sort_date": "2025-07-24",
+    "citation_year": "2025",
+    "related": [
+      "/publications/covert-thought-reform/",
+      "/essays/no-exemption/",
+      "/essays/doing-the-right-thing-today-is-powerful/"
+    ]
   },
   "/essays/doing-the-right-thing-today-is-powerful/": {
     "category": "Philosophical essay",
@@ -172,7 +352,19 @@
       "Mohnish Shende"
     ],
     "authorship_basis": "Owner declaration, 25 November 2026: all supplied writing is the owner's own",
-    "date_label": "Date not stated in the source record"
+    "date_label": "Date not stated in the source record",
+    "topics": [
+      "Ethics & Responsibility",
+      "Political Philosophy"
+    ],
+    "status_group": "Essay",
+    "sort_date": "",
+    "citation_year": "n.d.",
+    "related": [
+      "/essays/no-exemption/",
+      "/publications/covert-thought-reform/",
+      "/publications/inescapable-chain/"
+    ]
   },
   "/intelligence-osint/artex/": {
     "category": "Cyber threat intelligence",
@@ -180,6 +372,18 @@
     "authors": [
       "Mohnish Shende"
     ],
-    "date_label": "28 November 2026"
+    "date_label": "28 November 2026",
+    "topics": [
+      "Cybersecurity",
+      "Cyber Threat Intelligence",
+      "Conversational & Agentic AI"
+    ],
+    "status_group": "Analytical & technical note",
+    "sort_date": "2026-11-28",
+    "citation_year": "2026",
+    "related": [
+      "/publications/selective-usb-supply-chain-compromise/",
+      "/intelligence-osint/source-and-information-evaluation/"
+    ]
   }
 }

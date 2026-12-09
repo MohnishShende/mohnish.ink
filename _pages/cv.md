@@ -2,7 +2,7 @@
 layout: research_cv
 title: "CV"
 permalink: /cv/
-nav: true
+nav: false
 nav_order: 6
 description: "Experience, education and professional background."
 cv_format: rendercv

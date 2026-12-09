@@ -1,13 +1,14 @@
 {% assign entry = include.entry %}
 {% assign meta = site.data.article_cards[entry.permalink] %}
-<article class="publication-card" aria-labelledby="card-{{ entry.slug }}">
-  <div class="card-kicker"><span>{{ meta.category | escape }}</span>{% unless site.publication_mode == 'production' %}<span class="card-local">Local review</span>{% endunless %}</div>
+<article class="publication-card" aria-labelledby="card-{{ entry.slug }}" data-title="{{ entry.title | escape }}" data-sort-date="{{ meta.sort_date | escape }}" data-status-group="{{ meta.status_group | default: meta.category | escape }}" data-topics="{{ meta.topics | join: '|' | escape }}">
+  <div class="card-kicker"><span>{{ meta.category | escape }}</span>{% unless site.publication_mode == 'production' %}{% if entry.proposed_candidate %}<span class="card-proposed">Proposed · Awaiting approval</span>{% else %}<span class="card-local">Local review</span>{% endif %}{% endunless %}</div>
   <h2 id="card-{{ entry.slug }}"><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h2>
   {% if meta.authors or meta.date_label %}<p class="card-byline">{% if meta.authors %}{{ meta.authors | join: ', ' | escape }}{% endif %}{% if meta.authors and meta.date_label %}<span aria-hidden="true"> · </span>{% endif %}{{ meta.date_label | escape }}</p>{% endif %}
   <p class="card-summary">{{ meta.summary | escape }}</p>
+  {% if meta.topics and meta.topics.size > 0 %}<ul class="card-topics" aria-label="Research topics">{% for t in meta.topics %}<li>{{ t | escape }}</li>{% endfor %}</ul>{% endif %}
   <p class="card-status">{{ meta.presentation_status | default: entry.source_status | escape }}</p>
   {% if meta.abstract %}<details class="card-abstract"><summary>Read abstract<span class="visually-hidden">: {{ entry.title | escape }}</span></summary><div>{{ meta.abstract | escape | newline_to_br }}</div></details>{% endif %}
-  <div class="card-actions"><a href="{{ entry.url | relative_url }}">Read full text<span class="visually-hidden">: {{ entry.title | escape }}</span><span aria-hidden="true"> ↗</span></a>
+  <div class="card-actions"><a href="{{ entry.url | relative_url }}">{% if entry.layout == 'publication_record' %}Publication record{% else %}Read full text{% endif %}<span class="visually-hidden">: {{ entry.title | escape }}</span><span aria-hidden="true"> ↗</span></a>
   {% if meta.doi %}<a href="https://doi.org/{{ meta.doi | uri_escape }}">DOI<span class="visually-hidden">: {{ entry.title | escape }}</span></a>{% endif %}
   {% if meta.publication_url %}<a href="{{ meta.publication_url | escape }}" rel="noopener noreferrer">Publication<span class="visually-hidden">: {{ entry.title | escape }}</span></a>{% endif %}
   {% include site/approved-document.liquid article_url=entry.permalink title=entry.title %}

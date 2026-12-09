@@ -15,7 +15,7 @@ review_status: "Owner-approved for public publication, 25 November 2026"
 
 {% raw %}
 <figure>
-<a href="/al-folio/assets/research/bro-descartes-01.webp"><img src="/al-folio/assets/research/bro-descartes-01.webp" alt="Illustration accompanying Bro, the Sheep Is Doing Descartes" /></a>
+<a href="/assets/research/bro-descartes-01.webp"><img src="/assets/research/bro-descartes-01.webp" alt="Illustration accompanying Bro, the Sheep Is Doing Descartes" /></a>
 </figure>
 
 *A Field Note in Selective Realism*
@@ -55,7 +55,7 @@ The sheep continues:
 > **Sheep:** Before you eat me, let me explain something.
 
 <figure>
-<a href="/al-folio/assets/research/bro-descartes-02.webp"><img src="/al-folio/assets/research/bro-descartes-02.webp" alt="Illustration accompanying Bro, the Sheep Is Doing Descartes" /></a>
+<a href="/assets/research/bro-descartes-02.webp"><img src="/assets/research/bro-descartes-02.webp" alt="Illustration accompanying Bro, the Sheep Is Doing Descartes" /></a>
 </figure>
 
 The leopard is hungry, but apparently also intellectually curious.
@@ -123,7 +123,7 @@ This may require some time.
 Nobody questions the table.
 
 <figure>
-<a href="/al-folio/assets/research/bro-descartes-03.webp"><img src="/al-folio/assets/research/bro-descartes-03.webp" alt="Illustration accompanying Bro, the Sheep Is Doing Descartes" /></a>
+<a href="/assets/research/bro-descartes-03.webp"><img src="/assets/research/bro-descartes-03.webp" alt="Illustration accompanying Bro, the Sheep Is Doing Descartes" /></a>
 </figure>
 
 The leopard sits on one side.
@@ -235,7 +235,7 @@ The sheep is doing Descartes.
 ## What the Phrase Means
 
 <figure>
-<a href="/al-folio/assets/research/bro-descartes-04.webp"><img src="/al-folio/assets/research/bro-descartes-04.webp" alt="Illustration accompanying Bro, the Sheep Is Doing Descartes" /></a>
+<a href="/assets/research/bro-descartes-04.webp"><img src="/assets/research/bro-descartes-04.webp" alt="Illustration accompanying Bro, the Sheep Is Doing Descartes" /></a>
 </figure>
 
 The phrase has two closely related meanings.
@@ -299,7 +299,7 @@ Do not enter the seminar, sit at the table, listen to the sheep discuss the natu
 ### Meaning Two: Professor Sheep
 
 <figure>
-<a href="/al-folio/assets/research/bro-descartes-05.webp"><img src="/al-folio/assets/research/bro-descartes-05.webp" alt="Illustration accompanying Bro, the Sheep Is Doing Descartes" /></a>
+<a href="/assets/research/bro-descartes-05.webp"><img src="/assets/research/bro-descartes-05.webp" alt="Illustration accompanying Bro, the Sheep Is Doing Descartes" /></a>
 </figure>
 
 There is another joke hiding inside the first one.
@@ -467,7 +467,7 @@ The Leopard's Objection does not require knowing philosophy.
 It requires listening carefully enough to notice when someone's conclusion has become larger than their evidence.
 
 <figure>
-<a href="/al-folio/assets/research/bro-descartes-06.webp"><img src="/al-folio/assets/research/bro-descartes-06.webp" alt="Illustration accompanying Bro, the Sheep Is Doing Descartes" /></a>
+<a href="/assets/research/bro-descartes-06.webp"><img src="/assets/research/bro-descartes-06.webp" alt="Illustration accompanying Bro, the Sheep Is Doing Descartes" /></a>
 </figure>
 
 ------------------------------------------------------------------------

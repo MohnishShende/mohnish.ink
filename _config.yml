@@ -248,6 +248,9 @@ exclude:
   - gems/
   - migrations/
   - vendor
+  - Material/
+  - .work/
+  - _review/
 keep_files:
   - CNAME
   - .nojekyll

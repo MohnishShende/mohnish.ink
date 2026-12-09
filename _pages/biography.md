@@ -3,7 +3,7 @@ layout: research
 title: "About"
 permalink: /about/
 nav: true
-nav_order: 1
+nav_order: 2
 description: "Security, investigation and evidence-driven research."
 section_label: About
 ---

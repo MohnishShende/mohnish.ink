@@ -9,18 +9,15 @@ source_status: "Declaration 30 September 2026; editorial revision 9 October 2026
 review_status: "Owner-approved for public publication, 25 November 2026"
 ---
 
-<aside class="migration-note">Scientific claim-to-source review remains pending; normative arguments and qualifications are preserved.</aside>
 
 <div class="article-content" markdown="1">
 
 {% raw %}
-**Mohnish Shende**\
-**Original declaration:** 30 September 2026\
-**Editorial revision:** 9 October 2026
+**Mohnish Shende**
 
-[Declaration](#section-declaration)[The Account](#section-the-account)[Rationalizing Creatures](#section-rationalizing-creatures)[Progress Is Not an Acquittal](#section-progress-is-not-an-acquittal)[What Are We For?](#section-what-are-we-for)[No Ideology Will Acquit Us](#section-no-ideology-will-acquit-us)[The Drift of Exploitation](#section-the-drift-of-exploitation)[Inheritance Without Innocence](#section-inheritance-without-innocence)[Knowledge Is an Obligation](#section-knowledge-is-an-obligation)[The Savior's Alibi](#section-the-saviors-alibi)[Limits](#section-limits)[Responsibility Without Purity](#section-responsibility-without-purity)[Against Moral Performance](#section-against-moral-performance)[Compassion Does Not Acquit the Species](#section-compassion-does-not-acquit-the-species)[The Future Cannot Object](#section-the-future-cannot-object)[Nature Does Not Need Our Verdict](#section-nature-does-not-need-our-verdict)[The End of the Alibi](#section-the-end-of-the-alibi)[What Responsibility Requires](#section-what-responsibility-requires)[No Exemption](#section-no-exemption)[Final Declaration](#section-final-declaration)[References and Scientific Foundations](#section-references-and-scientific-foundations)[Evidentiary scope](#section-evidentiary-scope)
+[Declaration](#section-declaration)[The Account](#section-the-account)[Rationalizing Creatures](#section-rationalizing-creatures)[Progress Is Not an Acquittal](#section-progress-is-not-an-acquittal)[What Are We For?](#section-what-are-we-for)[No Ideology Will Acquit Us](#section-no-ideology-will-acquit-us)[Inheritance Without Innocence](#section-inheritance-without-innocence)[Knowledge Is an Obligation](#section-knowledge-is-an-obligation)[The Savior's Alibi](#section-the-saviors-alibi)[Limits](#section-limits)[Responsibility Without Purity](#section-responsibility-without-purity)[Against Moral Performance](#section-against-moral-performance)[Compassion Does Not Acquit the Species](#section-compassion-does-not-acquit-the-species)[The Future Cannot Object](#section-the-future-cannot-object)[Nature Does Not Need Our Verdict](#section-nature-does-not-need-our-verdict)[The End of the Alibi](#section-the-end-of-the-alibi)[What Responsibility Requires](#section-what-responsibility-requires)[No Exemption](#section-no-exemption)[Final Declaration](#section-final-declaration)
 
-> *I have no exemption to offer myself.*\
+> *I have no exemption to offer myself.*  
 > *I write from inside the indictment.*
 
 <span id="section-declaration"></span>
@@ -82,22 +79,6 @@ Human beings are exceptionally skilled at relocating guilt into an opposing camp
 They may be responsible. And so am I.
 
 This sentence destroys the easiest form of moral comfort. It does not equalize responsibility. A person controlling billions in capital has capacities unavailable to a person struggling for food. A government can alter infrastructure at a scale an individual cannot. An executive making supply-chain decisions is not situated like the worker whose survival depends on the wage. Historical beneficiaries and historical victims do not occupy identical positions. Power, knowledge, consumption, benefit, agency, and capacity matter. Universal responsibility does not mean equal responsibility. But unequal responsibility does not imply zero responsibility for everyone below the maximum. That false choice is another alibi.
-
-<span id="section-the-drift-of-exploitation"></span>
-
-## The Drift of Exploitation
-
-Exploitation does not require every participant to be cruel. It can emerge from the rules under which ordinary people, businesses, and governments compete.
-
-An actor who transfers costs to others can gain an advantage over one who bears them. A business that refuses a profitable form of destruction may lose ground to a competitor willing to undertake it. A government that protects an ecosystem may face pressure from interests promising revenue and employment elsewhere. None of this proves that restraint is impossible. It shows why restraint cannot depend on goodwill alone.
-
-**I call this exploitation drift: the pressure within systems of competition and accumulation to reward taking more and paying less of the true cost. It is a description of a recurring danger, not a law that absolves us of choice.**
-
-If exploitation were inevitable, responsibility would be an empty demand. If it were only the product of a few wicked individuals, changing the individuals would be enough. Neither excuse satisfies me.
-
-**A system can reward destruction without requiring everyone inside it to desire destruction. That is why responsibility must reach the rules, incentives, and institutions,**
-
-not merely the conscience of the individual.
 
 <span id="section-inheritance-without-innocence"></span>
 
@@ -203,7 +184,7 @@ If I become wealthier, more comfortable, more powerful, or more insulated from t
 
 <span id="section-final-declaration"></span>
 
-## Final Declaration
+<h2 class="nav-heading">Final Declaration</h2>
 
 I am human. I inherit the capacities of humanity and participate in systems built by humans before me. I did not author all that I inherit. I will not pretend that this makes me innocent of everything I knowingly continue. I accept that my existence has material consequences. I accept that intention does not cancel consequence. I accept that knowledge increases responsibility. I accept that power increases responsibility. I accept that benefit can create obligation. I accept that responsibility can be universal without being equal. I reject the idea that another person's greater responsibility reduces mine to zero. I reject the idea that human achievements automatically compensate for ecological damage. I reject the idea that what is possible is therefore necessary. I reject the idea that what is profitable is therefore valuable. I reject the idea that what is legal is therefore legitimate. I reject the idea that what is normal is therefore harmless. I reject the idea that what is distant is therefore not mine to consider. I reject the idea that what occurs after my death is therefore somebody else's account. I reject purity as a prerequisite for responsibility. I reject despair as permission for indifference. I reject optimism as a substitute for evidence. I reject ideology as an alibi. I reject progress as an acquittal. I reject the comfort of believing that awareness alone makes me different from the system I criticize. Awareness without consequence is another form of vanity. I will count what I can see. I will try to see what has been made invisible. I will distinguish need from appetite even when the distinction indicts my own comforts. I will not call every desire a necessity merely because civilization has made its satisfaction possible.
 
@@ -216,88 +197,6 @@ Responsibility for what we take. Responsibility for what we make. Responsibility
 WE KNOW. WE INHERIT. WE PARTICIPATE. WE CHOOSE. WE ARE RESPONSIBLE. NO EXEMPTION.
 
 </div>
-
-<span id="section-references-and-scientific-foundations"></span>
-
-## References and Scientific Foundations
-
-The following references are reproduced from the supplied PDF in a compact, deduplicated format. The DOI strings have been checked for format and uniqueness. Only references 6 and 18 were confirmed to open through the available web tool; the remaining destinations could not be independently confirmed during this pass. A DOI link is not itself proof that a cited claim is supported.
-
-1.  Richardson et al. (2023). *Earth beyond six of nine planetary boundaries.* <https://doi.org/10.1126/sciadv.adh2458>.
-
-<!-- -->
-
-1.  Steffen et al. (2015). *Planetary boundaries: Guiding human development on a changing planet.* <https://doi.org/10.1126/science.1259855>.
-
-<!-- -->
-
-1.  Díaz et al. (2019). *Pervasive human-driven decline of life on Earth points to the need for transformative change.* <https://doi.org/10.1126/science.aax3100>.
-
-<!-- -->
-
-1.  Ceballos, Ehrlich, and Raven (2020). *Vertebrates on the brink as indicators of biological annihilation and the sixth mass extinction.* <https://doi.org/10.1073/pnas.1922686117>.
-
-<!-- -->
-
-1.  Elhacham et al. (2020). *Global human-made mass exceeds all living biomass.* <https://doi.org/10.1038/s41586-020-3010-5>.
-
-<!-- -->
-
-1.  Bar-On, Phillips, and Milo (2018). *The biomass distribution on Earth.* <https://doi.org/10.1073/pnas.1711842115>.
-
-<!-- -->
-
-1.  Wiedmann et al. (2020). *Scientists’ warning on affluence.* <https://doi.org/10.1038/s41467-020-16941-y>.
-
-<!-- -->
-
-1.  Hickel et al. (2022). *National responsibility for ecological breakdown: A fair-shares assessment of resource use, 1970–2017.* <https://doi.org/10.1016/S2542-5196(22)00044-4>.
-
-<!-- -->
-
-1.  Hertwich and Peters (2009). *Carbon footprint of nations: A global, trade-linked analysis.* <https://doi.org/10.1021/es803496a>.
-
-<!-- -->
-
-1.  Lenzen et al. (2012). *International trade drives biodiversity threats in developing nations.* <https://doi.org/10.1038/nature11145>.
-
-<!-- -->
-
-1.  Dorninger et al. (2021). *Global patterns of ecologically unequal exchange: Implications for sustainability in the 21st century.* <https://doi.org/10.1016/j.ecolecon.2020.106824>.
-
-<!-- -->
-
-1.  Persson et al. (2022). *Outside the safe operating space of the planetary boundary for novel entities.* <https://doi.org/10.1021/acs.est.1c04158>.
-
-<!-- -->
-
-1.  Gleeson et al. (2012). *Water balance of global aquifers revealed by groundwater footprint.* <https://doi.org/10.1038/nature11295>.
-
-<!-- -->
-
-1.  Sorrell (2009). *Jevons’ Paradox revisited: The evidence for backfire from improved energy efficiency.* <https://doi.org/10.1016/j.enpol.2008.12.003>.
-
-<!-- -->
-
-1.  Armstrong McKay et al. (2022). *Exceeding 1.5°C global warming could trigger multiple climate tipping points.* <https://doi.org/10.1126/science.abn7950>.
-
-<!-- -->
-
-1.  Ostrom (2009). *A general framework for analyzing sustainability of social-ecological systems.* <https://doi.org/10.1126/science.1172133>.
-
-<!-- -->
-
-1.  Gould, Pellow, and Schnaiberg (2004). *Interrogating the Treadmill of Production: Everything you wanted to know about the Treadmill but were afraid to ask.* <https://doi.org/10.1177/1086026604268747>.
-
-<!-- -->
-
-1.  Friedlingstein et al. (2023). *Global Carbon Budget 2023.* <https://doi.org/10.5194/essd-15-5301-2023>.
-
-<span id="section-evidentiary-scope"></span>
-
-### Evidentiary scope
-
-This is a moral and philosophical manifesto informed by empirical research. Its interpretations and judgments are my own. The bibliography does not imply that the cited researchers endorse those judgments. References require a full source-by-source claim audit before publication.
 
 {% endraw %}
 

@@ -117,5 +117,22 @@
     "rights_review_pending": false,
     "rights_notice": "All rights reserved, subject to any applicable author/publisher agreement and statutory exceptions.",
     "owner_publication_approval_record": "Explicit owner approval, 25 November 2026: approved the 17-work release candidate, including all seven PDFs, for public publication"
+  },
+  {
+    "path": "/assets/documents/no-exemption-manifesto.pdf",
+    "article_url": "/manifesto/text/",
+    "sha256": "b9b3b082f1c08c9cd2756d0c60a6d0d88dc32c99d16ff47154418d1a2fe9ad21",
+    "bytes": 188637,
+    "pages": 20,
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "safety_reviewed": true,
+    "metadata_reviewed": true,
+    "unchanged_original_copy": true,
+    "approval_record": "Owner authorization, 9 December 2026: PDF publication eligibility and inclusion in the local release candidate, exact file, 20 pages, 188637 bytes. Safety review (9 Dec 2026): no JavaScript, forms, embedded files, launch or URI actions, not encrypted. Metadata review (9 Dec 2026): printed title NO EXEMPTION, author Mohnish Shende, original date 30 September 2026; the file has no embedded title metadata. Not authorization for public deployment.",
+    "version": "Authoritative 20-page Typst PDF, original document date 30 September 2026",
+    "rights_review_pending": false,
+    "rights_notice": "All rights reserved.",
+    "owner_publication_approval_record": "Owner authorization, 9 December 2026: publication eligibility of this exact PDF; public deployment not authorized"
   }
 ]

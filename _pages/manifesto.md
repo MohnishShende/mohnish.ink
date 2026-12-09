@@ -3,11 +3,12 @@ layout: research
 title: "Manifesto"
 permalink: /manifesto/
 nav: true
-nav_order: 2
+nav_order: 1
 section_label: "Manifesto"
 description: "A Manifesto of Human Responsibility"
 ---
 
+<link rel="stylesheet" href="{{ '/assets/research/migration.css' | relative_url }}">
 <section class="manifesto-landing" aria-labelledby="manifesto-title">
   <h2 id="manifesto-title" class="manifesto-title">NO EXEMPTION</h2>
   <p class="manifesto-subtitle">A Manifesto of Human Responsibility</p>
@@ -17,7 +18,6 @@ description: "A Manifesto of Human Responsibility"
     <dt>Original document date</dt><dd>30 September 2026</dd>
     <dt>Website editorial revision</dt><dd>9 October 2026</dd>
     <dt>Form</dt><dd>Personal philosophical declaration. This is not an empirical research paper.</dd>
-    <dt>Peer review</dt><dd>Not established.</dd>
     <dt>Rights</dt><dd>All rights reserved.</dd>
   </dl>
 
@@ -52,6 +52,6 @@ description: "A Manifesto of Human Responsibility"
 
   <section class="citation-section" aria-labelledby="manifesto-cite">
     <h2 id="manifesto-cite">Suggested citation</h2>
-    <div class="citation-box" id="citation-text-manifesto">Shende, M. (2026). <em>NO EXEMPTION: A Manifesto of Human Responsibility</em> [personal philosophical declaration; peer review not established]. {{ '/manifesto/' | absolute_url }}</div>
+    <div class="citation-box" id="citation-text-manifesto">Shende, M. (2026). <em>NO EXEMPTION: A Manifesto of Human Responsibility</em> [personal philosophical declaration]. {{ '/manifesto/' | absolute_url }}</div>
   </section>
 </section>

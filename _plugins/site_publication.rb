@@ -5,7 +5,7 @@ require 'json'
 require 'uri'
 require 'base64'
 module SitePublication
-  PAGES = %w[_pages/about.md _pages/biography.md _pages/publications.md _pages/investigative-research.md _pages/essays.md _pages/manifesto.md _pages/essays-no-exemption.md _pages/intelligence-osint.md _pages/cv.md _pages/404.md _pages/licensing.md _pages/publications-feed.xml robots.txt].freeze
+  PAGES = %w[_pages/about.md _pages/biography.md _pages/publications.md _pages/investigative-research.md _pages/essays.md _pages/manifesto.md _pages/essays-no-exemption.html _pages/intelligence-osint.md _pages/cv.md _pages/404.md _pages/licensing.md _pages/publications-feed.xml robots.txt].freeze
   SOURCE_FILES = PAGES + %w[CNAME LICENSE-CODE.md LICENSE-CONTENT.md THIRD-PARTY-NOTICES.md _data/production.json _data/local_assets.json _data/publication_catalog.json Gemfile Gemfile.lock .gitignore LICENSE _config.yml README.md _plugins/site_publication.rb _layouts/research.liquid _layouts/research_article.liquid _layouts/manifesto_text.liquid _layouts/research_cv.liquid _layouts/publication_record.liquid _includes/site/article-card.liquid _includes/site/approved-document.liquid _includes/site/research-index.liquid _includes/site/publication-record.liquid _data/cv.yml _data/documents.yml _data/socials.yml _data/research_sections.json _data/publication_allowlist.json _data/article_cards.json _data/illustrations.json assets/identity/research.css assets/identity/preferences.js assets/identity/mohnish-illustration.webp assets/research/migration.css assets/research/presentation.css bin/build-site.py bin/check-publication-documents.rb .github/workflows/pages.yml]
   def self.stop(message)
     raise Jekyll::Errors::FatalException, "Publication gate: #{message}"

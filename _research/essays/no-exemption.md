@@ -1,10 +1,10 @@
 ---
-layout: "research_article"
-title: "No Exemption: A Manifesto of Human Responsibility"
-permalink: "/essays/no-exemption/"
+layout: "manifesto_text"
+title: "NO EXEMPTION"
+permalink: "/manifesto/text/"
 nav: false
-section_label: "Essays"
-description: "An essay from the curated collection."
+section_label: "Manifesto"
+description: "A Manifesto of Human Responsibility"
 source_status: "Declaration 30 September 2026; editorial revision 9 October 2026"
 review_status: "Owner-approved for public publication, 25 November 2026"
 ---

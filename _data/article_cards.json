@@ -16,10 +16,10 @@
     "citation_year": "2026",
     "related": [
       "/publications/belief-faith-and-religious-commitment/",
-      "/essays/no-exemption/"
+      "/manifesto/text/"
     ]
   },
-  "/essays/no-exemption/": {
+  "/manifesto/text/": {
     "category": "Ethics & responsibility",
     "summary": "A declaration of human responsibility that connects normative arguments with scientific foundations requiring separate source review.",
     "authors": [
@@ -30,7 +30,7 @@
       "Ethics & Responsibility",
       "Political Philosophy"
     ],
-    "status_group": "Essay",
+    "status_group": "Manifesto",
     "sort_date": "2026-10-09",
     "citation_year": "2026",
     "related": [
@@ -55,7 +55,7 @@
     "citation_year": "n.d.",
     "related": [
       "/essays/doing-the-right-thing-today-is-powerful/",
-      "/essays/no-exemption/"
+      "/manifesto/text/"
     ]
   },
   "/intelligence-osint/analysis-of-competing-hypotheses/": {
@@ -341,7 +341,7 @@
     "citation_year": "2025",
     "related": [
       "/publications/covert-thought-reform/",
-      "/essays/no-exemption/",
+      "/manifesto/text/",
       "/essays/doing-the-right-thing-today-is-powerful/"
     ]
   },
@@ -361,7 +361,7 @@
     "sort_date": "",
     "citation_year": "n.d.",
     "related": [
-      "/essays/no-exemption/",
+      "/manifesto/text/",
       "/publications/covert-thought-reform/",
       "/publications/inescapable-chain/"
     ]

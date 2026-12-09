@@ -63,3 +63,20 @@
 .related-list a:hover { color:var(--identity-accent); }
 .related-list p { margin:6px 0 0; font-size:13px; color:var(--identity-muted); line-height:1.65; }
 @media(max-width:640px) { .article-content .source-heading-1 { font-size:25px; } .article-content .source-heading-2 { font-size:23px; } .bibliographic-dl { grid-template-columns:1fr; gap:4px; } .bibliographic-dl dd { margin-bottom:10px; } }
+
+/* Manifesto landing and long-form reading view (NO EXEMPTION). */
+.manifesto-landing { max-width: 42rem; }
+.manifesto-title { font-size: clamp(1.6rem, 4vw, 2.4rem); letter-spacing: .08em; margin: 0 0 .25rem; color: var(--identity-text); }
+.manifesto-subtitle { font-size: 1.15rem; color: var(--identity-muted); margin: 0 0 1.75rem; }
+.manifesto-facts { display: grid; grid-template-columns: max-content 1fr; gap: .45rem 1.25rem; margin: 0 0 1.75rem; }
+.manifesto-facts dt { color: var(--identity-muted); font-size: .9rem; }
+.manifesto-facts dd { margin: 0; color: var(--identity-text); }
+.manifesto-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 0 0 .75rem; }
+.manifesto-actions a { border: 1px solid var(--identity-line); padding: .5rem .9rem; color: var(--identity-accent); text-decoration: none; border-radius: 4px; }
+.manifesto-actions a:hover, .manifesto-actions a:focus-visible { background: var(--identity-surface); }
+.manifesto-hash { font-size: .85rem; color: var(--identity-muted); word-break: break-all; }
+.manifesto-contents { padding-left: 1.5rem; line-height: 1.9; }
+.manifesto-text { max-width: 68ch; font-size: 1.08rem; line-height: 1.75; }
+.manifesto-text h2 { margin-top: 2.6rem; }
+.manifesto-text aside { color: var(--identity-muted); font-size: .9rem; border-left: 2px solid var(--identity-line); padding-left: .75rem; }
+@media (max-width: 600px) { .manifesto-facts { grid-template-columns: 1fr; } }

@@ -206,5 +206,14 @@
         "sha256": "3d6ef8359877a60f4b99b088e9f2ef5bcb1d2f1232f8a4ac68eb76a34ae68c89"
       }
     ]
+  },
+  {
+    "article_url": "/essays/coercion-over-culpability-junko-ogata/",
+    "source_sha256": "6c4406491eb1e8ee79387ebcc9531459a5a974f52e558177c1da4db64901727f",
+    "local_candidate_approved": true,
+    "publication_approved": true,
+    "owner_approval_record": "Owner decision, 9 Dec 2026: corrected Ogata essay approved; HTML essay only; unrevised PDF retained privately and not published",
+    "assets": [],
+    "owner_publication_approval_record": "Explicit owner approval, 9 Dec 2026: corrected Ogata essay approved for publication eligibility as an HTML essay only; no PDF; deployment freeze remains in force"
   }
 ]

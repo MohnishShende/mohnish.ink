@@ -120,7 +120,7 @@ if a.sync_source_manifest:
 if not a.mode or not a.destination:die('--mode and --destination are required unless running --sync-source-manifest alone.')
 if a.with_proposed and a.mode!='local-review':die('Proposed unapproved content (--with-proposed) is strictly prohibited in production mode.')
 if a.mode=='production' and a.baseurl is None:die('Production requires an explicit --baseurl (empty for root).')
-base=(a.baseurl if a.baseurl is not None else '/al-folio').rstrip('/')
+base=(a.baseurl if a.baseurl is not None else '').rstrip('/')
 if base and (not base.startswith('/') or not re.fullmatch(r'/[A-Za-z0-9_/-]+',base) or '..' in base):die('Invalid baseurl.')
 origin=a.origin or ('http://127.0.0.1:4000' if a.mode=='local-review' else '')
 u=urlsplit(origin)

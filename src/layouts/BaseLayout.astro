@@ -1,0 +1,182 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  canonicalPath?: string;
+  activeNav?: string;
+  noindex?: boolean;
+  scholarMeta?: {
+    title: string;
+    authors: string[];
+    date: string;
+    doi?: string;
+    pdfUrl?: string;
+  };
+  jsonLd?: Record<string, unknown>;
+}
+
+const {
+  title,
+  description = 'Independent multidisciplinary research, monographs, essays, and analytical tradecraft by Mohnish Shende.',
+  canonicalPath = '/',
+  activeNav = '',
+  noindex = false,
+  scholarMeta,
+  jsonLd,
+} = Astro.props;
+
+const fullTitle = title === 'mohnish.ink' ? 'Mohnish Shende — Research & Writing' : `${title} — mohnish.ink`;
+const canonicalUrl = `https://mohnish.ink${canonicalPath}`;
+const ogImageUrl = 'https://mohnish.ink/assets/brand/mohnish-social-1200x630.png';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow'} />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'"
+    />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content="Mohnish Shende" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" type="application/rss+xml" title="mohnish.ink Publications" href="/publications.xml" />
+
+    <!-- Official mohnish.ink angular M favicons -->
+    <link rel="icon" type="image/svg+xml" href="/assets/brand/mohnish-favicon.svg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/mohnish-favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/mohnish-favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/mohnish-favicon-16.png" />
+
+    <!-- Open Graph & Twitter Card (Owl Banner 1200x630) -->
+    <meta property="og:site_name" content="mohnish.ink" />
+    <meta property="og:type" content={scholarMeta ? 'article' : 'website'} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="mohnish.ink — Independent research and writing" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    {scholarMeta && (
+      <>
+        <meta name="citation_title" content={scholarMeta.title} />
+        {scholarMeta.authors.map((a) => (
+          <meta name="citation_author" content={a} />
+        ))}
+        <meta name="citation_publication_date" content={scholarMeta.date} />
+        {scholarMeta.doi && <meta name="citation_doi" content={scholarMeta.doi} />}
+        {scholarMeta.pdfUrl && <meta name="citation_pdf_url" content={`https://mohnish.ink${scholarMeta.pdfUrl}`} />}
+      </>
+    )}
+
+    <link rel="stylesheet" href="/assets/css/site.css" />
+    <script is:inline src="/assets/js/theme-init.js"></script>
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" data-pagefind-ignore>
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="mohnish.ink — Home">
+          <img
+            class="brand-logo brand-logo-light"
+            src="/assets/brand/mohnish-header-light.png"
+            alt="mohnish.ink"
+            width="1435"
+            height="282"
+          />
+          <img
+            class="brand-logo brand-logo-dark"
+            src="/assets/brand/mohnish-header-dark.png"
+            alt="mohnish.ink"
+            width="1435"
+            height="282"
+          />
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="/" class={activeNav === 'home' ? 'active' : ''}>Home</a>
+          <a href="/works/" class={activeNav === 'works' ? 'active' : ''}>Works</a>
+          <a href="/search/" class={activeNav === 'search' ? 'active' : ''}>Search</a>
+          <a href="/manifesto/" class={activeNav === 'manifesto' ? 'active' : ''}>Manifesto</a>
+          <a href="/about/" class={activeNav === 'about' ? 'active' : ''}>About</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            id="theme-toggle"
+            aria-label="Toggle color theme"
+            title="Switch light/dark theme"
+          >
+            <span class="theme-label" id="theme-label">Theme</span>
+          </button>
+          <button
+            type="button"
+            class="icon-btn menu-btn"
+            id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+
+      <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" hidden>
+        <div class="container mobile-drawer-inner">
+          <a href="/" class={activeNav === 'home' ? 'active' : ''}>Home</a>
+          <a href="/works/" class={activeNav === 'works' ? 'active' : ''}>All Works</a>
+          <a href="/publications/" class={activeNav === 'publications' ? 'active' : ''}>Publications</a>
+          <a href="/essays/" class={activeNav === 'essays' ? 'active' : ''}>Essays</a>
+          <a href="/investigative-research/" class={activeNav === 'investigative' ? 'active' : ''}>Investigative Research</a>
+          <a href="/intelligence-osint/" class={activeNav === 'intelligence' ? 'active' : ''}>Intelligence &amp; OSINT</a>
+          <a href="/search/" class={activeNav === 'search' ? 'active' : ''}>Search</a>
+          <a href="/manifesto/" class={activeNav === 'manifesto' ? 'active' : ''}>NO EXEMPTION Manifesto</a>
+          <a href="/about/" class={activeNav === 'about' ? 'active' : ''}>About</a>
+          <a href="/licensing/" class={activeNav === 'licensing' ? 'active' : ''}>Licensing &amp; Archival Integrity</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <slot />
+    </main>
+
+    <footer class="site-footer" data-pagefind-ignore>
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-brand">Mohnish Shende · mohnish.ink</p>
+          <p class="footer-note">
+            Independent multidisciplinary research spanning forensic psychology, history, philosophy, intelligence tradecraft, and systems security.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="/works/">All Works</a>
+          <a href="/publications/">Publications</a>
+          <a href="/essays/">Essays</a>
+          <a href="/investigative-research/">Investigative</a>
+          <a href="/intelligence-osint/">Intelligence &amp; OSINT</a>
+          <a href="/search/">Search</a>
+          <a href="/licensing/">Licensing</a>
+          <a href="/publications.xml">RSS Feed</a>
+          <a href="mailto:mohnish@mohnish.ink">mohnish@mohnish.ink</a>
+          <a href="https://orcid.org/0009-0000-9466-3056" rel="noopener">ORCID</a>
+        </div>
+      </div>
+    </footer>
+
+    <script is:inline src="/assets/js/site.js" defer></script>
+  </body>
+</html>

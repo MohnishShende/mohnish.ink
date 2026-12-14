@@ -1,0 +1,87 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { FORMAT_ENUM, SUBJECT_ENUM } from '../../content.config';
+
+const allWorks = (await getCollection('works')).sort((a, b) => {
+  if (a.data.is_flagship !== b.data.is_flagship) return a.data.is_flagship ? -1 : 1;
+  return b.data.date.localeCompare(a.data.date) || a.data.title.localeCompare(b.data.title);
+});
+
+const activeFormats = FORMAT_ENUM.filter((f) => allWorks.some((w) => w.data.format === f));
+---
+<BaseLayout
+  title="Works"
+  description="Complete catalogue of multidisciplinary books, monographs, papers, essays, forensic dossiers, and intelligence tradecraft by Mohnish Shende."
+  canonicalPath="/works/"
+  activeNav="works"
+>
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h1 class="section-title">Works</h1>
+        <p class="section-meta">
+          Browse all {allWorks.length} works by format and subject
+        </p>
+      </div>
+
+      <div class="filter-panel" aria-label="Filter works">
+        <div>
+          <p class="filter-group-label">Format</p>
+          <div class="pill-row">
+            <button type="button" class="filter-pill is-active" data-group="format" data-value="all" aria-pressed="true">
+              All Formats ({allWorks.length})
+            </button>
+            {activeFormats.map((fmt) => (
+              <button type="button" class="filter-pill" data-group="format" data-value={fmt} aria-pressed="false">
+                {fmt} ({allWorks.filter((w) => w.data.format === fmt).length})
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div>
+          <p class="filter-group-label">Subject</p>
+          <div class="pill-row">
+            <button type="button" class="filter-pill is-active" data-group="subject" data-value="all" aria-pressed="true">
+              All Subjects
+            </button>
+            {SUBJECT_ENUM.map((subj) => (
+              <button type="button" class="filter-pill" data-group="subject" data-value={subj} aria-pressed="false">
+                {subj} ({allWorks.filter((w) => w.data.subjects.includes(subj)).length})
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <p class="filter-status" id="filter-status" aria-live="polite">
+        Showing {allWorks.length} of {allWorks.length} works.
+      </p>
+
+      <div class="card-grid" id="works-grid">
+        {allWorks.map((w) => (
+          <article
+            class="work-card"
+            data-format={w.data.format}
+            data-subjects={w.data.subjects.join('|')}
+          >
+            <div class="card-badges">
+              <span class="badge">{w.data.format}</span>
+              {w.data.pdf_url && <span class="badge badge-muted">PDF</span>}
+              {w.data.doi && <span class="badge badge-muted">DOI</span>}
+            </div>
+            <h3>
+              <a href={w.data.route}>{w.data.title}</a>
+            </h3>
+            <p class="card-summary">{w.data.summary}</p>
+            <div class="card-foot">
+              <span>{w.data.subjects.join(' · ')}</span>
+              <span>{w.data.word_count.toLocaleString('en-US')} words</span>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

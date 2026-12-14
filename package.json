@@ -1,0 +1,17 @@
+{
+  "name": "mohnish-ink",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview",
+    "verify": "python3 bin/verify-release.py"
+  },
+  "dependencies": {
+    "astro": "^5.7.0",
+    "pagefind": "^1.3.0"
+  },
+  "description": "mohnish.ink \u2014 Independent multidisciplinary research and publication platform (Astro + Zod + Pagefind)."
+}

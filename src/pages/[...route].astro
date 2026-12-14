@@ -1,0 +1,205 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+export async function getStaticPaths() {
+  const works = await getCollection('works');
+  return works.map((work) => ({
+    params: { route: work.data.route.replace(/^\/|\/$/g, '') },
+    props: { work, allWorks: works },
+  }));
+}
+
+const { work, allWorks } = Astro.props;
+const { Content, headings } = await render(work);
+const d = work.data;
+
+const readMinutes = Math.max(1, Math.round(d.word_count / 230));
+const mdH23 = headings.filter((h) => h.depth === 2 || h.depth === 3);
+let tocHeadings = mdH23.length <= 85 ? mdH23 : headings.filter((h) => h.depth === 2);
+if (tocHeadings.length === 0 && typeof work.body === 'string') {
+  const htmlHdgs: { depth: number; slug: string; text: string }[] = [];
+  const re = /<h([23])[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/h\1>/gi;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(work.body)) !== null) {
+    const cleanText = m[3].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+    if (cleanText) htmlHdgs.push({ depth: Number(m[1]), slug: m[2], text: cleanText });
+  }
+  tocHeadings = htmlHdgs.length <= 85 ? htmlHdgs : htmlHdgs.filter((h) => h.depth === 2);
+}
+
+const year = d.date.slice(0, 4);
+const authorsStr = d.authors.join(', ');
+const apaCitation = `${d.authors.map((a) => {
+  const parts = a.split(' ');
+  const last = parts.pop() || a;
+  const inits = parts.map((p) => `${p[0]}.`).join(' ');
+  return `${last}, ${inits}`.trim();
+}).join(' & ')} (${year}). ${d.title}. mohnish.ink.${d.doi ? ` https://doi.org/${d.doi}` : ` https://mohnish.ink${d.route}`}`;
+
+const bibKey = `shende${year}${d.slug.replace(/[^a-z0-9]/g, '').slice(0, 14)}`;
+const bibtexCitation = `@misc{${bibKey},\n  author = {${d.authors.join(' and ')}},\n  title = {${d.title}},\n  year = {${year}},\n  url = {https://mohnish.ink${d.route}}${d.doi ? `,\n  doi = {${d.doi}}` : ''}\n}`;
+
+const risCitation = [
+  'TY  - GEN',
+  ...d.authors.map((a) => `AU  - ${a}`),
+  `TI  - ${d.title}`,
+  `PY  - ${year}`,
+  `UR  - https://mohnish.ink${d.route}`,
+  ...(d.doi ? [`DO  - ${d.doi}`] : []),
+  'ER  - ',
+].join('\n');
+
+const relatedWorks = d.related
+  .map((r) => allWorks.find((w) => w.data.route === r))
+  .filter((w): w is NonNullable<typeof w> => Boolean(w));
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': d.format === 'Book / Monograph' ? 'Book' : 'ScholarlyArticle',
+  headline: d.title,
+  name: d.title,
+  author: d.authors.map((name) => ({
+    '@type': 'Person',
+    name,
+    sameAs: `https://orcid.org/${d.orcid}`,
+  })),
+  datePublished: d.date,
+  url: `https://mohnish.ink${d.route}`,
+  ...(d.doi ? { identifier: `https://doi.org/${d.doi}` } : {}),
+  description: d.summary,
+};
+---
+<BaseLayout
+  title={d.title}
+  description={d.summary}
+  canonicalPath={d.route}
+  activeNav={d.slug === 'no-exemption' ? 'manifesto' : 'works'}
+  scholarMeta={{
+    title: d.title,
+    authors: d.authors,
+    date: d.date,
+    doi: d.doi || undefined,
+    pdfUrl: d.pdf_url || undefined,
+  }}
+  jsonLd={jsonLd}
+>
+  <article data-pagefind-body>
+    <header class="work-header">
+      <div class="container">
+        <div class="card-badges">
+          <span class="badge" data-pagefind-filter="Format">{d.format}</span>
+          {d.subjects.map((s) => (
+            <span class="badge badge-muted" data-pagefind-filter="Subject">{s}</span>
+          ))}
+        </div>
+
+        <h1 class="work-title" data-pagefind-meta="title">{d.title}</h1>
+        {d.subtitle && <p class="work-subtitle">{d.subtitle}</p>}
+
+        <dl class="meta-grid">
+          <div>
+            <dt>Author</dt>
+            <dd>
+              {authorsStr} (<a href={`https://orcid.org/${d.orcid}`} rel="noopener">ORCID</a>)
+            </dd>
+          </div>
+          <div>
+            <dt>Date</dt>
+            <dd>{d.date_display}</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd>{d.status_label}</dd>
+          </div>
+          <div>
+            <dt>Length</dt>
+            <dd>{d.word_count.toLocaleString('en-US')} words (~{readMinutes} min read)</dd>
+          </div>
+          {d.doi && (
+            <div>
+              <dt>DOI</dt>
+              <dd><a href={`https://doi.org/${d.doi}`} rel="noopener">{d.doi}</a></dd>
+            </div>
+          )}
+          <div>
+            <dt>License / Rights</dt>
+            <dd>{d.license}</dd>
+          </div>
+        </dl>
+
+        <div class="action-bar" data-pagefind-ignore>
+          {d.pdf_url && (
+            <a class="btn btn-primary" href={d.pdf_url}>Download PDF</a>
+          )}
+          {d.doi && (
+            <a class="btn" href={`https://doi.org/${d.doi}`} rel="noopener">DOI Record</a>
+          )}
+          {d.ssrn && (
+            <a class="btn" href={d.ssrn} rel="noopener">SSRN</a>
+          )}
+          <button type="button" class="btn" data-copy-citation="APA" data-citation-text={apaCitation}>
+            Copy APA
+          </button>
+          <button type="button" class="btn" data-copy-citation="BibTeX" data-citation-text={bibtexCitation}>
+            Copy BibTeX
+          </button>
+          <button type="button" class="btn" data-copy-citation="RIS" data-citation-text={risCitation}>
+            Copy RIS
+          </button>
+          <button type="button" class="btn" id="print-work">Print</button>
+          <span class="copy-feedback" id="copy-feedback" aria-live="polite"></span>
+        </div>
+      </div>
+    </header>
+
+    <div class="container reading-layout">
+      <div class="reading-main">
+        {tocHeadings.length > 1 && (
+          <details class="toc-mobile" data-pagefind-ignore>
+            <summary>Contents ({tocHeadings.length} sections)</summary>
+            <ul class="toc-list">
+              {tocHeadings.map((h) => (
+                <li class={h.depth === 3 ? 'toc-depth-3' : ''}>
+                  <a href={`#${h.slug}`}>{h.text}</a>
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
+
+        <div class="reading-prose">
+          <Content />
+        </div>
+
+        {relatedWorks.length > 0 && (
+          <aside class="related-box" data-pagefind-ignore>
+            <h2 class="toc-title">Related Works</h2>
+            <ul class="toc-list">
+              {relatedWorks.map((rw) => (
+                <li>
+                  <a href={rw.data.route}>
+                    <strong>{rw.data.title}</strong> — {rw.data.format}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </aside>
+        )}
+      </div>
+
+      {tocHeadings.length > 1 && (
+        <aside class="toc-desktop" aria-label="Table of contents" data-pagefind-ignore>
+          <p class="toc-title">Contents ({tocHeadings.length})</p>
+          <ul class="toc-list">
+            {tocHeadings.map((h) => (
+              <li class={h.depth === 3 ? 'toc-depth-3' : ''}>
+                <a href={`#${h.slug}`}>{h.text}</a>
+              </li>
+            ))}
+          </ul>
+        </aside>
+      )}
+    </div>
+  </article>
+</BaseLayout>

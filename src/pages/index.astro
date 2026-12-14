@@ -1,0 +1,111 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SUBJECT_ENUM } from '../content.config';
+
+const allWorks = await getCollection('works');
+
+const flagshipOrder = [
+  'the-operating-manual',
+  'francisco-macias-nguema',
+  'psychological-appropriation',
+  'no-exemption',
+  'cultic-coercion-religiosity-entheogenic-ritual',
+  'somerton-man',
+  'artex',
+  'chatgpts-gaand',
+  'selective-usb-supply-chain-compromise',
+];
+
+const flagships = flagshipOrder
+  .map((slug) => allWorks.find((w) => w.data.slug === slug))
+  .filter((w): w is NonNullable<typeof w> => Boolean(w));
+
+const subjectCounts = SUBJECT_ENUM.map((subj) => ({
+  name: subj,
+  count: allWorks.filter((w) => w.data.subjects.includes(subj)).length,
+}));
+---
+<BaseLayout
+  title="mohnish.ink"
+  description="Independent multidisciplinary research, monographs, essays, forensic dossiers, and analytical tradecraft by Mohnish Shende."
+  canonicalPath="/"
+  activeNav="home"
+>
+  <section class="hero">
+    <div class="container">
+      <p class="hero-eyebrow">Mohnish Shende · Independent Researcher &amp; Writer</p>
+      <h1>Multidisciplinary research on mind, power, history, and systems.</h1>
+      <p class="hero-lead">
+        Books, scholarly monographs, peer-reviewed and working papers, forensic dossiers, philosophical essays, and
+        analytical tradecraft—published in full-text web editions alongside verified archival records.
+      </p>
+      <div class="hero-cta-row">
+        <a class="btn btn-primary" href="/works/">Browse All {allWorks.length} Works</a>
+        <a class="btn" href="/search/">Search Archive</a>
+        <a class="btn" href="/manifesto/">Read NO EXEMPTION</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Selected Works</h2>
+        <p class="section-meta">
+          {allWorks.length} published works across {SUBJECT_ENUM.length} disciplines
+        </p>
+      </div>
+
+      <div class="card-grid">
+        {flagships.map((w) => (
+          <article class="work-card">
+            <div class="card-badges">
+              <span class="badge">{w.data.format}</span>
+              {w.data.pdf_url && <span class="badge badge-muted">PDF</span>}
+              {w.data.doi && <span class="badge badge-muted">DOI</span>}
+            </div>
+            <h3>
+              <a href={w.data.route}>{w.data.title}</a>
+            </h3>
+            <p class="card-summary">{w.data.summary}</p>
+            <div class="card-foot">
+              <span>{w.data.date_display}</span>
+              <span>{w.data.word_count.toLocaleString('en-US')} words</span>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Collections &amp; Subjects</h2>
+        <p class="section-meta">Explore by section or filter across disciplines</p>
+      </div>
+      <div class="pill-row">
+        <a class="btn" href="/publications/">Publications</a>
+        <a class="btn" href="/essays/">Essays</a>
+        <a class="btn" href="/investigative-research/">Investigative Research</a>
+        <a class="btn" href="/intelligence-osint/">Intelligence &amp; OSINT</a>
+      </div>
+      <div class="card-grid">
+        {subjectCounts.map((s) => (
+          <article class="work-card">
+            <h3>
+              <a href={`/works/?subject=${encodeURIComponent(s.name)}`}>{s.name}</a>
+            </h3>
+            <p class="card-summary">
+              {s.count} work{s.count === 1 ? '' : 's'} in {s.name}.
+            </p>
+            <div class="card-foot">
+              <a href={`/works/?subject=${encodeURIComponent(s.name)}`}>Browse subject &rarr;</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

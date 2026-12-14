@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Page Not Found" canonicalPath="/404.html" noindex={true}>
+  <section class="section">
+    <div class="container reading-prose">
+      <h1>Page not found</h1>
+      <p>The requested address does not match a published page on <code>mohnish.ink</code>.</p>
+      <p>
+        <a class="btn btn-primary" href="/">Return Home</a>
+        <a class="btn" href="/works/">Browse All Works</a>
+        <a class="btn" href="/search/">Search Archive</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>

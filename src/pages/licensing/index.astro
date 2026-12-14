@@ -1,0 +1,49 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const livePdfs = (await getCollection('works'))
+  .filter((w) => Boolean(w.data.pdf_url))
+  .sort((a, b) => a.data.title.localeCompare(b.data.title));
+---
+<BaseLayout
+  title="Licensing & Archival Integrity"
+  description="Copyright, CC BY 4.0 attributions, and archival PDF verification for mohnish.ink."
+  canonicalPath="/licensing/"
+  activeNav="licensing"
+>
+  <section class="section">
+    <div class="container reading-prose">
+      <h1>Licensing &amp; Archival Integrity</h1>
+      <p>
+        Unless explicitly noted on an individual work (for example, SSRN preprints registered under <strong>CC BY 4.0</strong>),
+        all original texts, books, and monographs on <code>mohnish.ink</code> are copyright &copy; Mohnish Shende, All Rights Reserved.
+      </p>
+      <p>
+        Downloadable PDF editions are preserved verbatim alongside their web editions and verified against published
+        SHA-256 checksums before release.
+      </p>
+      <h2>Archival PDF Register ({livePdfs.length} files)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Work</th>
+            <th>PDF Path</th>
+            <th>SHA-256 (Prefix)</th>
+            <th>License / Rights</th>
+          </tr>
+        </thead>
+        <tbody>
+          {livePdfs.map((w) => (
+            <tr>
+              <td><a href={w.data.route}>{w.data.title}</a></td>
+              <td><a href={w.data.pdf_url}><code>{w.data.pdf_url}</code></a></td>
+              <td><code>{w.data.pdf_sha256.slice(0, 12)}</code></td>
+              <td>{w.data.license}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</BaseLayout>

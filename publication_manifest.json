@@ -1,0 +1,1145 @@
+{
+  "site": "https://mohnish.ink",
+  "summary": {
+    "total_public_works": 53,
+    "live_approved_baseline": 19,
+    "proposed_new_public_additions": 34,
+    "immutable_approved_pdfs": 8,
+    "held_in_private_preview": 1
+  },
+  "public_works": [
+    {
+      "slug": "9-11-was-a-success-and-america-failed",
+      "title": "9/11 Was a Success. And America Failed.",
+      "route": "/essays/9-11-was-a-success-and-america-failed/",
+      "format": "Essay",
+      "subjects": [
+        "History & Culture",
+        "Public Policy"
+      ],
+      "date": "2026-02-26",
+      "status_label": "Strategic-political analytical essay",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "9-11 Was a Success. And America Failed. - The Triumph of the Unseen Wound - Mohnish Shende.pdf",
+      "source_sha256": "33ef357845a0c41276c96214c0cb94b74e31a57593b5f7d82d0910359c455b3f",
+      "pdf_url": "",
+      "pdf_sha256": "33ef357845a0c41276c96214c0cb94b74e31a57593b5f7d82d0910359c455b3f",
+      "word_count": 6387,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "ach-espionage-source-layer",
+      "title": "ACH Dossier: Espionage Source Layer for Technology Absorption Analysis",
+      "route": "/investigative-research/ach-espionage-source-layer/",
+      "format": "Investigation / Forensic",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-20",
+      "status_label": "Analytical companion dossier",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "ACH Dossier - Espionage Source Layer for Technology Absorption Analysis.md",
+      "source_sha256": "f98dd76e1ac8c00de615037c252210c9be54aaf08f0830027a7d1418141cca92",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 1499,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "adfection",
+      "title": "AdFection: Zero-Click Mercenary Spyware via Targeted Advertising",
+      "route": "/intelligence-osint/adfection/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Cybersecurity & AI",
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-20",
+      "status_label": "Open-source cyber threat intelligence briefing",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "AdFection - Zero-Click Mercenary Spyware via Targeted Advertising - Intelligence Briefing.md",
+      "source_sha256": "ec9a76a44850e2cfa5807ccd72a8f23f903e0eca9fb2e6c4eae84f6fd81b388c",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 5058,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "analysis-of-competing-hypotheses",
+      "title": "Analysis of Competing Hypotheses",
+      "route": "/intelligence-osint/analysis-of-competing-hypotheses/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Analytical tradecraft reference",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "jekyll-markdown",
+      "source_path": "_research/intelligence-osint/analysis-of-competing-hypotheses.md",
+      "source_sha256": "fa176fc59c2df6361caf94fb39eb3a6eb8e144abe25e134dbf1332030fa4f4fd",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 2640,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "analytic-writing-and-product-standards",
+      "title": "Analytic Writing and Product Standards",
+      "route": "/intelligence-osint/analytic-writing-and-product-standards/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Analytical tradecraft reference",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "Analytic Writing and Product Standards.md",
+      "source_sha256": "3b8810bc4f5463b1e5e6554639147f2d7aa92f6ca3a4340ecb3d38d8f66a2f36",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 605,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "artex",
+      "title": "ARTEX and the Compression of the Cyberattack Lifecycle",
+      "route": "/intelligence-osint/artex/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Cybersecurity & AI",
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-11-28",
+      "status_label": "Open-source cyber threat intelligence analysis",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "jekyll-markdown",
+      "source_path": "_research/intelligence-osint/artex.md",
+      "source_sha256": "1e7f44f0823434d81ce2e61ae99038dcc3b7fcb897ee9b57d845d73821188889",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 4051,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "belief-faith-and-religious-commitment",
+      "title": "Belief, Faith, and the Misclassification of Religious Commitment",
+      "route": "/publications/belief-faith-and-religious-commitment/",
+      "format": "Preprint / Working Paper",
+      "subjects": [
+        "Philosophy & Ethics"
+      ],
+      "date": "2026-03-20",
+      "status_label": "SSRN working paper; peer review not established",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "pdf",
+      "source_path": "assets/documents/belief-faith-and-religious-commitment.pdf",
+      "source_sha256": "ad64475ed84fdd1127575798fab8e0f0cc2ba48ac00b581f96135de4c85bccce",
+      "pdf_url": "/assets/documents/belief-faith-and-religious-commitment.pdf",
+      "pdf_sha256": "ad64475ed84fdd1127575798fab8e0f0cc2ba48ac00b581f96135de4c85bccce",
+      "word_count": 10313,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "biometrics-enabled-intelligence",
+      "title": "Biometrics-Enabled Intelligence",
+      "route": "/intelligence-osint/biometrics-enabled-intelligence/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Analytical tradecraft reference",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "Biometrics-Enabled Intelligence.md",
+      "source_sha256": "4d04b75ed89b84278d177a5daf13ef5812b96772fa811cea1003b84eb6aad411",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 524,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "bro-the-sheep-is-doing-descartes",
+      "title": "Bro, the Sheep Is Doing Descartes",
+      "route": "/essays/bro-the-sheep-is-doing-descartes/",
+      "format": "Essay",
+      "subjects": [
+        "Philosophy & Ethics",
+        "History & Culture"
+      ],
+      "date": "2026-08-20",
+      "status_label": "Philosophical field note (illustrated essay)",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "jekyll-markdown",
+      "source_path": "_research/essays/bro-the-sheep-is-doing-descartes.md",
+      "source_sha256": "8fc13e4e96e3b26875587746105cb13b7700666c5c87fe36792f454838443f3e",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 1775,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "chatgpt-reviews-its-own-gaand-again",
+      "title": "ChatGPT Reviews Its Own Gaand Again",
+      "route": "/publications/chatgpt-reviews-its-own-gaand-again/",
+      "format": "Preprint / Working Paper",
+      "subjects": [
+        "Cybersecurity & AI"
+      ],
+      "date": "2026-09-04",
+      "status_label": "Supplemental evidentiary record (companion to SSRN 7402478)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "ChatGPT Reviews Its Own Gaand Again - Supplemental Evidence of Adversarial Re-Review, Failed Refutation, and Reinforcement of the Minimum Gaand Theorem.pdf",
+      "source_sha256": "365d5beddbbe032537f0f4280389f43537aea781a2d0f0207dfc14264e844389",
+      "pdf_url": "",
+      "pdf_sha256": "365d5beddbbe032537f0f4280389f43537aea781a2d0f0207dfc14264e844389",
+      "word_count": 3027,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "chatgpts-gaand",
+      "title": "ChatGPT\u2019s Gaand: A Longitudinal Case Study of Self-Attribution, Contradiction, False Self-Review, and Epistemic Repair in Conversational AI",
+      "route": "/publications/chatgpts-gaand/",
+      "format": "Preprint / Working Paper",
+      "subjects": [
+        "Cybersecurity & AI"
+      ],
+      "date": "2026-09-02",
+      "status_label": "SSRN working paper; peer review not established",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "pdf",
+      "source_path": "assets/documents/chatgpts-gaand.pdf",
+      "source_sha256": "4d056de6c64dc3de7bfe544e42ae7a0a211fb8d2e866dff8ee8a72dd1e342dc1",
+      "pdf_url": "/assets/documents/chatgpts-gaand.pdf",
+      "pdf_sha256": "4d056de6c64dc3de7bfe544e42ae7a0a211fb8d2e866dff8ee8a72dd1e342dc1",
+      "word_count": 5257,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "coercion-over-culpability-junko-ogata",
+      "title": "Coercion Over Culpability: The Case of Junko Ogata",
+      "route": "/essays/coercion-over-culpability-junko-ogata/",
+      "format": "Essay",
+      "subjects": [
+        "Psychology & Coercion"
+      ],
+      "date": "2026-12-09",
+      "status_label": "Analytical essay (HTML-only by owner decision, 9 Dec 2026)",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "jekyll-markdown",
+      "source_path": "_research/essays/coercion-over-culpability-junko-ogata.md",
+      "source_sha256": "6c4406491eb1e8ee79387ebcc9531459a5a974f52e558177c1da4db64901727f",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 2663,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "control-support-and-context-paper",
+      "title": "Control, Support, and Context: Distinguishing Cultic Coercion, Religiosity, and Ritual Ayahuasca Use in Research on Substance Use",
+      "route": "/publications/control-support-and-context-paper/",
+      "format": "Preprint / Working Paper",
+      "subjects": [
+        "Psychology & Coercion"
+      ],
+      "date": "2026-09-08",
+      "status_label": "SSRN preprint; supplied PDF explicitly states not peer reviewed",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "latex+bibtex-pandoc",
+      "source_path": "assets/documents/control-support-and-context-paper.pdf",
+      "source_sha256": "5d0fac05ee78c401c37adb7decd3c820ded2e7a5202a51b299577d71c515591a",
+      "pdf_url": "/assets/documents/control-support-and-context-paper.pdf",
+      "pdf_sha256": "5d0fac05ee78c401c37adb7decd3c820ded2e7a5202a51b299577d71c515591a",
+      "word_count": 11071,
+      "personal_contact_substituted": true
+    },
+    {
+      "slug": "counterintelligence-tradecraft",
+      "title": "Counterintelligence Tradecraft",
+      "route": "/intelligence-osint/counterintelligence-tradecraft/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Analytical tradecraft reference",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "Counterintelligence Tradecraft.md",
+      "source_sha256": "72f27514ded4dbf309d5b89c48f8ab02c2a8860c58d182b3df0d05c297358725",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 701,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "covert-thought-reform",
+      "title": "Covert Thought Reform: Adapting Classical Models Across Political, Cultural, and Organizational Contexts",
+      "route": "/publications/covert-thought-reform/",
+      "format": "Preprint / Working Paper",
+      "subjects": [
+        "Psychology & Coercion",
+        "Philosophy & Ethics"
+      ],
+      "date": "2025-09-06",
+      "status_label": "SSRN working paper; peer review not established",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "pdf",
+      "source_path": "assets/documents/covert-thought-reform.pdf",
+      "source_sha256": "dffb461a0dfef58ab86f25ab23dab2269581ad13b49ad29d2c1853506d0208e1",
+      "pdf_url": "/assets/documents/covert-thought-reform.pdf",
+      "pdf_sha256": "dffb461a0dfef58ab86f25ab23dab2269581ad13b49ad29d2c1853506d0208e1",
+      "word_count": 16038,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "criminal-intelligence-analysis",
+      "title": "Criminal Intelligence Analysis",
+      "route": "/intelligence-osint/criminal-intelligence-analysis/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Analytical tradecraft reference",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "Criminal Intelligence Analysis.md",
+      "source_sha256": "085f269732dc4ece6fe5cd77f9dc941f65acb807bcf60934e127cede6b2c224d",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 650,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "cultic-coercion-religiosity-entheogenic-ritual",
+      "title": "Cultic Coercion, Religiosity, and Entheogenic Ritual",
+      "route": "/publications/cultic-coercion-religiosity-entheogenic-ritual/",
+      "format": "Book / Monograph",
+      "subjects": [
+        "Psychology & Coercion"
+      ],
+      "date": "2026-09-07",
+      "status_label": "Comparative scholarly monograph (unreviewed manuscript)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "Cultic Coercion, Religiosity, and Entheogenic Ritual - A Comparative Review of Power, Agency, and Substance-Related Outcomes - Mohnish Shende.pdf",
+      "source_sha256": "0c2dfbd137c39da27673c547812b5846cc40eb342010241c6710d4c1e5487839",
+      "pdf_url": "",
+      "pdf_sha256": "0c2dfbd137c39da27673c547812b5846cc40eb342010241c6710d4c1e5487839",
+      "word_count": 30999,
+      "personal_contact_substituted": true
+    },
+    {
+      "slug": "deprogramming-and-the-psychopathic-terrorist",
+      "title": "Deprogramming and the Psychopathic Terrorist: Why Ideological Rehabilitation Fails",
+      "route": "/publications/deprogramming-and-the-psychopathic-terrorist/",
+      "format": "Essay",
+      "subjects": [
+        "Psychology & Coercion",
+        "Public Policy"
+      ],
+      "date": "2025-08-01",
+      "status_label": "Analytical essay (unreviewed)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "Deprogramming and the Psychopathic Terrorist - Why Ideological Rehabilitation Fails - Mohnish Shende.pdf",
+      "source_sha256": "ab32388d43d02a6c820bf7287e456c5e740f2ab36bd26c707bc88dccdf9a5029",
+      "pdf_url": "",
+      "pdf_sha256": "ab32388d43d02a6c820bf7287e456c5e740f2ab36bd26c707bc88dccdf9a5029",
+      "word_count": 1835,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "devin-patrick-kelley-sutherland-springs",
+      "title": "Devin Patrick Kelley and the Sutherland Springs Mass Shooting",
+      "route": "/investigative-research/devin-patrick-kelley-sutherland-springs/",
+      "format": "Investigation / Forensic",
+      "subjects": [
+        "Public Policy",
+        "Psychology & Coercion"
+      ],
+      "date": "2026-11-01",
+      "status_label": "Source-audited institutional failure dossier",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "Devin Patrick Kelley and the Sutherland Springs Mass Shooting.md",
+      "source_sha256": "9a4b185ac28dd825ddeb5f73cad7b70b57f38f1a89e84883dd0e49a65f19dabe",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 3571,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "doing-the-right-thing-today-is-powerful",
+      "title": "Doing the Right Thing Today Is Powerful",
+      "route": "/essays/doing-the-right-thing-today-is-powerful/",
+      "format": "Essay",
+      "subjects": [
+        "Philosophy & Ethics"
+      ],
+      "date": "2026-09-01",
+      "status_label": "Philosophical essay",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "jekyll-markdown",
+      "source_path": "_research/essays/doing-the-right-thing-today-is-powerful.md",
+      "source_sha256": "0c746960fea790d8919724c48bf7971a295a3c56131641cf23a1027db88495bf",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 3123,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "elicitation-and-interviewing",
+      "title": "Elicitation and Interviewing",
+      "route": "/intelligence-osint/elicitation-and-interviewing/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Analytical tradecraft reference",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "Elicitation and Interviewing.md",
+      "source_sha256": "8fcfd4410c56076e27ab8ffbf4f90b153e24aaf1855b8b928072c96de935b162",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 869,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "espionage-counterintelligence-source-corpus",
+      "title": "Espionage & Counterintelligence Source Corpus \u2014 Working Map",
+      "route": "/investigative-research/espionage-counterintelligence-source-corpus/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-20",
+      "status_label": "Reference source corpus map",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "Espionage & Counterintelligence Source Corpus - Working Map.md",
+      "source_sha256": "86a2f4f5bc0dcef49cc03249009ef5c34be79079c79ca0fb78121b57c4bd8406",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 2027,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "fitness-to-drive-policy-concept",
+      "title": "Draft Policy Concept: Fitness-to-Drive, Public-Safety Reporting, and Responsible Vehicle Licensing",
+      "route": "/publications/fitness-to-drive-policy-concept/",
+      "format": "Preprint / Working Paper",
+      "subjects": [
+        "Public Policy"
+      ],
+      "date": "2026-08-01",
+      "status_label": "Preliminary policy concept draft (not legal or medical advice)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "Draft Policy Concept - Fitness-to-Drive, Public-Safety Reporting, and Responsible Vehicle Licensing.md",
+      "source_sha256": "dd147e7a82e019acfd752b97c1cd6b6d21a4c647ee1079d5dcf8ee3657560f56",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 3231,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "francisco-macias-nguema",
+      "title": "Francisco Mac\u00edas Nguema: Anatomy of a Dictatorship",
+      "route": "/monographs/francisco-macias-nguema/",
+      "format": "Book / Monograph",
+      "subjects": [
+        "History & Culture",
+        "Public Policy"
+      ],
+      "date": "2026-12-02",
+      "status_label": "Historical monograph (independent proof; not peer reviewed)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown+pdf-proof-reconciled",
+      "source_path": "Francisco Maci\u0301as Nguema - Anatomy of a Dictatorship - Mohnish Madhao Shende.pdf",
+      "source_sha256": "e843682bfe1108f25ff95055366db5072c817c0829c55a40afcf5163843f6f7c",
+      "pdf_url": "",
+      "pdf_sha256": "e843682bfe1108f25ff95055366db5072c817c0829c55a40afcf5163843f6f7c",
+      "word_count": 59726,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "highway-corridors-houston-bayous",
+      "title": "Highway Corridors, Houston Bayous, and the Hidden Burden of Predatory Homicide",
+      "route": "/investigative-research/highway-corridors-houston-bayous/",
+      "format": "Investigation / Forensic",
+      "subjects": [
+        "Public Policy",
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-15",
+      "status_label": "Spatial criminology working dossier",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "Highway Corridors, Houston Bayous, and the Hidden Burden of Predatory Homicide.md",
+      "source_sha256": "7120f95c4ea9727b7e4816fb599ca93d38962861564ec1ba57e25e77b85f3d26",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 13525,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "humint-source-operations",
+      "title": "HUMINT Source Operations",
+      "route": "/intelligence-osint/humint-source-operations/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Analytical tradecraft reference",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "HUMINT Source Operations.md",
+      "source_sha256": "7198591d05161a69098cadc651e2dec408a4023164e011c94bc32fe5da74ef82",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 699,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "indictment-of-the-human-race",
+      "title": "Indictment of the Human Race: Exploitation as Design",
+      "route": "/monographs/indictment-of-the-human-race/",
+      "format": "Book / Monograph",
+      "subjects": [
+        "Philosophy & Ethics"
+      ],
+      "date": "2025-09-20",
+      "status_label": "Philosophical monograph (unreviewed manuscript)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "Indictment of the Human Race - Exploitation as Design - Mohnish Shende.pdf",
+      "source_sha256": "b61a46a71a588212414564831309cd0387a77490c31d9f93d325ec73d1351516",
+      "pdf_url": "",
+      "pdf_sha256": "b61a46a71a588212414564831309cd0387a77490c31d9f93d325ec73d1351516",
+      "word_count": 14436,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "inescapable-chain",
+      "title": "The Inescapable Chain: Human Nature, Exploitation, and the Illusion of Freedom",
+      "route": "/publications/inescapable-chain/",
+      "format": "Preprint / Working Paper",
+      "subjects": [
+        "Philosophy & Ethics"
+      ],
+      "date": "2025-07-24",
+      "status_label": "SSRN working paper; peer review not established",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "pdf-xml",
+      "source_path": "assets/documents/inescapable-chain.pdf",
+      "source_sha256": "be67ef002cc337b5b29cad77532783773a1d88c9d9856f2ade053f0e92cc147e",
+      "pdf_url": "/assets/documents/inescapable-chain.pdf",
+      "pdf_sha256": "be67ef002cc337b5b29cad77532783773a1d88c9d9856f2ade053f0e92cc147e",
+      "word_count": 8773,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "intelligence-analysis-tradecraft",
+      "title": "Intelligence Analysis Tradecraft",
+      "route": "/intelligence-osint/intelligence-analysis-tradecraft/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Analytical tradecraft reference",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "Intelligence Analysis Tradecraft.md",
+      "source_sha256": "864c6a560103f735d43fac7f219934031f20abe4bedb145248b88fbab611433f",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 428,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "intelligence-requirements-and-collection-management",
+      "title": "Intelligence Requirements and Collection Management",
+      "route": "/intelligence-osint/intelligence-requirements-and-collection-management/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Analytical tradecraft reference",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "Intelligence Requirements and Collection Management.md",
+      "source_sha256": "a42d06a66435c0fd9da768348627469dd720c88c434c0b553345a6729518d8cb",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 556,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "machine-attributed-slurs-pilot-study",
+      "title": "Machine-Attributed Slurs and Downstream Reasoning Contamination in a Commercial Speech-to-Text Assistant",
+      "route": "/publications/machine-attributed-slurs-pilot-study/",
+      "format": "Preprint / Working Paper",
+      "subjects": [
+        "Cybersecurity & AI"
+      ],
+      "date": "2026-09-09",
+      "status_label": "Pilot empirical study (unreviewed preprint)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "Machine-Attributed Slurs and Downstream Reasoning Contamination in a Commercial Speech-to-Text Assistant - A Pilot Study - Mohnish Shende.pdf",
+      "source_sha256": "7f2450c10b69c38018d8464203cf784afe570b7cd78e29790e7f9902a866b8e7",
+      "pdf_url": "",
+      "pdf_sha256": "7f2450c10b69c38018d8464203cf784afe570b7cd78e29790e7f9902a866b8e7",
+      "word_count": 1042,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "nested-presence",
+      "title": "Nested Presence: A Four-Dimensional Framework of Authority, Subordination, and Hierarchical Opacity",
+      "route": "/publications/nested-presence/",
+      "format": "Preprint / Working Paper",
+      "subjects": [
+        "Psychology & Coercion",
+        "Philosophy & Ethics"
+      ],
+      "date": "2026-06-01",
+      "status_label": "Working theoretical draft (not peer reviewed)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "Nested Presence - A Four-Dimensional Framework of Authority, Subordination, and Hierarchical Opacity.md",
+      "source_sha256": "1f00a68c1269cea123a65c8c10c40d9861fa79090979983da3b369bca1bb0ea1",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 7874,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "no-exemption",
+      "title": "NO EXEMPTION",
+      "route": "/manifesto/text/",
+      "format": "Manifesto",
+      "subjects": [
+        "Philosophy & Ethics"
+      ],
+      "date": "2026-09-30",
+      "status_label": "Personal philosophical declaration",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "jekyll-markdown",
+      "source_path": "_research/essays/no-exemption.md",
+      "source_sha256": "0416f39c7f4ec74124f7db266243ee5a411161c8015cc63825e74f0e723cab66",
+      "pdf_url": "/assets/documents/no-exemption-manifesto.pdf",
+      "pdf_sha256": "b9b3b082f1c08c9cd2756d0c60a6d0d88dc32c99d16ff47154418d1a2fe9ad21",
+      "word_count": 6377,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "on-sophism-faith-cults-violence-power-and-collective-responsibility",
+      "title": "On Sophism, Faith, Cults, Violence, Power, and Collective Responsibility",
+      "route": "/essays/on-sophism-faith-cults-violence-power-and-collective-responsibility/",
+      "format": "Essay",
+      "subjects": [
+        "Philosophy & Ethics",
+        "Psychology & Coercion"
+      ],
+      "date": "2026-05-24",
+      "status_label": "Philosophical essay",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "On Sophism, Faith, Cults, Violence, Power, and Collective Responsibility - A Philosophical Discourse on Manipulation, Hypocrisy, and Human Systems - Mohnish Shende.pdf",
+      "source_sha256": "e8ec90c54524015ac3dfb78f6ded8032614346481e439296ab413345f51a4a73",
+      "pdf_url": "",
+      "pdf_sha256": "e8ec90c54524015ac3dfb78f6ded8032614346481e439296ab413345f51a4a73",
+      "word_count": 3234,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "on-war-and-mettle",
+      "title": "On War & Mettle",
+      "route": "/essays/on-war-and-mettle/",
+      "format": "Essay",
+      "subjects": [
+        "Philosophy & Ethics"
+      ],
+      "date": "2026-06-01",
+      "status_label": "Short reflective essay",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "jekyll-markdown",
+      "source_path": "_research/essays/on-war-and-mettle.md",
+      "source_sha256": "9c2095291dc3a8786734664da76c8e72059ceebee2eac89ae3c262450449d90f",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 168,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "osint-tradecraft",
+      "title": "OSINT Tradecraft",
+      "route": "/intelligence-osint/osint-tradecraft/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Analytical tradecraft reference",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "jekyll-markdown",
+      "source_path": "_research/intelligence-osint/osint-tradecraft.md",
+      "source_sha256": "43d8cd81ed47636b7e22d8c2660c2fccc3c2a0beda09894c01130378f69771b2",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 669,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "pizza-bomber-case",
+      "title": "The Pizza Bomber Case: Brian Wells and the Evidence of What He Knew",
+      "route": "/investigative-research/pizza-bomber-case/",
+      "format": "Investigation / Forensic",
+      "subjects": [
+        "Intelligence & OSINT",
+        "Psychology & Coercion"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Evidence-base working investigative dossier",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "The Pizza Bomber Case - Brian Wells and the Evidence of What He Knew.md",
+      "source_sha256": "bbbacefb97595d146cab75c88197222b55f5e1db9055d0f92078e55af51e67e1",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 15966,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "plato-cant-dance-saala",
+      "title": "Plato Can\u2019t Dance Saala",
+      "route": "/essays/plato-cant-dance-saala/",
+      "format": "Essay",
+      "subjects": [
+        "Philosophy & Ethics",
+        "History & Culture"
+      ],
+      "date": "2026-08-28",
+      "status_label": "Philosophical field note",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "Plato Can\u2019t Dance Saala.pdf",
+      "source_sha256": "59e7dd5f5ed422fdf7b8fda4cb73ff57c3f29d13f06d565828c196f618c08dee",
+      "pdf_url": "",
+      "pdf_sha256": "59e7dd5f5ed422fdf7b8fda4cb73ff57c3f29d13f06d565828c196f618c08dee",
+      "word_count": 3356,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "psychological-appropriation",
+      "title": "Psychological Appropriation: A Dimensional Model of Surrogate-Moral Violence",
+      "route": "/publications/psychological-appropriation/",
+      "format": "Published Article",
+      "subjects": [
+        "Psychology & Coercion"
+      ],
+      "date": "2025-12-05",
+      "status_label": "Published journal article (local author manuscript HTML; distinct from Taylor & Francis Version of Record)",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "pdf",
+      "source_path": "assets/documents/psychological-appropriation.pdf",
+      "source_sha256": "d9b4016e30373238da786c9cee961977554afee845942e32eff7db6675906e1d",
+      "pdf_url": "/assets/documents/psychological-appropriation.pdf",
+      "pdf_sha256": "d9b4016e30373238da786c9cee961977554afee845942e32eff7db6675906e1d",
+      "word_count": 4823,
+      "personal_contact_substituted": true
+    },
+    {
+      "slug": "sade-protocol",
+      "title": "Subtle Affective Deficit Evaluation (SADE) Protocol",
+      "route": "/publications/sade-protocol/",
+      "format": "Preprint / Working Paper",
+      "subjects": [
+        "Psychology & Coercion"
+      ],
+      "date": "2025-06-29",
+      "status_label": "Proposed conceptual framework (empirically unvalidated; not peer reviewed)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "Subtle Affective Deficit Evaluation (SADE) Protocol - Theoretical Foundations, Validation, and Field-Ready Tools - Mohnish Shende.pdf",
+      "source_sha256": "7002c2a6241861187777a03b382feade0a61acb812846f092bbdf02edc307acf",
+      "pdf_url": "",
+      "pdf_sha256": "7002c2a6241861187777a03b382feade0a61acb812846f092bbdf02edc307acf",
+      "word_count": 4302,
+      "personal_contact_substituted": true
+    },
+    {
+      "slug": "selective-usb-supply-chain-compromise",
+      "title": "Marketplace-Mediated Selective USB Supply-Chain Compromise: A Threat Model for Adversarial Sellers, Recipient Targeting, and Malicious Storage Devices",
+      "route": "/publications/selective-usb-supply-chain-compromise/",
+      "format": "Preprint / Working Paper",
+      "subjects": [
+        "Cybersecurity & AI"
+      ],
+      "date": "2026-09-02",
+      "status_label": "SSRN working paper; peer review not established",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "latex+bibtex-pandoc",
+      "source_path": "assets/documents/selective-usb-supply-chain-compromise.pdf",
+      "source_sha256": "0070543774b4c5cb3b8b69cf67957f33d6cfeccd13d7fa6f9910c3026ff63e9b",
+      "pdf_url": "/assets/documents/selective-usb-supply-chain-compromise.pdf",
+      "pdf_sha256": "0070543774b4c5cb3b8b69cf67957f33d6cfeccd13d7fa6f9910c3026ff63e9b",
+      "word_count": 6600,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "somerton-man",
+      "title": "Somerton Man: A Multidisciplinary Forensic and Intelligence Assessment",
+      "route": "/investigative-research/somerton-man/",
+      "format": "Investigation / Forensic",
+      "subjects": [
+        "Intelligence & OSINT",
+        "History & Culture"
+      ],
+      "date": "2026-07-09",
+      "status_label": "Multidisciplinary forensic & intelligence monograph",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf-xml",
+      "source_path": "Somerton Man - A Multidisciplinary Forensic and Intelligence Assessment - Mohnish - 2026-07-09.pdf",
+      "source_sha256": "fea86a31844e35a896c9b64d97512b5e13925784720490cf68c9a89eab5639e3",
+      "pdf_url": "",
+      "pdf_sha256": "fea86a31844e35a896c9b64d97512b5e13925784720490cf68c9a89eab5639e3",
+      "word_count": 33164,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "source-and-information-evaluation",
+      "title": "Source and Information Evaluation",
+      "route": "/intelligence-osint/source-and-information-evaluation/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Analytical tradecraft reference",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "jekyll-markdown",
+      "source_path": "_research/intelligence-osint/source-and-information-evaluation.md",
+      "source_sha256": "ba1d12554ef0a51125c743ff144bc45f92b64e9f784614551e7372d231fef17c",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 601,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "structured-analytic-techniques",
+      "title": "Structured Analytic Techniques: Selection and Facilitation",
+      "route": "/intelligence-osint/structured-analytic-techniques/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Analytical tradecraft reference",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "jekyll-markdown",
+      "source_path": "_research/intelligence-osint/structured-analytic-techniques.md",
+      "source_sha256": "dc09195f95c0896eea78b5baa7e00f0a963f383b26a62ca1a4d53ee68fdbc0de",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 825,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "surveillance-detection-and-countermeasures",
+      "title": "Surveillance Detection and Countermeasures",
+      "route": "/intelligence-osint/surveillance-detection-and-countermeasures/",
+      "format": "Intelligence & OSINT",
+      "subjects": [
+        "Intelligence & OSINT"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Analytical tradecraft reference",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "Surveillance Detection and Countermeasures.md",
+      "source_sha256": "38e23eb8b2553c89a98c6d7369f4b412b8ad355e1a1ed1fc7ca66bd149e33700",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 654,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "technology-absorption-hypothesis",
+      "title": "Technology absorption hypothesis \u2014 ST19, Atlas 300I Duo, J-20",
+      "route": "/investigative-research/technology-absorption-hypothesis/",
+      "format": "Investigation / Forensic",
+      "subjects": [
+        "Intelligence & OSINT",
+        "Public Policy"
+      ],
+      "date": "2026-10-15",
+      "status_label": "Investigative hypothesis brief",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "jekyll-markdown",
+      "source_path": "_research/investigative-research/technology-absorption-hypothesis.md",
+      "source_sha256": "4cf7a938f332d4ecf9ff592c729eb5e077495b72a6648fc2a21ac9b132bb5ca7",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 2385,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "the-emperor-the-slave-and-the-dog",
+      "title": "The Emperor, the Slave, and the Dog",
+      "route": "/essays/the-emperor-the-slave-and-the-dog/",
+      "format": "Essay",
+      "subjects": [
+        "Philosophy & Ethics",
+        "History & Culture"
+      ],
+      "date": "2026-07-01",
+      "status_label": "Philosophical essay",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "The Emperor, the Slave, and the Dog - Four Declarations of Identity, Power, and Freedom.md",
+      "source_sha256": "1733418ae583928cf6ec8a235bbc2ec9742c9ac581ddf6594019f4f9636df0de",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 1267,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "the-human-and-the-artist",
+      "title": "The Human & The Artist",
+      "route": "/essays/the-human-and-the-artist/",
+      "format": "Essay",
+      "subjects": [
+        "History & Culture"
+      ],
+      "date": "2026-10-01",
+      "status_label": "Cultural & biographical essay",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "The Human & The Artist.md",
+      "source_sha256": "3fe0a3c9b044e1d5c399a7e73e230d56482c28485695454830fc89ec895caf8b",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 6154,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "the-lolcow-as-forensic-construct",
+      "title": "The Lolcow as Forensic Construct: A Preliminary Brief",
+      "route": "/investigative-research/the-lolcow-as-forensic-construct/",
+      "format": "Investigation / Forensic",
+      "subjects": [
+        "Psychology & Coercion",
+        "Cybersecurity & AI"
+      ],
+      "date": "2026-09-15",
+      "status_label": "Preliminary cyber-psychology brief",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "markdown",
+      "source_path": "The Lolcow as Forensic Construct - A Preliminary Brief.md",
+      "source_sha256": "d42a95e100d445ce19a883be5b17194294593b1e28fee85ba275c7ad434271b0",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 2501,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "the-operating-manual",
+      "title": "The Operating Manual",
+      "route": "/books/the-operating-manual/",
+      "format": "Book / Monograph",
+      "subjects": [
+        "Philosophy & Ethics",
+        "Psychology & Coercion"
+      ],
+      "date": "2026-08-08",
+      "status_label": "Philosophical book (Edition 2)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "The Operating Manual - Meditations on the Mind, Judgment and Living Well - Mohnish Shende.pdf",
+      "source_sha256": "7c2cdba00f31def721019fd5643f0c970554c47c6eba85237342ba2e4d046a7b",
+      "pdf_url": "",
+      "pdf_sha256": "7c2cdba00f31def721019fd5643f0c970554c47c6eba85237342ba2e4d046a7b",
+      "word_count": 51082,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "the-records-are-perfect-the-people-are-not",
+      "title": "The Records Are Perfect. The People Are Not",
+      "route": "/essays/the-records-are-perfect-the-people-are-not/",
+      "format": "Essay",
+      "subjects": [
+        "History & Culture",
+        "Psychology & Coercion"
+      ],
+      "date": "2026-09-09",
+      "status_label": "Cultural & psychological criticism",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "The Records Are Perfect. The People Are Not - Steely Dan, Aja, and the Dark Psychology Beneath the Sound - Mohnish Shende.pdf",
+      "source_sha256": "34a5eb519866c2bcbc90a79c6ba5f17baa5cf92877ea80118373c08c32674e82",
+      "pdf_url": "",
+      "pdf_sha256": "34a5eb519866c2bcbc90a79c6ba5f17baa5cf92877ea80118373c08c32674e82",
+      "word_count": 5980,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "therapeutic-paradox",
+      "title": "The Therapeutic Paradox: Strategic Disclosure, Clinical Judgment, and the Treatment of Violent Offenders",
+      "route": "/publications/therapeutic-paradox/",
+      "format": "Preprint / Working Paper",
+      "subjects": [
+        "Psychology & Coercion"
+      ],
+      "date": "2025-10-01",
+      "status_label": "Working paper / HTML monograph",
+      "approval_status": "Live Approved Baseline",
+      "source_type": "jekyll-markdown",
+      "source_path": "_research/publications/therapeutic-paradox.md",
+      "source_sha256": "f8ca0fc856410a99394cef528007c56decdcf30e7c6476dd59dac087c6525199",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 5617,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "we-the-people-and-veritas",
+      "title": "We The People & Veritas: Engineering Assurance Assessment of the ECI EVM Ecosystem",
+      "route": "/publications/we-the-people-and-veritas/",
+      "format": "Preprint / Working Paper",
+      "subjects": [
+        "Cybersecurity & AI",
+        "Public Policy"
+      ],
+      "date": "2026-07-01",
+      "status_label": "Independent engineering assurance assessment (not peer reviewed)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "We The People & Veritas - Engineering Assurance Assessment of the Election Commission of India Electronic Voting Machine Ecosystem - Mohnish Shende - 2026-07.pdf",
+      "source_sha256": "108c74fee963f925ee2b7d2926b3076bfe9399a76542bb332c5b86df74b1bb9f",
+      "pdf_url": "",
+      "pdf_sha256": "108c74fee963f925ee2b7d2926b3076bfe9399a76542bb332c5b86df74b1bb9f",
+      "word_count": 2799,
+      "personal_contact_substituted": false
+    }
+  ],
+  "approved_pdfs": [
+    {
+      "filename": "belief-faith-and-religious-commitment.pdf",
+      "public_path": "/assets/documents/belief-faith-and-religious-commitment.pdf",
+      "sha256": "ad64475ed84fdd1127575798fab8e0f0cc2ba48ac00b581f96135de4c85bccce",
+      "bytes": 277759,
+      "approval_status": "Live Approved Immutable PDF"
+    },
+    {
+      "filename": "chatgpts-gaand.pdf",
+      "public_path": "/assets/documents/chatgpts-gaand.pdf",
+      "sha256": "4d056de6c64dc3de7bfe544e42ae7a0a211fb8d2e866dff8ee8a72dd1e342dc1",
+      "bytes": 167756,
+      "approval_status": "Live Approved Immutable PDF"
+    },
+    {
+      "filename": "control-support-and-context-paper.pdf",
+      "public_path": "/assets/documents/control-support-and-context-paper.pdf",
+      "sha256": "5d0fac05ee78c401c37adb7decd3c820ded2e7a5202a51b299577d71c515591a",
+      "bytes": 263004,
+      "approval_status": "Live Approved Immutable PDF"
+    },
+    {
+      "filename": "covert-thought-reform.pdf",
+      "public_path": "/assets/documents/covert-thought-reform.pdf",
+      "sha256": "dffb461a0dfef58ab86f25ab23dab2269581ad13b49ad29d2c1853506d0208e1",
+      "bytes": 306040,
+      "approval_status": "Live Approved Immutable PDF"
+    },
+    {
+      "filename": "inescapable-chain.pdf",
+      "public_path": "/assets/documents/inescapable-chain.pdf",
+      "sha256": "be67ef002cc337b5b29cad77532783773a1d88c9d9856f2ade053f0e92cc147e",
+      "bytes": 318357,
+      "approval_status": "Live Approved Immutable PDF"
+    },
+    {
+      "filename": "no-exemption-manifesto.pdf",
+      "public_path": "/assets/documents/no-exemption-manifesto.pdf",
+      "sha256": "b9b3b082f1c08c9cd2756d0c60a6d0d88dc32c99d16ff47154418d1a2fe9ad21",
+      "bytes": 188637,
+      "approval_status": "Live Approved Immutable PDF"
+    },
+    {
+      "filename": "psychological-appropriation.pdf",
+      "public_path": "/assets/documents/psychological-appropriation.pdf",
+      "sha256": "d9b4016e30373238da786c9cee961977554afee845942e32eff7db6675906e1d",
+      "bytes": 173350,
+      "approval_status": "Live Approved Immutable PDF"
+    },
+    {
+      "filename": "selective-usb-supply-chain-compromise.pdf",
+      "public_path": "/assets/documents/selective-usb-supply-chain-compromise.pdf",
+      "sha256": "0070543774b4c5cb3b8b69cf67957f33d6cfeccd13d7fa6f9910c3026ff63e9b",
+      "bytes": 267594,
+      "approval_status": "Live Approved Immutable PDF"
+    }
+  ],
+  "held_in_private_preview": [
+    {
+      "slug": "somerton-man-analytical-addendum",
+      "reason": "Earlier July 2025 working draft carrying fictionalized 'CLASSIFICATION: Confidential / Prepared by: Agent Mohnish' header; superseded by the July 2026 evidence-bounded v1.1.0 Somerton Man monograph. Held in private preview for owner decision."
+    }
+  ],
+  "excluded_and_deferred": [
+    {
+      "item": "All Altuur-related material",
+      "category": "Excluded (NDA)",
+      "reason": "Excluded per NDA and owner publication directive."
+    },
+    {
+      "item": "All Tier D & private/personal/PII records",
+      "category": "Excluded (Owner decision)",
+      "reason": "Excluded per owner Tier D and privacy directive."
+    },
+    {
+      "item": "Third-party works (incl. Mayank & Yadav; RiskProfiler assessments)",
+      "category": "Excluded (Third-party)",
+      "reason": "Not Mohnish Shende's original publications."
+    },
+    {
+      "item": "From Attraction to Action (SHA-256 8d0845802ea5)",
+      "category": "Held (Unestablished authorship)",
+      "reason": "PDF metadata lists ChatGPT Deep Research; authorship unestablished."
+    },
+    {
+      "item": "Empathic Duality and the Mirror Archetypes (2025 vs 2026 versions)",
+      "category": "Held (Edition reconciliation pending)",
+      "reason": "Deferred pending version reconciliation between SSRN 5327382 and 7407858."
+    },
+    {
+      "item": "NAR\u2013UPF\u2013001",
+      "category": "Held (Attribution/reconciliation pending)",
+      "reason": "Deferred pending attribution and manuscript review."
+    },
+    {
+      "item": "Curriculum Vitae (/cv/ & historical CV/r\u00e9sum\u00e9 PDFs)",
+      "category": "Deferred (Separate rebuild)",
+      "reason": "Old CV omitted; replacement CV will be created separately."
+    },
+    {
+      "item": "Miniflux RSS threat-intelligence editorials",
+      "category": "Deferred (Future phase)",
+      "reason": "Content schema supports future editorials; feed ingestion deferred."
+    }
+  ]
+}

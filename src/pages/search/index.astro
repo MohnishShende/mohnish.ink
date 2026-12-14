@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="Search"
+  description="Full-text search across every book, monograph, paper, essay, forensic dossier, and tradecraft guide on mohnish.ink."
+  canonicalPath="/search/"
+  activeNav="search"
+>
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+  <section class="container search-shell" data-pagefind-ignore>
+    <p class="hero-eyebrow">Full-Text Archive Search</p>
+    <h1 class="section-title">Search All Works</h1>
+    <p class="section-meta">
+      Search titles, body text, tables, appendices, and notes across every work on mohnish.ink.
+    </p>
+
+    <div id="pagefind-search"></div>
+  </section>
+  <script is:inline src="/pagefind/pagefind-ui.js" defer></script>
+  <script is:inline src="/assets/js/search-init.js" defer></script>
+</BaseLayout>

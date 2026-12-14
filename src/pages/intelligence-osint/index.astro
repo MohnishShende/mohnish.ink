@@ -1,0 +1,42 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const works = (await getCollection('works'))
+  .filter((w) => w.data.route.startsWith('/intelligence-osint/'))
+  .sort((a, b) => b.data.date.localeCompare(a.data.date) || a.data.title.localeCompare(b.data.title));
+---
+<BaseLayout
+  title="Intelligence & OSINT"
+  description="Cyber threat intelligence analyses and structured analytical tradecraft references by Mohnish Shende."
+  canonicalPath="/intelligence-osint/"
+  activeNav="intelligence"
+>
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h1 class="section-title">Intelligence & OSINT ({works.length})</h1>
+        <p class="section-meta">
+          Cyber threat intelligence briefings and structured analytical tradecraft guides · <a href="/works/">Browse all works</a>
+        </p>
+      </div>
+      <div class="card-grid">
+        {works.map((w) => (
+          <article class="work-card">
+            <div class="card-badges">
+              <span class="badge">{w.data.format}</span>
+              {w.data.pdf_url && <span class="badge badge-muted">PDF</span>}
+              {w.data.doi && <span class="badge badge-muted">DOI</span>}
+            </div>
+            <h3><a href={w.data.route}>{w.data.title}</a></h3>
+            <p class="card-summary">{w.data.summary}</p>
+            <div class="card-foot">
+              <span>{w.data.date_display}</span>
+              <span>{w.data.word_count.toLocaleString('en-US')} words</span>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -147,10 +147,32 @@ def main():
     # 5. Exclusion, Privacy, Local-Path & QA-Wording Leak Scan across ALL dist/ files
     forbidden_tokens = [
         "somerton-man-analytical-addendum", "agent mohnish",
-        "mohnishshende4@gmail.com", "altuur", "al tuur",
-        "from-attraction-to-action", "mayankcharisma", "riskprofiler",
-        "empathic-duality", "nar-upf", "/cv/", "/volumes/titanpointe", "/users/mohnish",
+        "@gmail.com",
+        "from-attraction-to-action", "mayankcharisma",
+        "empathic-duality", "nar-upf", "/cv/", "/volumes/", "/users/",
     ]
+    # Confidential exclusion terms are matched by SHA-256 so the names never appear
+    # in this public repository. Word-prefix hashes: {prefix length: {sha256}}.
+    hashed_word_prefixes = {
+        6: {"77e204e9f3f5add5cb90b6c4d51c659cf179365fb34bb1d2d418b14b5ccfb63c"},
+        12: {"694a7d8aed912c996657de4c5037d3305ec5f48a8def01da132a8416e176fe21"},
+    }
+    hashed_bigrams = {"7e0c30422498564e255bfac926d10bcd033cdc294917c7e54ed4b80a9eaed9c1"}
+
+    def _h(s: str) -> str:
+        return hashlib.sha256(s.encode("utf-8")).hexdigest()
+
+    def hashed_hits(txt: str) -> int:
+        words = re.findall(r"[a-z0-9]+", txt)
+        hits = 0
+        for w in set(words):
+            for n, digests in hashed_word_prefixes.items():
+                if len(w) >= n and _h(w[:n]) in digests:
+                    hits += 1
+        for pair in {f"{a} {b}" for a, b in zip(words, words[1:])}:
+            if _h(pair) in hashed_bigrams:
+                hits += 1
+        return hits
     forbidden_qa = [
         "private local preview", "private preview", "source-reconciled",
         "astro + zod", "live approved baseline", "edition & verification notice",
@@ -165,6 +187,8 @@ def main():
             for tok in forbidden_tokens:
                 if tok in txt_low:
                     leaks.append((str(f.relative_to(DIST)), tok))
+            if hashed_hits(txt_low):
+                leaks.append((str(f.relative_to(DIST)), "confidential-term (hashed)"))
             if f.suffix.lower() == ".html":
                 for qa in forbidden_qa:
                     if qa in txt_low:

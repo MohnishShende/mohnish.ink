@@ -1102,9 +1102,9 @@
   ],
   "excluded_and_deferred": [
     {
-      "item": "All Altuur-related material",
+      "item": "All employer and client material covered by a non-disclosure agreement",
       "category": "Excluded (NDA)",
-      "reason": "Excluded per NDA and owner publication directive."
+      "reason": "Excluded under NDA and the owner publication directive."
     },
     {
       "item": "All Tier D & private/personal/PII records",
@@ -1112,7 +1112,7 @@
       "reason": "Excluded per owner Tier D and privacy directive."
     },
     {
-      "item": "Third-party works (incl. Mayank & Yadav; RiskProfiler assessments)",
+      "item": "Third-party works, assessments and references",
       "category": "Excluded (Third-party)",
       "reason": "Not Mohnish Shende's original publications."
     },

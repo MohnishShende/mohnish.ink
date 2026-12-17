@@ -1,9 +1,9 @@
 {
   "site": "https://mohnish.ink",
   "summary": {
-    "total_public_works": 54,
+    "total_public_works": 55,
     "live_approved_baseline": 19,
-    "proposed_new_public_additions": 35,
+    "proposed_new_public_additions": 36,
     "immutable_approved_pdfs": 8,
     "held_in_private_preview": 1
   },
@@ -393,6 +393,28 @@
       "pdf_url": "",
       "pdf_sha256": "",
       "word_count": 3123,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "dominion-authority-and-access",
+      "title": "Dominion, Authority, and Access",
+      "route": "/monographs/dominion-authority-and-access/",
+      "format": "Book / Monograph",
+      "subjects": [
+        "Psychology & Coercion",
+        "Intelligence & OSINT",
+        "Public Policy",
+        "History & Culture"
+      ],
+      "date": "2026-12-17",
+      "status_label": "Research monograph (independent study; not peer reviewed)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "docx",
+      "source_path": "Operation_Caligula_NAR_UPF_Monograph.docx",
+      "source_sha256": "83fe27481ec967e51616f47dce889456ced61290aca880897485f4719e503b95",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 13386,
       "personal_contact_substituted": false
     },
     {

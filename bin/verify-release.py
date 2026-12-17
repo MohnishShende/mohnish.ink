@@ -149,7 +149,7 @@ def main():
         "somerton-man-analytical-addendum", "agent mohnish",
         "@gmail.com",
         "from-attraction-to-action", "mayankcharisma",
-        "empathic-duality", "nar-upf", "/cv/", "/volumes/", "/users/",
+        "empathic-duality", "/cv/", "/volumes/", "/users/",
     ]
     # Confidential exclusion terms are matched by SHA-256 so the names never appear
     # in this public repository. Word-prefix hashes: {prefix length: {sha256}}.

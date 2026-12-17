@@ -98,7 +98,7 @@ Every work is a complete HTML edition converted from the author's selected sourc
 | :-- | :-- |
 | [**The Operating Manual**](https://mohnish.ink/books/the-operating-manual/): Meditations on the mind, judgment, and living well | Book, Edition 2 · [10.2139/ssrn.7211961](https://doi.org/10.2139/ssrn.7211961) |
 | [**Francisco Macías Nguema**](https://mohnish.ink/monographs/francisco-macias-nguema/): Anatomy of a Dictatorship | Historical monograph, 4 parts, 20 chapters, appendices A–D · [10.5281/zenodo.24735272](https://doi.org/10.5281/zenodo.24735272) |
-| [**Hell Is Empty**](https://mohnish.ink/monographs/hell-is-empty/): An Account of Healing Something | Research monograph, 3 parts, 13 chapters, appendices I–II, 71 keyed source records |
+| [**Hell Is Empty**](https://mohnish.ink/monographs/hell-is-empty/): An Account of Healing Something | Research monograph, 3 parts, 13 chapters, appendices I–II, 71 keyed source records · [10.5281/zenodo.25314301](https://doi.org/10.5281/zenodo.25314301) |
 | [**Psychological Appropriation**](https://mohnish.ink/publications/psychological-appropriation/): A Dimensional Model of Surrogate-Moral Violence | Journal article, *Journal of Forensic Psychology Research and Practice* · [10.1080/24732850.2025.2599908](https://doi.org/10.1080/24732850.2025.2599908) (the site hosts the author manuscript, not the Version of Record) |
 | [**Somerton Man**](https://mohnish.ink/investigative-research/somerton-man/): A Multidisciplinary Forensic and Intelligence Assessment | Forensic and intelligence monograph |
 | [**The Inescapable Chain**](https://mohnish.ink/publications/inescapable-chain/): Human Nature, Exploitation, and the Illusion of Freedom | Working paper |

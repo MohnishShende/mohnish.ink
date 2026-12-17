@@ -15,7 +15,7 @@ release_status: "private-preview-addition"
 authors:
   - "Mohnish Shende"
 orcid: "0009-0000-9466-3056"
-doi: ""
+doi: "10.5281/zenodo.25314301"
 ssrn: ""
 license: "All rights reserved"
 pdf_url: ""

@@ -32,7 +32,7 @@ The source of **[mohnish.ink](https://mohnish.ink/)**: the publication home of M
 
 | | |
 | :-- | :-- |
-| **Works published** | **53** complete full-text works, about 383,000 words |
+| **Works published** | **54** complete full-text works, about 404,000 words |
 | **Formats** | Books and monographs, a journal article, preprints and working papers, essays, forensic investigations, intelligence and OSINT tradecraft, a manifesto |
 | **Subjects** | Psychology and coercion · Intelligence and OSINT · Philosophy and ethics · History and culture · Public policy · Cybersecurity and AI |
 | **Downloads** | 8 original PDFs, served byte-for-byte and checked against SHA-256 on every release |
@@ -88,7 +88,7 @@ Every work is a complete HTML edition converted from the author's selected sourc
 | Preprint / Working Paper | 13 | [`/publications/`](https://mohnish.ink/publications/) |
 | Essay | 11 | [`/essays/`](https://mohnish.ink/essays/) |
 | Investigation / Forensic | 7 | [`/investigative-research/`](https://mohnish.ink/investigative-research/) |
-| Book / Monograph | 4 | [`/books/`, `/monographs/`](https://mohnish.ink/works/) |
+| Book / Monograph | 5 | [`/books/`, `/monographs/`](https://mohnish.ink/works/) |
 | Published Article | 1 | [`/publications/`](https://mohnish.ink/publications/) |
 | Manifesto | 1 | [`/manifesto/`](https://mohnish.ink/manifesto/) |
 
@@ -98,6 +98,7 @@ Every work is a complete HTML edition converted from the author's selected sourc
 | :-- | :-- |
 | [**The Operating Manual**](https://mohnish.ink/books/the-operating-manual/): Meditations on the mind, judgment, and living well | Book, Edition 2 · [10.2139/ssrn.7211961](https://doi.org/10.2139/ssrn.7211961) |
 | [**Francisco Macías Nguema**](https://mohnish.ink/monographs/francisco-macias-nguema/): Anatomy of a Dictatorship | Historical monograph, 4 parts, 20 chapters, appendices A–D · [10.5281/zenodo.24735272](https://doi.org/10.5281/zenodo.24735272) |
+| [**Hell Is Empty**](https://mohnish.ink/monographs/hell-is-empty/): An Account of Healing Something | Research monograph, 3 parts, 13 chapters, appendices I–II, 71 keyed source records |
 | [**Psychological Appropriation**](https://mohnish.ink/publications/psychological-appropriation/): A Dimensional Model of Surrogate-Moral Violence | Journal article, *Journal of Forensic Psychology Research and Practice* · [10.1080/24732850.2025.2599908](https://doi.org/10.1080/24732850.2025.2599908) (the site hosts the author manuscript, not the Version of Record) |
 | [**Somerton Man**](https://mohnish.ink/investigative-research/somerton-man/): A Multidisciplinary Forensic and Intelligence Assessment | Forensic and intelligence monograph |
 | [**The Inescapable Chain**](https://mohnish.ink/publications/inescapable-chain/): Human Nature, Exploitation, and the Illusion of Freedom | Working paper |
@@ -213,7 +214,7 @@ A `Threat Intelligence Editorial` format is already part of the schema for a pla
 ```text
 .
 ├── src/
-│   ├── content/works/         53 works: full text plus scholarly metadata
+│   ├── content/works/         54 works: full text plus scholarly metadata
 │   ├── content.config.ts      Zod schema: formats, subjects and required metadata
 │   ├── layouts/               BaseLayout: header, theme, metadata, CSP
 │   └── pages/                 home, works, collection indexes, search, about,

@@ -1,9 +1,9 @@
 {
   "site": "https://mohnish.ink",
   "summary": {
-    "total_public_works": 53,
+    "total_public_works": 54,
     "live_approved_baseline": 19,
-    "proposed_new_public_additions": 34,
+    "proposed_new_public_additions": 35,
     "immutable_approved_pdfs": 8,
     "held_in_private_preview": 1
   },
@@ -204,7 +204,7 @@
     },
     {
       "slug": "chatgpts-gaand",
-      "title": "ChatGPT\u2019s Gaand: A Longitudinal Case Study of Self-Attribution, Contradiction, False Self-Review, and Epistemic Repair in Conversational AI",
+      "title": "ChatGPT’s Gaand: A Longitudinal Case Study of Self-Attribution, Contradiction, False Self-Review, and Epistemic Repair in Conversational AI",
       "route": "/publications/chatgpts-gaand/",
       "format": "Preprint / Working Paper",
       "subjects": [
@@ -416,7 +416,7 @@
     },
     {
       "slug": "espionage-counterintelligence-source-corpus",
-      "title": "Espionage & Counterintelligence Source Corpus \u2014 Working Map",
+      "title": "Espionage & Counterintelligence Source Corpus — Working Map",
       "route": "/investigative-research/espionage-counterintelligence-source-corpus/",
       "format": "Intelligence & OSINT",
       "subjects": [
@@ -454,7 +454,7 @@
     },
     {
       "slug": "francisco-macias-nguema",
-      "title": "Francisco Mac\u00edas Nguema: Anatomy of a Dictatorship",
+      "title": "Francisco Macías Nguema: Anatomy of a Dictatorship",
       "route": "/monographs/francisco-macias-nguema/",
       "format": "Book / Monograph",
       "subjects": [
@@ -465,11 +465,32 @@
       "status_label": "Historical monograph (independent proof; not peer reviewed)",
       "approval_status": "Proposed New Public Addition",
       "source_type": "markdown+pdf-proof-reconciled",
-      "source_path": "Francisco Maci\u0301as Nguema - Anatomy of a Dictatorship - Mohnish Madhao Shende.pdf",
+      "source_path": "Francisco Macías Nguema - Anatomy of a Dictatorship - Mohnish Madhao Shende.pdf",
       "source_sha256": "e843682bfe1108f25ff95055366db5072c817c0829c55a40afcf5163843f6f7c",
       "pdf_url": "",
       "pdf_sha256": "e843682bfe1108f25ff95055366db5072c817c0829c55a40afcf5163843f6f7c",
       "word_count": 59726,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "hell-is-empty",
+      "title": "Hell Is Empty",
+      "route": "/monographs/hell-is-empty/",
+      "format": "Book / Monograph",
+      "subjects": [
+        "Psychology & Coercion",
+        "History & Culture",
+        "Public Policy"
+      ],
+      "date": "2026-12-17",
+      "status_label": "Research monograph (independent study; not peer reviewed)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "Hell Is Empty - An Account of Healing Something.pdf",
+      "source_sha256": "17352709984bf359660d7ecc40b3a5f03e5821f75f8f84d7065563195500fb5f",
+      "pdf_url": "",
+      "pdf_sha256": "17352709984bf359660d7ecc40b3a5f03e5821f75f8f84d7065563195500fb5f",
+      "word_count": 20471,
       "personal_contact_substituted": false
     },
     {
@@ -725,7 +746,7 @@
     },
     {
       "slug": "plato-cant-dance-saala",
-      "title": "Plato Can\u2019t Dance Saala",
+      "title": "Plato Can’t Dance Saala",
       "route": "/essays/plato-cant-dance-saala/",
       "format": "Essay",
       "subjects": [
@@ -736,7 +757,7 @@
       "status_label": "Philosophical field note",
       "approval_status": "Proposed New Public Addition",
       "source_type": "pdf",
-      "source_path": "Plato Can\u2019t Dance Saala.pdf",
+      "source_path": "Plato Can’t Dance Saala.pdf",
       "source_sha256": "59e7dd5f5ed422fdf7b8fda4cb73ff57c3f29d13f06d565828c196f618c08dee",
       "pdf_url": "",
       "pdf_sha256": "59e7dd5f5ed422fdf7b8fda4cb73ff57c3f29d13f06d565828c196f618c08dee",
@@ -879,7 +900,7 @@
     },
     {
       "slug": "technology-absorption-hypothesis",
-      "title": "Technology absorption hypothesis \u2014 ST19, Atlas 300I Duo, J-20",
+      "title": "Technology absorption hypothesis — ST19, Atlas 300I Duo, J-20",
       "route": "/investigative-research/technology-absorption-hypothesis/",
       "format": "Investigation / Forensic",
       "subjects": [
@@ -1127,12 +1148,12 @@
       "reason": "Deferred pending version reconciliation between SSRN 5327382 and 7407858."
     },
     {
-      "item": "NAR\u2013UPF\u2013001",
+      "item": "NAR–UPF–001",
       "category": "Held (Attribution/reconciliation pending)",
       "reason": "Deferred pending attribution and manuscript review."
     },
     {
-      "item": "Curriculum Vitae (/cv/ & historical CV/r\u00e9sum\u00e9 PDFs)",
+      "item": "Curriculum Vitae (/cv/ & historical CV/résumé PDFs)",
       "category": "Deferred (Separate rebuild)",
       "reason": "Old CV omitted; replacement CV will be created separately."
     },

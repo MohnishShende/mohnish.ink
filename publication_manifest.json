@@ -1,9 +1,9 @@
 {
   "site": "https://mohnish.ink",
   "summary": {
-    "total_public_works": 55,
+    "total_public_works": 56,
     "live_approved_baseline": 19,
-    "proposed_new_public_additions": 36,
+    "proposed_new_public_additions": 37,
     "immutable_approved_pdfs": 8,
     "held_in_private_preview": 1
   },
@@ -1076,6 +1076,28 @@
       "pdf_url": "",
       "pdf_sha256": "108c74fee963f925ee2b7d2926b3076bfe9399a76542bb332c5b86df74b1bb9f",
       "word_count": 2799,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "yamagami-abe-unification-church-nexus",
+      "title": "The Yamagami–Abe–Unification Church Nexus",
+      "route": "/monographs/yamagami-abe-unification-church-nexus/",
+      "format": "Book / Monograph",
+      "subjects": [
+        "Psychology & Coercion",
+        "Intelligence & OSINT",
+        "History & Culture",
+        "Public Policy"
+      ],
+      "date": "2026-12-17",
+      "status_label": "Research monograph (independent study; not peer reviewed)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "docx",
+      "source_path": "The Yamagami–Abe–Unification Church Nexus.docx",
+      "source_sha256": "7a93792c5528a08fd0f692b77b927186b42af80fcb27446d5e908b88bc70af44",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 9408,
       "personal_contact_substituted": false
     }
   ],

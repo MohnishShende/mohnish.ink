@@ -16,7 +16,7 @@ release_status: "private-preview-addition"
 authors:
   - "Mohnish Shende"
 orcid: "0009-0000-9466-3056"
-doi: ""
+doi: "10.5281/zenodo.25334173"
 ssrn: ""
 license: "All rights reserved"
 pdf_url: ""
@@ -27,6 +27,7 @@ source_sha256: "83fe27481ec967e51616f47dce889456ced61290aca880897485f4719e503b95
 word_count: 13386
 summary: "An open-source investigative research monograph examining the New Apostolic Reformation, charismatic electoral mobilization (2016–2026), Bethel Church safeguarding admissions, and the transnational Universal Peace Federation (UPF) political-access network across the United States, Japan, and South Korea, anchored to 84 verified primary, legal, financial, and scholarly sources."
 related:
+  - "/monographs/yamagami-abe-unification-church-nexus/"
   - "/monographs/hell-is-empty/"
   - "/publications/cultic-coercion-religiosity-entheogenic-ritual/"
   - "/publications/belief-faith-and-religious-commitment/"

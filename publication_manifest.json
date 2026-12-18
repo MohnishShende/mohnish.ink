@@ -1,9 +1,9 @@
 {
   "site": "https://mohnish.ink",
   "summary": {
-    "total_public_works": 57,
+    "total_public_works": 58,
     "live_approved_baseline": 19,
-    "proposed_new_public_additions": 38,
+    "proposed_new_public_additions": 39,
     "immutable_approved_pdfs": 8,
     "held_in_private_preview": 1
   },
@@ -668,6 +668,28 @@
       "pdf_url": "",
       "pdf_sha256": "7f2450c10b69c38018d8464203cf784afe570b7cd78e29790e7f9902a866b8e7",
       "word_count": 1042,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "matthew-falder-and-welcome-to-video",
+      "title": "Matthew Falder and Welcome to Video",
+      "route": "/monographs/matthew-falder-and-welcome-to-video/",
+      "format": "Book / Monograph",
+      "subjects": [
+        "Psychology & Coercion",
+        "Intelligence & OSINT",
+        "Cybersecurity & AI",
+        "Public Policy"
+      ],
+      "date": "2026-12-18",
+      "status_label": "Research monograph (independent study; not peer reviewed)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "docx",
+      "source_path": "Matthew Falder and Welcome to Video - Mohnish Shende.docx",
+      "source_sha256": "9fb77d266f269420cc745f06a149aeb6ba25602b7369359cb340840445376a08",
+      "pdf_url": "",
+      "pdf_sha256": "",
+      "word_count": 7074,
       "personal_contact_substituted": false
     },
     {

@@ -32,7 +32,7 @@ The source of **[mohnish.ink](https://mohnish.ink/)**: the publication home of M
 
 | | |
 | :-- | :-- |
-| **Works published** | **57** complete full-text works, about 432,000 words |
+| **Works published** | **58** complete full-text works, about 440,000 words |
 | **Formats** | Books and monographs, a journal article, preprints and working papers, essays, forensic investigations, intelligence and OSINT tradecraft, a manifesto |
 | **Subjects** | Psychology and coercion · Intelligence and OSINT · Philosophy and ethics · History and culture · Public policy · Cybersecurity and AI |
 | **Downloads** | 8 original PDFs, served byte-for-byte and checked against SHA-256 on every release |

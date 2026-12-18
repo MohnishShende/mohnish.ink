@@ -32,7 +32,7 @@ The source of **[mohnish.ink](https://mohnish.ink/)**: the publication home of M
 
 | | |
 | :-- | :-- |
-| **Works published** | **56** complete full-text works, about 426,000 words |
+| **Works published** | **57** complete full-text works, about 432,000 words |
 | **Formats** | Books and monographs, a journal article, preprints and working papers, essays, forensic investigations, intelligence and OSINT tradecraft, a manifesto |
 | **Subjects** | Psychology and coercion · Intelligence and OSINT · Philosophy and ethics · History and culture · Public policy · Cybersecurity and AI |
 | **Downloads** | 8 original PDFs, served byte-for-byte and checked against SHA-256 on every release |
@@ -87,7 +87,7 @@ Every work is a complete HTML edition converted from the author's selected sourc
 | Intelligence & OSINT | 16 | [`/intelligence-osint/`](https://mohnish.ink/intelligence-osint/) |
 | Preprint / Working Paper | 13 | [`/publications/`](https://mohnish.ink/publications/) |
 | Essay | 11 | [`/essays/`](https://mohnish.ink/essays/) |
-| Investigation / Forensic | 7 | [`/investigative-research/`](https://mohnish.ink/investigative-research/) |
+| Investigation / Forensic | 8 | [`/investigative-research/`](https://mohnish.ink/investigative-research/) |
 | Book / Monograph | 7 | [`/books/`, `/monographs/`](https://mohnish.ink/works/) |
 | Published Article | 1 | [`/publications/`](https://mohnish.ink/publications/) |
 | Manifesto | 1 | [`/manifesto/`](https://mohnish.ink/manifesto/) |
@@ -216,7 +216,7 @@ A `Threat Intelligence Editorial` format is already part of the schema for a pla
 ```text
 .
 ├── src/
-│   ├── content/works/         56 works: full text plus scholarly metadata
+│   ├── content/works/         57 works: full text plus scholarly metadata
 │   ├── content.config.ts      Zod schema: formats, subjects and required metadata
 │   ├── layouts/               BaseLayout: header, theme, metadata, CSP
 │   └── pages/                 home, works, collection indexes, search, about,

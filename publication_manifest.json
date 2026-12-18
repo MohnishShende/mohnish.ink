@@ -1,9 +1,9 @@
 {
   "site": "https://mohnish.ink",
   "summary": {
-    "total_public_works": 56,
+    "total_public_works": 57,
     "live_approved_baseline": 19,
-    "proposed_new_public_additions": 37,
+    "proposed_new_public_additions": 38,
     "immutable_approved_pdfs": 8,
     "held_in_private_preview": 1
   },
@@ -492,6 +492,27 @@
       "pdf_url": "",
       "pdf_sha256": "e843682bfe1108f25ff95055366db5072c817c0829c55a40afcf5163843f6f7c",
       "word_count": 59726,
+      "personal_contact_substituted": false
+    },
+    {
+      "slug": "franklin-delano-floyd",
+      "title": "Franklin Delano Floyd: Verified Investigative Dossier",
+      "route": "/investigative-research/franklin-delano-floyd/",
+      "format": "Investigation / Forensic",
+      "subjects": [
+        "Psychology & Coercion",
+        "Intelligence & OSINT",
+        "Public Policy"
+      ],
+      "date": "2026-12-05",
+      "status_label": "Multi-jurisdictional investigative dossier (independent study; not peer reviewed)",
+      "approval_status": "Proposed New Public Addition",
+      "source_type": "pdf",
+      "source_path": "Franklin Delano Floyd Verified Investigative Dossier.pdf",
+      "source_sha256": "4e9c86e194e03af564afaba8375c68ed2bd573d82a78f6daf60857515875b33a",
+      "pdf_url": "",
+      "pdf_sha256": "4e9c86e194e03af564afaba8375c68ed2bd573d82a78f6daf60857515875b33a",
+      "word_count": 6635,
       "personal_contact_substituted": false
     },
     {
